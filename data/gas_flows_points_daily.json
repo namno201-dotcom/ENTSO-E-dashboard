@@ -1969,6 +1969,12 @@
   },
   {
     "origin": "Algeria",
+    "label": "Almeria (ES) - Medgaz",
+    "date": "2026-11-27",
+    "gwhPerDay": 202.029
+  },
+  {
+    "origin": "Algeria",
     "label": "Mazara del Vallo (IT) - Transmed",
     "date": "2026-01-01",
     "gwhPerDay": 617.188
@@ -5943,7 +5949,7 @@
     "origin": "Azerbaijan",
     "label": "Kipoi (GR) - TAP/TANAP",
     "date": "2026-11-28",
-    "gwhPerDay": 130.924
+    "gwhPerDay": 278.194
   },
   {
     "origin": "Norway",
@@ -9913,6 +9919,12 @@
   },
   {
     "origin": "Norway",
+    "label": "Easington (UK)",
+    "date": "2026-11-27",
+    "gwhPerDay": 840.322
+  },
+  {
+    "origin": "Norway",
     "label": "Emden EPT1 (DE)",
     "date": "2026-01-01",
     "gwhPerDay": 327.146
@@ -13876,6 +13888,12 @@
     "label": "St Fergus (UK)",
     "date": "2026-11-26",
     "gwhPerDay": 659.822
+  },
+  {
+    "origin": "Norway",
+    "label": "St Fergus (UK)",
+    "date": "2026-11-27",
+    "gwhPerDay": 748.075
   },
   {
     "origin": "Norway",
