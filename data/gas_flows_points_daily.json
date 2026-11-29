@@ -3960,6 +3960,12 @@
     "gwhPerDay": 673.674
   },
   {
+    "origin": "Algeria",
+    "label": "Mazara del Vallo (IT) - Transmed",
+    "date": "2026-11-28",
+    "gwhPerDay": 688.919
+  },
+  {
     "origin": "Azerbaijan",
     "label": "Kipoi (GR) - TAP/TANAP",
     "date": "2026-01-01",
@@ -5949,7 +5955,13 @@
     "origin": "Azerbaijan",
     "label": "Kipoi (GR) - TAP/TANAP",
     "date": "2026-11-28",
-    "gwhPerDay": 278.194
+    "gwhPerDay": 390.199
+  },
+  {
+    "origin": "Azerbaijan",
+    "label": "Kipoi (GR) - TAP/TANAP",
+    "date": "2026-11-29",
+    "gwhPerDay": 150.327
   },
   {
     "origin": "Norway",
@@ -7939,6 +7951,12 @@
   },
   {
     "origin": "Norway",
+    "label": "Dunkerque (FR)",
+    "date": "2026-11-28",
+    "gwhPerDay": 216.01
+  },
+  {
+    "origin": "Norway",
     "label": "Easington (UK)",
     "date": "2026-01-01",
     "gwhPerDay": 849.04
@@ -9922,6 +9940,12 @@
     "label": "Easington (UK)",
     "date": "2026-11-27",
     "gwhPerDay": 840.322
+  },
+  {
+    "origin": "Norway",
+    "label": "Easington (UK)",
+    "date": "2026-11-28",
+    "gwhPerDay": 842.637
   },
   {
     "origin": "Norway",
@@ -11911,6 +11935,12 @@
   },
   {
     "origin": "Norway",
+    "label": "Emden EPT1 (DE)",
+    "date": "2026-11-28",
+    "gwhPerDay": 320.105
+  },
+  {
+    "origin": "Norway",
     "label": "St Fergus (UK)",
     "date": "2026-01-01",
     "gwhPerDay": 800.132
@@ -13897,6 +13927,12 @@
   },
   {
     "origin": "Norway",
+    "label": "St Fergus (UK)",
+    "date": "2026-11-28",
+    "gwhPerDay": 701.496
+  },
+  {
+    "origin": "Norway",
     "label": "Zeebrugge (BE)",
     "date": "2026-01-01",
     "gwhPerDay": 478.481
@@ -15880,5 +15916,11 @@
     "label": "Zeebrugge (BE)",
     "date": "2026-11-27",
     "gwhPerDay": 483.631
+  },
+  {
+    "origin": "Norway",
+    "label": "Zeebrugge (BE)",
+    "date": "2026-11-28",
+    "gwhPerDay": 481.19
   }
 ]
