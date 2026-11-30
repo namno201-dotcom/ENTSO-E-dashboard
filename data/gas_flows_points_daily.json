@@ -1975,6 +1975,12 @@
   },
   {
     "origin": "Algeria",
+    "label": "Almeria (ES) - Medgaz",
+    "date": "2026-11-28",
+    "gwhPerDay": 187.795
+  },
+  {
+    "origin": "Algeria",
     "label": "Mazara del Vallo (IT) - Transmed",
     "date": "2026-01-01",
     "gwhPerDay": 617.188
@@ -5961,7 +5967,7 @@
     "origin": "Azerbaijan",
     "label": "Kipoi (GR) - TAP/TANAP",
     "date": "2026-11-29",
-    "gwhPerDay": 150.327
+    "gwhPerDay": 299.637
   },
   {
     "origin": "Norway",
