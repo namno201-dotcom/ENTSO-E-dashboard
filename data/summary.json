@@ -1,50 +1,50 @@
 {
-  "generatedAt": "2026-12-02T16:12:25.646724+00:00",
-  "headline": "As of 1 December 2026, demand is running 8.9% above the 30-day average.",
+  "generatedAt": "2026-12-03T19:33:56.259285+00:00",
+  "headline": "As of 3 December 2026, demand is running 8.6% above the 30-day average.",
   "kpis": {
     "DE": {
-      "date": "2026-12-01",
-      "latestGW": 67.78,
-      "avg30dGW": 60.6,
-      "pct": 0.1183
+      "date": "2026-12-02",
+      "latestGW": 67.68,
+      "avg30dGW": 60.87,
+      "pct": 0.1118
     },
     "NL": {
-      "date": "2026-12-01",
-      "latestGW": 11.61,
-      "avg30dGW": 12.32,
-      "pct": -0.0578
+      "date": "2026-12-02",
+      "latestGW": 12.33,
+      "avg30dGW": 12.41,
+      "pct": -0.0063
     },
     "BE": {
-      "date": "2026-12-01",
-      "latestGW": 11.25,
-      "avg30dGW": 10.35,
-      "pct": 0.0865
+      "date": "2026-12-03",
+      "latestGW": 10.87,
+      "avg30dGW": 10.41,
+      "pct": 0.0448
     },
     "LU": {
-      "date": "2026-12-01",
-      "latestGW": 0.71,
+      "date": "2026-12-02",
+      "latestGW": 0.69,
       "avg30dGW": 0.63,
-      "pct": 0.1375
+      "pct": 0.0938
     }
   },
   "renewable": {
     "DE": {
-      "date": "2026-12-02",
-      "totalGW": 66.38,
-      "renewableGW": 33.19,
-      "renewableShare": 0.5
+      "date": "2026-12-03",
+      "totalGW": 50.81,
+      "renewableGW": 12.08,
+      "renewableShare": 0.2378
     },
     "NL": {
-      "date": "2026-12-02",
-      "totalGW": 10.34,
-      "renewableGW": 3.36,
-      "renewableShare": 0.3248
+      "date": "2026-12-03",
+      "totalGW": 10.01,
+      "renewableGW": 0.98,
+      "renewableShare": 0.0983
     },
     "BE": {
-      "date": "2026-12-02",
-      "totalGW": 10.03,
-      "renewableGW": 3.68,
-      "renewableShare": 0.3671
+      "date": "2026-12-03",
+      "totalGW": 8.82,
+      "renewableGW": 0.75,
+      "renewableShare": 0.0846
     }
   },
   "countryNames": {

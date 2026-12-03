@@ -2666,18 +2666,34 @@
   {
     "code": "BE",
     "date": "2026-11-30",
-    "avgMW": 10994.6,
-    "peakMW": 12844.42,
-    "minMW": 8454.49,
+    "avgMW": 11087.95,
+    "peakMW": 12892.86,
+    "minMW": 8593.32,
     "readings": 96
   },
   {
     "code": "BE",
     "date": "2026-12-01",
-    "avgMW": 11247.14,
-    "peakMW": 13010.94,
-    "minMW": 8969.3,
+    "avgMW": 11244.1,
+    "peakMW": 13005.27,
+    "minMW": 8970.94,
     "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-12-02",
+    "avgMW": 10971.31,
+    "peakMW": 12446.1,
+    "minMW": 8748.94,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-12-03",
+    "avgMW": 10873.14,
+    "peakMW": 12377.86,
+    "minMW": 8848.77,
+    "readings": 77
   },
   {
     "code": "DE",
@@ -5354,9 +5370,17 @@
   {
     "code": "DE",
     "date": "2026-12-01",
-    "avgMW": 67775.28,
-    "peakMW": 77009.92,
-    "minMW": 54543.82,
+    "avgMW": 68525.58,
+    "peakMW": 77301.65,
+    "minMW": 54545.82,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-12-02",
+    "avgMW": 67676.18,
+    "peakMW": 76654.42,
+    "minMW": 53620.92,
     "readings": 96
   },
   {
@@ -8040,6 +8064,14 @@
     "readings": 96
   },
   {
+    "code": "LU",
+    "date": "2026-12-02",
+    "avgMW": 689.48,
+    "peakMW": 790.91,
+    "minMW": 535.56,
+    "readings": 96
+  },
+  {
     "code": "NL",
     "date": "2026-01-01",
     "avgMW": 14047.54,
@@ -10498,17 +10530,17 @@
   {
     "code": "NL",
     "date": "2026-11-04",
-    "avgMW": 13618.7,
-    "peakMW": 16501.74,
-    "minMW": 10359.7,
+    "avgMW": 15313.95,
+    "peakMW": 18700.04,
+    "minMW": 12234.44,
     "readings": 96
   },
   {
     "code": "NL",
     "date": "2026-11-05",
-    "avgMW": 11000.76,
-    "peakMW": 13747.33,
-    "minMW": 7682.33,
+    "avgMW": 14528.97,
+    "peakMW": 18544.59,
+    "minMW": 11282.02,
     "readings": 96
   },
   {
@@ -10717,6 +10749,14 @@
     "avgMW": 11611.02,
     "peakMW": 13351.92,
     "minMW": 10259.25,
+    "readings": 96
+  },
+  {
+    "code": "NL",
+    "date": "2026-12-02",
+    "avgMW": 12333.64,
+    "peakMW": 14375.33,
+    "minMW": 9892.08,
     "readings": 96
   }
 ]
