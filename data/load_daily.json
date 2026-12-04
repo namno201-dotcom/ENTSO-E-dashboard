@@ -2674,26 +2674,26 @@
   {
     "code": "BE",
     "date": "2026-12-01",
-    "avgMW": 11244.1,
-    "peakMW": 13005.27,
-    "minMW": 8970.94,
+    "avgMW": 11330.58,
+    "peakMW": 13065.12,
+    "minMW": 9146.26,
     "readings": 96
   },
   {
     "code": "BE",
     "date": "2026-12-02",
-    "avgMW": 10971.31,
-    "peakMW": 12446.1,
-    "minMW": 8748.94,
+    "avgMW": 10967.75,
+    "peakMW": 12451.4,
+    "minMW": 8752.15,
     "readings": 96
   },
   {
     "code": "BE",
     "date": "2026-12-03",
-    "avgMW": 10873.14,
+    "avgMW": 10791.06,
     "peakMW": 12377.86,
     "minMW": 8848.77,
-    "readings": 77
+    "readings": 96
   },
   {
     "code": "DE",
@@ -5378,9 +5378,17 @@
   {
     "code": "DE",
     "date": "2026-12-02",
-    "avgMW": 67676.18,
-    "peakMW": 76654.42,
-    "minMW": 53620.92,
+    "avgMW": 67988.72,
+    "peakMW": 78015.84,
+    "minMW": 53609.92,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-12-03",
+    "avgMW": 65973.08,
+    "peakMW": 74121.79,
+    "minMW": 53381.82,
     "readings": 96
   },
   {
@@ -8072,6 +8080,14 @@
     "readings": 96
   },
   {
+    "code": "LU",
+    "date": "2026-12-03",
+    "avgMW": 677.7,
+    "peakMW": 792.56,
+    "minMW": 518.67,
+    "readings": 96
+  },
+  {
     "code": "NL",
     "date": "2026-01-01",
     "avgMW": 14047.54,
@@ -10538,17 +10554,17 @@
   {
     "code": "NL",
     "date": "2026-11-05",
-    "avgMW": 14528.97,
+    "avgMW": 15200.42,
     "peakMW": 18544.59,
-    "minMW": 11282.02,
+    "minMW": 12551.74,
     "readings": 96
   },
   {
     "code": "NL",
     "date": "2026-11-06",
-    "avgMW": 11143.22,
-    "peakMW": 13674.33,
-    "minMW": 8256.59,
+    "avgMW": 13621.59,
+    "peakMW": 16735.12,
+    "minMW": 9441.38,
     "readings": 96
   },
   {
@@ -10758,5 +10774,13 @@
     "peakMW": 14375.33,
     "minMW": 9892.08,
     "readings": 96
+  },
+  {
+    "code": "NL",
+    "date": "2026-12-03",
+    "avgMW": 12746.08,
+    "peakMW": 14293.53,
+    "minMW": 11178.54,
+    "readings": 95
   }
 ]
