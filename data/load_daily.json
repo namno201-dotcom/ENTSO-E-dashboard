@@ -473,11 +473,499 @@
   },
   {
     "code": "BE",
+    "date": "2026-03-01",
+    "avgMW": 9019.72,
+    "peakMW": 10301.73,
+    "minMW": 7809.48,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-03-02",
+    "avgMW": 9843.82,
+    "peakMW": 11653.48,
+    "minMW": 7684.28,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-03-03",
+    "avgMW": 9929.36,
+    "peakMW": 11611.71,
+    "minMW": 7857.24,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-03-04",
+    "avgMW": 9963.03,
+    "peakMW": 11680.83,
+    "minMW": 7950.55,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-03-05",
+    "avgMW": 9955.15,
+    "peakMW": 11688.45,
+    "minMW": 7965.12,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-03-06",
+    "avgMW": 9648.51,
+    "peakMW": 11229.85,
+    "minMW": 7745.6,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-03-07",
+    "avgMW": 8770.01,
+    "peakMW": 9953.45,
+    "minMW": 7472.73,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-03-08",
+    "avgMW": 8552.88,
+    "peakMW": 9929.87,
+    "minMW": 7310.21,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-03-09",
+    "avgMW": 9744.17,
+    "peakMW": 11593.41,
+    "minMW": 7608.17,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-03-10",
+    "avgMW": 9740.58,
+    "peakMW": 11127.6,
+    "minMW": 7734.07,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-03-11",
+    "avgMW": 10012.9,
+    "peakMW": 11704.45,
+    "minMW": 7986.98,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-03-12",
+    "avgMW": 9735.96,
+    "peakMW": 11625.8,
+    "minMW": 7890.22,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-03-13",
+    "avgMW": 9874.86,
+    "peakMW": 11464.24,
+    "minMW": 7765.67,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-03-14",
+    "avgMW": 9126.13,
+    "peakMW": 10307.73,
+    "minMW": 7719.06,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-03-15",
+    "avgMW": 8994.88,
+    "peakMW": 10279.97,
+    "minMW": 7773.03,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-03-16",
+    "avgMW": 9838.46,
+    "peakMW": 11722.57,
+    "minMW": 7600.45,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-03-17",
+    "avgMW": 9799.48,
+    "peakMW": 12225.41,
+    "minMW": 7779.88,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-03-18",
+    "avgMW": 9821.89,
+    "peakMW": 11773.64,
+    "minMW": 7678.54,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-03-19",
+    "avgMW": 9656.1,
+    "peakMW": 11376.92,
+    "minMW": 7648.23,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-03-20",
+    "avgMW": 9637.09,
+    "peakMW": 11327.82,
+    "minMW": 7792.37,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-03-21",
+    "avgMW": 9029.61,
+    "peakMW": 10391.95,
+    "minMW": 7772.75,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-03-22",
+    "avgMW": 8825.52,
+    "peakMW": 10400.19,
+    "minMW": 7796.72,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-03-23",
+    "avgMW": 9635.8,
+    "peakMW": 11453.91,
+    "minMW": 7351.32,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-03-24",
+    "avgMW": 9881.5,
+    "peakMW": 11625.11,
+    "minMW": 7927.45,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-03-25",
+    "avgMW": 10188.52,
+    "peakMW": 11606.42,
+    "minMW": 8015.45,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-03-26",
+    "avgMW": 10335.28,
+    "peakMW": 12130.14,
+    "minMW": 8326.48,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-03-27",
+    "avgMW": 10127.06,
+    "peakMW": 11739.87,
+    "minMW": 8442.92,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-03-28",
+    "avgMW": 9343.14,
+    "peakMW": 10705.41,
+    "minMW": 8083.78,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-03-29",
+    "avgMW": 9004.48,
+    "peakMW": 10227.49,
+    "minMW": 7814.69,
+    "readings": 92
+  },
+  {
+    "code": "BE",
+    "date": "2026-03-30",
+    "avgMW": 10122.72,
+    "peakMW": 11693.24,
+    "minMW": 8028.5,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-03-31",
+    "avgMW": 10115.74,
+    "peakMW": 11520.85,
+    "minMW": 8162.66,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-04-01",
+    "avgMW": 9985.61,
+    "peakMW": 11508.86,
+    "minMW": 8122.77,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-04-02",
+    "avgMW": 10184.45,
+    "peakMW": 11683.69,
+    "minMW": 8207.11,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-04-03",
+    "avgMW": 10151.64,
+    "peakMW": 11926.27,
+    "minMW": 8302.54,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-04-04",
+    "avgMW": 8886.96,
+    "peakMW": 9968.91,
+    "minMW": 7641.35,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-04-05",
+    "avgMW": 8427.04,
+    "peakMW": 9655.47,
+    "minMW": 7197.12,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-04-06",
+    "avgMW": 8664.73,
+    "peakMW": 10343.72,
+    "minMW": 7378.97,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-04-07",
+    "avgMW": 9601.18,
+    "peakMW": 11467.49,
+    "minMW": 7518.89,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-04-08",
+    "avgMW": 9489.24,
+    "peakMW": 11179.61,
+    "minMW": 7615.03,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-04-09",
+    "avgMW": 9341.59,
+    "peakMW": 11055.96,
+    "minMW": 7468.11,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-04-10",
+    "avgMW": 9287.89,
+    "peakMW": 10603.25,
+    "minMW": 7758.01,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-04-11",
+    "avgMW": 8630.2,
+    "peakMW": 9968.8,
+    "minMW": 7309.43,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-04-12",
+    "avgMW": 8371.21,
+    "peakMW": 9591.08,
+    "minMW": 7282.96,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-04-13",
+    "avgMW": 9512.41,
+    "peakMW": 11120.47,
+    "minMW": 7369.22,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-04-14",
+    "avgMW": 9669.78,
+    "peakMW": 11122.52,
+    "minMW": 7847.03,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-04-15",
+    "avgMW": 9677.74,
+    "peakMW": 11222.55,
+    "minMW": 7801.81,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-04-16",
+    "avgMW": 9607.71,
+    "peakMW": 11030.0,
+    "minMW": 7802.63,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-04-17",
+    "avgMW": 9604.41,
+    "peakMW": 11336.23,
+    "minMW": 7897.42,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-04-18",
+    "avgMW": 8464.57,
+    "peakMW": 9290.74,
+    "minMW": 7402.9,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-04-19",
+    "avgMW": 8260.28,
+    "peakMW": 9276.34,
+    "minMW": 7038.45,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-04-20",
+    "avgMW": 9537.78,
+    "peakMW": 11210.92,
+    "minMW": 7422.84,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-04-21",
+    "avgMW": 9580.99,
+    "peakMW": 11177.33,
+    "minMW": 7765.37,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-04-22",
+    "avgMW": 9539.3,
+    "peakMW": 11197.19,
+    "minMW": 7538.92,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-04-23",
+    "avgMW": 9586.59,
+    "peakMW": 11216.33,
+    "minMW": 7704.79,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-04-24",
+    "avgMW": 9364.78,
+    "peakMW": 11459.81,
+    "minMW": 7547.28,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-04-25",
+    "avgMW": 8552.22,
+    "peakMW": 10152.43,
+    "minMW": 7226.79,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-04-26",
+    "avgMW": 8243.71,
+    "peakMW": 9893.26,
+    "minMW": 6899.9,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-04-27",
+    "avgMW": 9181.46,
+    "peakMW": 11192.02,
+    "minMW": 6923.25,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-04-28",
+    "avgMW": 9450.94,
+    "peakMW": 10963.9,
+    "minMW": 7452.08,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-04-29",
+    "avgMW": 9402.4,
+    "peakMW": 11089.83,
+    "minMW": 7542.51,
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-04-30",
+    "avgMW": 9316.26,
+    "peakMW": 10864.73,
+    "minMW": 7676.51,
+    "readings": 96
+  },
+  {
+    "code": "BE",
     "date": "2026-05-01",
-    "avgMW": 8439.79,
+    "avgMW": 8383.77,
     "peakMW": 9828.62,
     "minMW": 7213.57,
-    "readings": 88
+    "readings": 96
   },
   {
     "code": "BE",
@@ -1945,251 +2433,11 @@
   },
   {
     "code": "BE",
-    "date": "2026-11-01",
-    "avgMW": 8726.41,
-    "peakMW": 9954.74,
-    "minMW": 7343.73,
-    "readings": 96
-  },
-  {
-    "code": "BE",
-    "date": "2026-11-02",
-    "avgMW": 9898.11,
-    "peakMW": 12013.99,
-    "minMW": 7661.26,
-    "readings": 96
-  },
-  {
-    "code": "BE",
-    "date": "2026-11-03",
-    "avgMW": 10374.89,
-    "peakMW": 11814.91,
-    "minMW": 8349.97,
-    "readings": 96
-  },
-  {
-    "code": "BE",
-    "date": "2026-11-04",
-    "avgMW": 10464.38,
-    "peakMW": 11863.16,
-    "minMW": 8407.52,
-    "readings": 96
-  },
-  {
-    "code": "BE",
-    "date": "2026-11-05",
-    "avgMW": 10546.34,
-    "peakMW": 12837.84,
-    "minMW": 8498.24,
-    "readings": 96
-  },
-  {
-    "code": "BE",
-    "date": "2026-11-06",
-    "avgMW": 10229.54,
-    "peakMW": 11935.69,
-    "minMW": 8284.96,
-    "readings": 96
-  },
-  {
-    "code": "BE",
-    "date": "2026-11-07",
-    "avgMW": 9227.84,
-    "peakMW": 10477.97,
-    "minMW": 7860.23,
-    "readings": 96
-  },
-  {
-    "code": "BE",
-    "date": "2026-11-08",
-    "avgMW": 9030.58,
-    "peakMW": 10309.95,
-    "minMW": 7495.82,
-    "readings": 96
-  },
-  {
-    "code": "BE",
-    "date": "2026-11-09",
-    "avgMW": 10348.32,
-    "peakMW": 12747.14,
-    "minMW": 7872.67,
-    "readings": 96
-  },
-  {
-    "code": "BE",
-    "date": "2026-11-10",
-    "avgMW": 10485.03,
-    "peakMW": 12859.9,
-    "minMW": 8586.11,
-    "readings": 96
-  },
-  {
-    "code": "BE",
-    "date": "2026-11-11",
-    "avgMW": 9451.73,
-    "peakMW": 10743.3,
-    "minMW": 8319.75,
-    "readings": 96
-  },
-  {
-    "code": "BE",
-    "date": "2026-11-12",
-    "avgMW": 10592.45,
-    "peakMW": 12560.98,
-    "minMW": 8021.12,
-    "readings": 96
-  },
-  {
-    "code": "BE",
-    "date": "2026-11-13",
-    "avgMW": 10684.55,
-    "peakMW": 12618.45,
-    "minMW": 8707.07,
-    "readings": 96
-  },
-  {
-    "code": "BE",
-    "date": "2026-11-14",
-    "avgMW": 9900.7,
-    "peakMW": 11778.45,
-    "minMW": 8473.91,
-    "readings": 96
-  },
-  {
-    "code": "BE",
-    "date": "2026-11-15",
-    "avgMW": 9508.78,
-    "peakMW": 10853.88,
-    "minMW": 7907.91,
-    "readings": 96
-  },
-  {
-    "code": "BE",
-    "date": "2026-11-16",
-    "avgMW": 10390.17,
-    "peakMW": 12427.26,
-    "minMW": 7818.34,
-    "readings": 96
-  },
-  {
-    "code": "BE",
-    "date": "2026-11-17",
-    "avgMW": 10268.78,
-    "peakMW": 11875.72,
-    "minMW": 8210.73,
-    "readings": 96
-  },
-  {
-    "code": "BE",
-    "date": "2026-11-18",
-    "avgMW": 10132.79,
-    "peakMW": 11964.17,
-    "minMW": 8004.5,
-    "readings": 96
-  },
-  {
-    "code": "BE",
-    "date": "2026-11-19",
-    "avgMW": 10120.15,
-    "peakMW": 11666.63,
-    "minMW": 7750.46,
-    "readings": 96
-  },
-  {
-    "code": "BE",
-    "date": "2026-11-20",
-    "avgMW": 10262.18,
-    "peakMW": 11922.11,
-    "minMW": 7911.63,
-    "readings": 96
-  },
-  {
-    "code": "BE",
-    "date": "2026-11-21",
-    "avgMW": 9818.51,
-    "peakMW": 11633.71,
-    "minMW": 8257.77,
-    "readings": 96
-  },
-  {
-    "code": "BE",
-    "date": "2026-11-22",
-    "avgMW": 9540.95,
-    "peakMW": 10872.21,
-    "minMW": 7866.2,
-    "readings": 96
-  },
-  {
-    "code": "BE",
-    "date": "2026-11-23",
-    "avgMW": 10753.32,
-    "peakMW": 12910.25,
-    "minMW": 8161.59,
-    "readings": 96
-  },
-  {
-    "code": "BE",
-    "date": "2026-11-24",
-    "avgMW": 11251.42,
-    "peakMW": 13621.15,
-    "minMW": 8881.76,
-    "readings": 96
-  },
-  {
-    "code": "BE",
-    "date": "2026-11-25",
-    "avgMW": 11466.63,
-    "peakMW": 13064.68,
-    "minMW": 9074.99,
-    "readings": 96
-  },
-  {
-    "code": "BE",
-    "date": "2026-11-26",
-    "avgMW": 11555.73,
-    "peakMW": 13810.77,
-    "minMW": 9318.14,
-    "readings": 96
-  },
-  {
-    "code": "BE",
-    "date": "2026-11-27",
-    "avgMW": 11548.91,
-    "peakMW": 13676.83,
-    "minMW": 9380.51,
-    "readings": 96
-  },
-  {
-    "code": "BE",
-    "date": "2026-11-28",
-    "avgMW": 10526.32,
-    "peakMW": 11726.33,
-    "minMW": 9042.06,
-    "readings": 96
-  },
-  {
-    "code": "BE",
-    "date": "2026-11-29",
-    "avgMW": 9935.05,
-    "peakMW": 11228.79,
-    "minMW": 8213.19,
-    "readings": 96
-  },
-  {
-    "code": "BE",
-    "date": "2026-11-30",
-    "avgMW": 11087.95,
-    "peakMW": 12892.86,
-    "minMW": 8593.32,
-    "readings": 96
-  },
-  {
-    "code": "BE",
     "date": "2026-12-01",
-    "avgMW": 11331.36,
+    "avgMW": 11394.51,
     "peakMW": 13065.91,
     "minMW": 9146.97,
-    "readings": 96
+    "readings": 92
   },
   {
     "code": "BE",
@@ -2226,34 +2474,42 @@
   {
     "code": "BE",
     "date": "2026-12-06",
-    "avgMW": 9672.47,
-    "peakMW": 10811.14,
-    "minMW": 8369.6,
+    "avgMW": 9715.01,
+    "peakMW": 10859.94,
+    "minMW": 8406.31,
     "readings": 96
   },
   {
     "code": "BE",
     "date": "2026-12-07",
-    "avgMW": 11169.93,
-    "peakMW": 13167.89,
-    "minMW": 8620.94,
+    "avgMW": 11237.29,
+    "peakMW": 13222.84,
+    "minMW": 8668.78,
     "readings": 96
   },
   {
     "code": "BE",
     "date": "2026-12-08",
-    "avgMW": 11637.69,
-    "peakMW": 13398.59,
-    "minMW": 9436.73,
+    "avgMW": 11638.07,
+    "peakMW": 13402.09,
+    "minMW": 9437.06,
     "readings": 96
   },
   {
     "code": "BE",
     "date": "2026-12-09",
-    "avgMW": 11720.27,
+    "avgMW": 11661.48,
     "peakMW": 13223.16,
     "minMW": 9665.08,
-    "readings": 78
+    "readings": 96
+  },
+  {
+    "code": "BE",
+    "date": "2026-12-10",
+    "avgMW": 11458.36,
+    "peakMW": 12939.81,
+    "minMW": 8956.12,
+    "readings": 85
   },
   {
     "code": "DE",
@@ -3465,11 +3721,251 @@
   },
   {
     "code": "DE",
+    "date": "2026-06-01",
+    "avgMW": 50517.36,
+    "peakMW": 57936.4,
+    "minMW": 36780.68,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-06-02",
+    "avgMW": 53603.08,
+    "peakMW": 59742.9,
+    "minMW": 42182.18,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-06-03",
+    "avgMW": 53143.44,
+    "peakMW": 62186.08,
+    "minMW": 43242.75,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-06-04",
+    "avgMW": 48268.55,
+    "peakMW": 53742.49,
+    "minMW": 41830.7,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-06-05",
+    "avgMW": 48224.48,
+    "peakMW": 55830.02,
+    "minMW": 38614.05,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-06-06",
+    "avgMW": 43251.4,
+    "peakMW": 47743.89,
+    "minMW": 37652.37,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-06-07",
+    "avgMW": 41278.11,
+    "peakMW": 46791.24,
+    "minMW": 35302.91,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-06-08",
+    "avgMW": 51454.88,
+    "peakMW": 59387.72,
+    "minMW": 39156.41,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-06-09",
+    "avgMW": 54588.38,
+    "peakMW": 62217.81,
+    "minMW": 44633.24,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-06-10",
+    "avgMW": 54086.88,
+    "peakMW": 61195.67,
+    "minMW": 43178.87,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-06-11",
+    "avgMW": 52828.79,
+    "peakMW": 59948.45,
+    "minMW": 41821.44,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-06-12",
+    "avgMW": 54160.9,
+    "peakMW": 63884.48,
+    "minMW": 42249.24,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-06-13",
+    "avgMW": 44974.11,
+    "peakMW": 50324.17,
+    "minMW": 39804.55,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-06-14",
+    "avgMW": 42878.69,
+    "peakMW": 48576.3,
+    "minMW": 37331.38,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-06-15",
+    "avgMW": 52951.61,
+    "peakMW": 60620.66,
+    "minMW": 39147.3,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-06-16",
+    "avgMW": 53465.3,
+    "peakMW": 61066.59,
+    "minMW": 43534.42,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-06-17",
+    "avgMW": 52368.1,
+    "peakMW": 59503.81,
+    "minMW": 40985.42,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-06-18",
+    "avgMW": 52987.43,
+    "peakMW": 59794.0,
+    "minMW": 41791.95,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-06-19",
+    "avgMW": 52522.6,
+    "peakMW": 61102.23,
+    "minMW": 41570.19,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-06-20",
+    "avgMW": 45377.33,
+    "peakMW": 50624.75,
+    "minMW": 39348.08,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-06-21",
+    "avgMW": 43000.66,
+    "peakMW": 48838.35,
+    "minMW": 35416.57,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-06-22",
+    "avgMW": 53321.36,
+    "peakMW": 61229.97,
+    "minMW": 40453.73,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-06-23",
+    "avgMW": 54095.72,
+    "peakMW": 61872.36,
+    "minMW": 43131.93,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-06-24",
+    "avgMW": 55004.54,
+    "peakMW": 61433.51,
+    "minMW": 44007.57,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-06-25",
+    "avgMW": 56304.69,
+    "peakMW": 63901.9,
+    "minMW": 44799.83,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-06-26",
+    "avgMW": 55492.97,
+    "peakMW": 64159.79,
+    "minMW": 45299.52,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-06-27",
+    "avgMW": 48104.1,
+    "peakMW": 51599.78,
+    "minMW": 42689.52,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-06-28",
+    "avgMW": 45915.81,
+    "peakMW": 52301.83,
+    "minMW": 39102.77,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-06-29",
+    "avgMW": 55084.44,
+    "peakMW": 64644.86,
+    "minMW": 42442.31,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-06-30",
+    "avgMW": 54820.17,
+    "peakMW": 61412.22,
+    "minMW": 43958.58,
+    "readings": 96
+  },
+  {
+    "code": "DE",
     "date": "2026-07-01",
-    "avgMW": 55452.81,
+    "avgMW": 54681.85,
     "peakMW": 62017.32,
     "minMW": 43813.46,
-    "readings": 88
+    "readings": 96
   },
   {
     "code": "DE",
@@ -3962,241 +4458,241 @@
   {
     "code": "DE",
     "date": "2026-09-01",
-    "avgMW": 52429.67,
-    "peakMW": 60178.92,
-    "minMW": 40381.38,
+    "avgMW": 52507.13,
+    "peakMW": 59256.68,
+    "minMW": 40442.08,
     "readings": 96
   },
   {
     "code": "DE",
     "date": "2026-09-02",
-    "avgMW": 53719.45,
-    "peakMW": 63160.86,
-    "minMW": 43105.28,
+    "avgMW": 53217.7,
+    "peakMW": 61094.87,
+    "minMW": 42515.1,
     "readings": 96
   },
   {
     "code": "DE",
     "date": "2026-09-03",
-    "avgMW": 53394.45,
-    "peakMW": 61111.28,
-    "minMW": 39901.35,
+    "avgMW": 53791.93,
+    "peakMW": 61495.65,
+    "minMW": 39978.17,
     "readings": 96
   },
   {
     "code": "DE",
     "date": "2026-09-04",
-    "avgMW": 53573.33,
-    "peakMW": 63348.37,
-    "minMW": 41397.33,
+    "avgMW": 54621.22,
+    "peakMW": 62021.87,
+    "minMW": 43823.79,
     "readings": 96
   },
   {
     "code": "DE",
     "date": "2026-09-05",
-    "avgMW": 45853.23,
-    "peakMW": 53538.87,
-    "minMW": 39569.1,
+    "avgMW": 47409.2,
+    "peakMW": 52924.26,
+    "minMW": 42637.86,
     "readings": 96
   },
   {
     "code": "DE",
     "date": "2026-09-06",
-    "avgMW": 42008.97,
-    "peakMW": 48055.36,
-    "minMW": 35889.8,
+    "avgMW": 42634.95,
+    "peakMW": 48661.87,
+    "minMW": 38786.95,
     "readings": 96
   },
   {
     "code": "DE",
     "date": "2026-09-07",
-    "avgMW": 53508.2,
-    "peakMW": 63251.49,
-    "minMW": 40354.61,
+    "avgMW": 53296.52,
+    "peakMW": 61353.71,
+    "minMW": 39276.33,
     "readings": 96
   },
   {
     "code": "DE",
     "date": "2026-09-08",
-    "avgMW": 53907.1,
-    "peakMW": 63037.04,
-    "minMW": 42653.56,
+    "avgMW": 53735.47,
+    "peakMW": 61360.79,
+    "minMW": 43376.85,
     "readings": 96
   },
   {
     "code": "DE",
     "date": "2026-09-09",
-    "avgMW": 54987.91,
-    "peakMW": 64925.63,
-    "minMW": 41140.81,
+    "avgMW": 55605.38,
+    "peakMW": 63771.18,
+    "minMW": 42684.22,
     "readings": 96
   },
   {
     "code": "DE",
     "date": "2026-09-10",
-    "avgMW": 54422.98,
-    "peakMW": 61846.26,
-    "minMW": 42749.17,
+    "avgMW": 54434.81,
+    "peakMW": 61123.12,
+    "minMW": 44098.25,
     "readings": 96
   },
   {
     "code": "DE",
     "date": "2026-09-11",
-    "avgMW": 54017.03,
-    "peakMW": 63565.16,
-    "minMW": 44961.32,
+    "avgMW": 52567.47,
+    "peakMW": 60522.73,
+    "minMW": 43079.34,
     "readings": 96
   },
   {
     "code": "DE",
     "date": "2026-09-12",
-    "avgMW": 45941.72,
-    "peakMW": 53492.45,
-    "minMW": 39615.14,
+    "avgMW": 44778.11,
+    "peakMW": 50019.44,
+    "minMW": 39270.23,
     "readings": 96
   },
   {
     "code": "DE",
     "date": "2026-09-13",
-    "avgMW": 44490.02,
-    "peakMW": 51612.17,
-    "minMW": 36125.06,
+    "avgMW": 44033.97,
+    "peakMW": 50120.24,
+    "minMW": 36707.98,
     "readings": 96
   },
   {
     "code": "DE",
     "date": "2026-09-14",
-    "avgMW": 54654.59,
-    "peakMW": 64824.96,
-    "minMW": 41213.96,
+    "avgMW": 52548.19,
+    "peakMW": 61486.53,
+    "minMW": 39430.45,
     "readings": 96
   },
   {
     "code": "DE",
     "date": "2026-09-15",
-    "avgMW": 55703.01,
-    "peakMW": 64153.94,
-    "minMW": 44105.67,
+    "avgMW": 54271.29,
+    "peakMW": 61430.9,
+    "minMW": 42588.44,
     "readings": 96
   },
   {
     "code": "DE",
     "date": "2026-09-16",
-    "avgMW": 56819.7,
-    "peakMW": 65453.59,
-    "minMW": 44259.22,
+    "avgMW": 55639.84,
+    "peakMW": 61761.76,
+    "minMW": 43764.64,
     "readings": 96
   },
   {
     "code": "DE",
     "date": "2026-09-17",
-    "avgMW": 55763.36,
-    "peakMW": 63313.93,
-    "minMW": 44742.32,
+    "avgMW": 55852.74,
+    "peakMW": 62870.69,
+    "minMW": 44456.6,
     "readings": 96
   },
   {
     "code": "DE",
     "date": "2026-09-18",
-    "avgMW": 53410.98,
-    "peakMW": 63022.93,
-    "minMW": 42869.85,
+    "avgMW": 54598.99,
+    "peakMW": 63120.78,
+    "minMW": 44365.93,
     "readings": 96
   },
   {
     "code": "DE",
     "date": "2026-09-19",
-    "avgMW": 46148.51,
-    "peakMW": 52363.22,
-    "minMW": 40451.99,
+    "avgMW": 46702.94,
+    "peakMW": 52186.86,
+    "minMW": 40907.4,
     "readings": 96
   },
   {
     "code": "DE",
     "date": "2026-09-20",
-    "avgMW": 43934.42,
-    "peakMW": 50891.99,
-    "minMW": 35285.68,
+    "avgMW": 44370.48,
+    "peakMW": 51943.93,
+    "minMW": 36980.11,
     "readings": 96
   },
   {
     "code": "DE",
     "date": "2026-09-21",
-    "avgMW": 52556.34,
-    "peakMW": 61725.84,
-    "minMW": 39105.72,
+    "avgMW": 53823.59,
+    "peakMW": 62153.45,
+    "minMW": 41313.93,
     "readings": 96
   },
   {
     "code": "DE",
     "date": "2026-09-22",
-    "avgMW": 53381.71,
-    "peakMW": 62234.82,
-    "minMW": 43074.49,
+    "avgMW": 53327.58,
+    "peakMW": 61239.41,
+    "minMW": 43605.42,
     "readings": 96
   },
   {
     "code": "DE",
     "date": "2026-09-23",
-    "avgMW": 54350.15,
-    "peakMW": 62836.65,
-    "minMW": 43830.63,
+    "avgMW": 53364.73,
+    "peakMW": 61667.26,
+    "minMW": 42586.33,
     "readings": 96
   },
   {
     "code": "DE",
     "date": "2026-09-24",
-    "avgMW": 55270.65,
-    "peakMW": 63333.26,
-    "minMW": 43402.66,
+    "avgMW": 55126.2,
+    "peakMW": 63024.23,
+    "minMW": 43167.33,
     "readings": 96
   },
   {
     "code": "DE",
     "date": "2026-09-25",
-    "avgMW": 53473.52,
-    "peakMW": 64431.23,
-    "minMW": 43683.32,
+    "avgMW": 51943.65,
+    "peakMW": 61021.39,
+    "minMW": 41612.85,
     "readings": 96
   },
   {
     "code": "DE",
     "date": "2026-09-26",
-    "avgMW": 46173.03,
-    "peakMW": 51559.97,
-    "minMW": 39630.19,
+    "avgMW": 44671.17,
+    "peakMW": 50380.4,
+    "minMW": 38854.01,
     "readings": 96
   },
   {
     "code": "DE",
     "date": "2026-09-27",
-    "avgMW": 43140.52,
-    "peakMW": 50174.93,
-    "minMW": 36228.83,
+    "avgMW": 42808.75,
+    "peakMW": 53416.28,
+    "minMW": 34972.42,
     "readings": 96
   },
   {
     "code": "DE",
     "date": "2026-09-28",
-    "avgMW": 53517.87,
-    "peakMW": 62682.21,
-    "minMW": 40079.77,
+    "avgMW": 53455.89,
+    "peakMW": 62671.74,
+    "minMW": 41247.67,
     "readings": 96
   },
   {
     "code": "DE",
     "date": "2026-09-29",
-    "avgMW": 54543.82,
-    "peakMW": 62281.62,
-    "minMW": 42840.1,
+    "avgMW": 53803.08,
+    "peakMW": 62034.06,
+    "minMW": 41491.04,
     "readings": 96
   },
   {
     "code": "DE",
     "date": "2026-09-30",
-    "avgMW": 54801.91,
-    "peakMW": 63436.71,
-    "minMW": 41850.85,
+    "avgMW": 55426.96,
+    "peakMW": 65558.78,
+    "minMW": 43235.29,
     "readings": 96
   },
   {
@@ -4449,251 +4945,11 @@
   },
   {
     "code": "DE",
-    "date": "2026-11-01",
-    "avgMW": 48408.0,
-    "peakMW": 55462.41,
-    "minMW": 41106.75,
-    "readings": 96
-  },
-  {
-    "code": "DE",
-    "date": "2026-11-02",
-    "avgMW": 60463.16,
-    "peakMW": 69797.03,
-    "minMW": 44861.4,
-    "readings": 96
-  },
-  {
-    "code": "DE",
-    "date": "2026-11-03",
-    "avgMW": 60792.26,
-    "peakMW": 69778.06,
-    "minMW": 48318.07,
-    "readings": 96
-  },
-  {
-    "code": "DE",
-    "date": "2026-11-04",
-    "avgMW": 61163.87,
-    "peakMW": 70161.9,
-    "minMW": 47180.22,
-    "readings": 96
-  },
-  {
-    "code": "DE",
-    "date": "2026-11-05",
-    "avgMW": 60509.32,
-    "peakMW": 69761.37,
-    "minMW": 49030.69,
-    "readings": 96
-  },
-  {
-    "code": "DE",
-    "date": "2026-11-06",
-    "avgMW": 61573.43,
-    "peakMW": 69635.49,
-    "minMW": 49901.77,
-    "readings": 96
-  },
-  {
-    "code": "DE",
-    "date": "2026-11-07",
-    "avgMW": 54395.05,
-    "peakMW": 61219.46,
-    "minMW": 47457.06,
-    "readings": 96
-  },
-  {
-    "code": "DE",
-    "date": "2026-11-08",
-    "avgMW": 51354.46,
-    "peakMW": 59037.5,
-    "minMW": 43440.75,
-    "readings": 96
-  },
-  {
-    "code": "DE",
-    "date": "2026-11-09",
-    "avgMW": 62165.06,
-    "peakMW": 71577.43,
-    "minMW": 46962.15,
-    "readings": 96
-  },
-  {
-    "code": "DE",
-    "date": "2026-11-10",
-    "avgMW": 63350.2,
-    "peakMW": 71485.38,
-    "minMW": 49957.7,
-    "readings": 96
-  },
-  {
-    "code": "DE",
-    "date": "2026-11-11",
-    "avgMW": 63858.86,
-    "peakMW": 72377.22,
-    "minMW": 49255.7,
-    "readings": 96
-  },
-  {
-    "code": "DE",
-    "date": "2026-11-12",
-    "avgMW": 63153.85,
-    "peakMW": 72248.18,
-    "minMW": 49201.62,
-    "readings": 96
-  },
-  {
-    "code": "DE",
-    "date": "2026-11-13",
-    "avgMW": 61550.09,
-    "peakMW": 71763.32,
-    "minMW": 50063.01,
-    "readings": 96
-  },
-  {
-    "code": "DE",
-    "date": "2026-11-14",
-    "avgMW": 53060.33,
-    "peakMW": 59725.59,
-    "minMW": 46458.97,
-    "readings": 96
-  },
-  {
-    "code": "DE",
-    "date": "2026-11-15",
-    "avgMW": 50149.23,
-    "peakMW": 56801.9,
-    "minMW": 42946.66,
-    "readings": 96
-  },
-  {
-    "code": "DE",
-    "date": "2026-11-16",
-    "avgMW": 59729.23,
-    "peakMW": 69281.99,
-    "minMW": 44006.26,
-    "readings": 96
-  },
-  {
-    "code": "DE",
-    "date": "2026-11-17",
-    "avgMW": 62466.0,
-    "peakMW": 72433.43,
-    "minMW": 48477.55,
-    "readings": 96
-  },
-  {
-    "code": "DE",
-    "date": "2026-11-18",
-    "avgMW": 60661.14,
-    "peakMW": 69603.01,
-    "minMW": 46710.39,
-    "readings": 96
-  },
-  {
-    "code": "DE",
-    "date": "2026-11-19",
-    "avgMW": 61366.54,
-    "peakMW": 71345.06,
-    "minMW": 45136.41,
-    "readings": 96
-  },
-  {
-    "code": "DE",
-    "date": "2026-11-20",
-    "avgMW": 61454.4,
-    "peakMW": 71523.91,
-    "minMW": 48601.89,
-    "readings": 96
-  },
-  {
-    "code": "DE",
-    "date": "2026-11-21",
-    "avgMW": 53105.12,
-    "peakMW": 59937.7,
-    "minMW": 47137.08,
-    "readings": 96
-  },
-  {
-    "code": "DE",
-    "date": "2026-11-22",
-    "avgMW": 51779.2,
-    "peakMW": 60954.77,
-    "minMW": 41742.64,
-    "readings": 96
-  },
-  {
-    "code": "DE",
-    "date": "2026-11-23",
-    "avgMW": 63259.22,
-    "peakMW": 72386.76,
-    "minMW": 47291.35,
-    "readings": 96
-  },
-  {
-    "code": "DE",
-    "date": "2026-11-24",
-    "avgMW": 65833.31,
-    "peakMW": 73724.67,
-    "minMW": 52979.59,
-    "readings": 96
-  },
-  {
-    "code": "DE",
-    "date": "2026-11-25",
-    "avgMW": 67695.43,
-    "peakMW": 77178.31,
-    "minMW": 53555.4,
-    "readings": 96
-  },
-  {
-    "code": "DE",
-    "date": "2026-11-26",
-    "avgMW": 67673.01,
-    "peakMW": 76096.34,
-    "minMW": 53421.61,
-    "readings": 96
-  },
-  {
-    "code": "DE",
-    "date": "2026-11-27",
-    "avgMW": 66791.31,
-    "peakMW": 74585.15,
-    "minMW": 54547.06,
-    "readings": 96
-  },
-  {
-    "code": "DE",
-    "date": "2026-11-28",
-    "avgMW": 58453.87,
-    "peakMW": 64749.44,
-    "minMW": 51145.79,
-    "readings": 96
-  },
-  {
-    "code": "DE",
-    "date": "2026-11-29",
-    "avgMW": 56282.76,
-    "peakMW": 64342.32,
-    "minMW": 48566.14,
-    "readings": 96
-  },
-  {
-    "code": "DE",
-    "date": "2026-11-30",
-    "avgMW": 66261.4,
-    "peakMW": 75785.67,
-    "minMW": 48606.15,
-    "readings": 96
-  },
-  {
-    "code": "DE",
     "date": "2026-12-01",
-    "avgMW": 68525.58,
+    "avgMW": 69029.45,
     "peakMW": 77301.65,
     "minMW": 54545.82,
-    "readings": 96
+    "readings": 92
   },
   {
     "code": "DE",
@@ -4706,7 +4962,7 @@
   {
     "code": "DE",
     "date": "2026-12-03",
-    "avgMW": 66478.88,
+    "avgMW": 66479.48,
     "peakMW": 74341.67,
     "minMW": 53394.68,
     "readings": 96
@@ -4738,17 +4994,25 @@
   {
     "code": "DE",
     "date": "2026-12-07",
-    "avgMW": 68521.17,
-    "peakMW": 79027.37,
-    "minMW": 51823.45,
+    "avgMW": 68489.29,
+    "peakMW": 78975.7,
+    "minMW": 51827.76,
     "readings": 96
   },
   {
     "code": "DE",
     "date": "2026-12-08",
-    "avgMW": 67819.8,
-    "peakMW": 76132.5,
-    "minMW": 55763.43,
+    "avgMW": 68164.73,
+    "peakMW": 76316.41,
+    "minMW": 55773.43,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-12-09",
+    "avgMW": 68023.13,
+    "peakMW": 77462.86,
+    "minMW": 53295.19,
     "readings": 96
   },
   {
@@ -5001,235 +5265,11 @@
   },
   {
     "code": "LU",
-    "date": "2026-02-01",
-    "avgMW": 537.01,
-    "peakMW": 616.27,
-    "minMW": 455.08,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-02-02",
-    "avgMW": 644.85,
-    "peakMW": 765.63,
-    "minMW": 461.94,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-02-03",
-    "avgMW": 666.75,
-    "peakMW": 788.02,
-    "minMW": 505.25,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-02-04",
-    "avgMW": 656.87,
-    "peakMW": 752.64,
-    "minMW": 513.53,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-02-05",
-    "avgMW": 670.41,
-    "peakMW": 785.88,
-    "minMW": 518.58,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-02-06",
-    "avgMW": 652.74,
-    "peakMW": 772.78,
-    "minMW": 502.56,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-02-07",
-    "avgMW": 557.39,
-    "peakMW": 630.91,
-    "minMW": 485.32,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-02-08",
-    "avgMW": 540.12,
-    "peakMW": 615.73,
-    "minMW": 473.77,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-02-09",
-    "avgMW": 649.0,
-    "peakMW": 764.47,
-    "minMW": 471.67,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-02-10",
-    "avgMW": 650.49,
-    "peakMW": 758.11,
-    "minMW": 506.37,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-02-11",
-    "avgMW": 622.47,
-    "peakMW": 738.89,
-    "minMW": 463.33,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-02-12",
-    "avgMW": 633.05,
-    "peakMW": 746.23,
-    "minMW": 481.54,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-02-13",
-    "avgMW": 615.58,
-    "peakMW": 724.19,
-    "minMW": 466.23,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-02-14",
-    "avgMW": 563.71,
-    "peakMW": 647.8,
-    "minMW": 477.4,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-02-15",
-    "avgMW": 542.5,
-    "peakMW": 629.13,
-    "minMW": 469.61,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-02-16",
-    "avgMW": 621.69,
-    "peakMW": 729.08,
-    "minMW": 472.79,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-02-17",
-    "avgMW": 632.29,
-    "peakMW": 725.98,
-    "minMW": 497.9,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-02-18",
-    "avgMW": 644.39,
-    "peakMW": 734.93,
-    "minMW": 511.61,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-02-19",
-    "avgMW": 646.42,
-    "peakMW": 742.94,
-    "minMW": 507.57,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-02-20",
-    "avgMW": 627.02,
-    "peakMW": 731.9,
-    "minMW": 486.34,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-02-21",
-    "avgMW": 530.33,
-    "peakMW": 593.43,
-    "minMW": 471.73,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-02-22",
-    "avgMW": 511.94,
-    "peakMW": 602.89,
-    "minMW": 433.19,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-02-23",
-    "avgMW": 599.58,
-    "peakMW": 700.5,
-    "minMW": 439.49,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-02-24",
-    "avgMW": 612.81,
-    "peakMW": 705.87,
-    "minMW": 461.8,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-02-25",
-    "avgMW": 605.63,
-    "peakMW": 703.78,
-    "minMW": 469.04,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-02-26",
-    "avgMW": 599.93,
-    "peakMW": 695.64,
-    "minMW": 470.99,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-02-27",
-    "avgMW": 581.75,
-    "peakMW": 668.92,
-    "minMW": 456.03,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-02-28",
-    "avgMW": 519.71,
-    "peakMW": 599.95,
-    "minMW": 442.35,
-    "readings": 96
-  },
-  {
-    "code": "LU",
     "date": "2026-03-01",
-    "avgMW": 493.37,
+    "avgMW": 493.91,
     "peakMW": 579.42,
     "minMW": 439.5,
-    "readings": 96
+    "readings": 92
   },
   {
     "code": "LU",
@@ -6937,259 +6977,11 @@
   },
   {
     "code": "LU",
-    "date": "2026-10-01",
-    "avgMW": 583.82,
-    "peakMW": 703.3,
-    "minMW": 430.48,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-10-02",
-    "avgMW": 557.65,
-    "peakMW": 652.68,
-    "minMW": 435.95,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-10-03",
-    "avgMW": 475.48,
-    "peakMW": 546.0,
-    "minMW": 411.83,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-10-04",
-    "avgMW": 451.1,
-    "peakMW": 528.92,
-    "minMW": 387.33,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-10-05",
-    "avgMW": 540.99,
-    "peakMW": 636.56,
-    "minMW": 388.13,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-10-06",
-    "avgMW": 523.51,
-    "peakMW": 622.25,
-    "minMW": 393.98,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-10-07",
-    "avgMW": 533.44,
-    "peakMW": 622.87,
-    "minMW": 409.26,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-10-08",
-    "avgMW": 582.54,
-    "peakMW": 688.34,
-    "minMW": 439.45,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-10-09",
-    "avgMW": 593.38,
-    "peakMW": 701.02,
-    "minMW": 437.42,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-10-10",
-    "avgMW": 498.3,
-    "peakMW": 569.03,
-    "minMW": 435.39,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-10-11",
-    "avgMW": 471.94,
-    "peakMW": 558.42,
-    "minMW": 398.45,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-10-12",
-    "avgMW": 561.93,
-    "peakMW": 671.87,
-    "minMW": 410.13,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-10-13",
-    "avgMW": 590.68,
-    "peakMW": 701.42,
-    "minMW": 432.23,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-10-14",
-    "avgMW": 585.18,
-    "peakMW": 684.68,
-    "minMW": 448.5,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-10-15",
-    "avgMW": 581.29,
-    "peakMW": 680.88,
-    "minMW": 450.87,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-10-16",
-    "avgMW": 572.54,
-    "peakMW": 677.69,
-    "minMW": 439.61,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-10-17",
-    "avgMW": 503.07,
-    "peakMW": 575.92,
-    "minMW": 430.5,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-10-18",
-    "avgMW": 492.49,
-    "peakMW": 581.61,
-    "minMW": 415.84,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-10-19",
-    "avgMW": 590.55,
-    "peakMW": 710.7,
-    "minMW": 418.13,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-10-20",
-    "avgMW": 603.09,
-    "peakMW": 713.59,
-    "minMW": 455.73,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-10-21",
-    "avgMW": 608.53,
-    "peakMW": 703.45,
-    "minMW": 452.43,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-10-22",
-    "avgMW": 622.32,
-    "peakMW": 725.35,
-    "minMW": 469.16,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-10-23",
-    "avgMW": 606.66,
-    "peakMW": 715.68,
-    "minMW": 452.63,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-10-24",
-    "avgMW": 539.59,
-    "peakMW": 619.66,
-    "minMW": 469.8,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-10-25",
-    "avgMW": 506.62,
-    "peakMW": 598.44,
-    "minMW": 429.3,
-    "readings": 100
-  },
-  {
-    "code": "LU",
-    "date": "2026-10-26",
-    "avgMW": 594.91,
-    "peakMW": 692.71,
-    "minMW": 438.87,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-10-27",
-    "avgMW": 583.85,
-    "peakMW": 681.07,
-    "minMW": 445.95,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-10-28",
-    "avgMW": 592.75,
-    "peakMW": 695.58,
-    "minMW": 447.08,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-10-29",
-    "avgMW": 601.94,
-    "peakMW": 693.14,
-    "minMW": 474.71,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-10-30",
-    "avgMW": 593.26,
-    "peakMW": 677.34,
-    "minMW": 473.68,
-    "readings": 96
-  },
-  {
-    "code": "LU",
-    "date": "2026-10-31",
-    "avgMW": 512.22,
-    "peakMW": 586.55,
-    "minMW": 456.03,
-    "readings": 96
-  },
-  {
-    "code": "LU",
     "date": "2026-11-01",
-    "avgMW": 481.76,
+    "avgMW": 482.55,
     "peakMW": 566.36,
     "minMW": 427.53,
-    "readings": 96
+    "readings": 92
   },
   {
     "code": "LU",
@@ -7442,8 +7234,8 @@
   {
     "code": "LU",
     "date": "2026-12-03",
-    "avgMW": 677.7,
-    "peakMW": 792.56,
+    "avgMW": 678.3,
+    "peakMW": 814.46,
     "minMW": 518.67,
     "readings": 96
   },
@@ -7474,17 +7266,25 @@
   {
     "code": "LU",
     "date": "2026-12-07",
-    "avgMW": 742.81,
-    "peakMW": 887.88,
-    "minMW": 501.4,
+    "avgMW": 710.93,
+    "peakMW": 831.15,
+    "minMW": 516.6,
     "readings": 96
   },
   {
     "code": "LU",
     "date": "2026-12-08",
-    "avgMW": 740.09,
-    "peakMW": 852.36,
+    "avgMW": 740.11,
+    "peakMW": 852.4,
     "minMW": 566.84,
+    "readings": 96
+  },
+  {
+    "code": "LU",
+    "date": "2026-12-09",
+    "avgMW": 723.9,
+    "peakMW": 849.53,
+    "minMW": 564.38,
     "readings": 96
   },
   {
@@ -9921,74 +9721,242 @@
   },
   {
     "code": "NL",
-    "date": "2026-12-01",
-    "avgMW": 11638.38,
-    "peakMW": 13351.92,
-    "minMW": 10259.25,
-    "readings": 92
-  },
-  {
-    "code": "NL",
-    "date": "2026-12-02",
-    "avgMW": 12333.64,
-    "peakMW": 14375.33,
-    "minMW": 9892.08,
+    "date": "2026-11-01",
+    "avgMW": 13239.17,
+    "peakMW": 16098.71,
+    "minMW": 11342.02,
     "readings": 96
   },
   {
     "code": "NL",
-    "date": "2026-12-03",
-    "avgMW": 12751.09,
-    "peakMW": 14293.53,
-    "minMW": 11178.54,
+    "date": "2026-11-02",
+    "avgMW": 14892.87,
+    "peakMW": 18292.43,
+    "minMW": 11291.61,
     "readings": 96
   },
   {
     "code": "NL",
-    "date": "2026-12-04",
-    "avgMW": 12730.06,
-    "peakMW": 14405.43,
-    "minMW": 11517.6,
+    "date": "2026-11-03",
+    "avgMW": 15215.42,
+    "peakMW": 18637.21,
+    "minMW": 11803.54,
     "readings": 96
   },
   {
     "code": "NL",
-    "date": "2026-12-05",
-    "avgMW": 12236.6,
-    "peakMW": 13342.75,
-    "minMW": 11295.43,
+    "date": "2026-11-04",
+    "avgMW": 15313.95,
+    "peakMW": 18700.04,
+    "minMW": 12234.44,
     "readings": 96
   },
   {
     "code": "NL",
-    "date": "2026-12-06",
-    "avgMW": 12016.17,
-    "peakMW": 13112.67,
-    "minMW": 11232.0,
+    "date": "2026-11-05",
+    "avgMW": 15244.51,
+    "peakMW": 18544.59,
+    "minMW": 12551.74,
     "readings": 96
   },
   {
     "code": "NL",
-    "date": "2026-12-07",
-    "avgMW": 12976.04,
-    "peakMW": 14792.53,
-    "minMW": 11348.01,
+    "date": "2026-11-06",
+    "avgMW": 15213.62,
+    "peakMW": 18295.08,
+    "minMW": 12569.08,
     "readings": 96
   },
   {
     "code": "NL",
-    "date": "2026-12-08",
-    "avgMW": 13363.38,
-    "peakMW": 15123.23,
-    "minMW": 11473.95,
-    "readings": 91
+    "date": "2026-11-07",
+    "avgMW": 14287.44,
+    "peakMW": 16908.56,
+    "minMW": 12303.91,
+    "readings": 96
   },
   {
     "code": "NL",
-    "date": "2026-12-09",
-    "avgMW": 12433.87,
-    "peakMW": 13942.73,
-    "minMW": 10641.82,
-    "readings": 77
+    "date": "2026-11-08",
+    "avgMW": 13737.96,
+    "peakMW": 16380.85,
+    "minMW": 11501.23,
+    "readings": 96
+  },
+  {
+    "code": "NL",
+    "date": "2026-11-09",
+    "avgMW": 14989.29,
+    "peakMW": 18601.8,
+    "minMW": 9595.0,
+    "readings": 96
+  },
+  {
+    "code": "NL",
+    "date": "2026-11-10",
+    "avgMW": 15736.12,
+    "peakMW": 19194.65,
+    "minMW": 11953.78,
+    "readings": 96
+  },
+  {
+    "code": "NL",
+    "date": "2026-11-11",
+    "avgMW": 16111.51,
+    "peakMW": 19385.66,
+    "minMW": 13008.74,
+    "readings": 96
+  },
+  {
+    "code": "NL",
+    "date": "2026-11-12",
+    "avgMW": 15558.84,
+    "peakMW": 19103.7,
+    "minMW": 11125.54,
+    "readings": 96
+  },
+  {
+    "code": "NL",
+    "date": "2026-11-13",
+    "avgMW": 11762.47,
+    "peakMW": 13917.43,
+    "minMW": 9902.12,
+    "readings": 96
+  },
+  {
+    "code": "NL",
+    "date": "2026-11-14",
+    "avgMW": 10878.99,
+    "peakMW": 12589.8,
+    "minMW": 8592.04,
+    "readings": 96
+  },
+  {
+    "code": "NL",
+    "date": "2026-11-15",
+    "avgMW": 11257.97,
+    "peakMW": 12471.69,
+    "minMW": 10484.13,
+    "readings": 96
+  },
+  {
+    "code": "NL",
+    "date": "2026-11-16",
+    "avgMW": 11553.32,
+    "peakMW": 14132.63,
+    "minMW": 9907.36,
+    "readings": 96
+  },
+  {
+    "code": "NL",
+    "date": "2026-11-17",
+    "avgMW": 12386.54,
+    "peakMW": 13942.93,
+    "minMW": 10963.45,
+    "readings": 96
+  },
+  {
+    "code": "NL",
+    "date": "2026-11-18",
+    "avgMW": 11884.75,
+    "peakMW": 14224.73,
+    "minMW": 9652.56,
+    "readings": 96
+  },
+  {
+    "code": "NL",
+    "date": "2026-11-19",
+    "avgMW": 12636.43,
+    "peakMW": 14679.13,
+    "minMW": 10804.74,
+    "readings": 96
+  },
+  {
+    "code": "NL",
+    "date": "2026-11-20",
+    "avgMW": 12700.97,
+    "peakMW": 14309.53,
+    "minMW": 11400.84,
+    "readings": 96
+  },
+  {
+    "code": "NL",
+    "date": "2026-11-21",
+    "avgMW": 11415.94,
+    "peakMW": 13363.54,
+    "minMW": 9716.16,
+    "readings": 96
+  },
+  {
+    "code": "NL",
+    "date": "2026-11-22",
+    "avgMW": 11247.9,
+    "peakMW": 12896.81,
+    "minMW": 8312.9,
+    "readings": 96
+  },
+  {
+    "code": "NL",
+    "date": "2026-11-23",
+    "avgMW": 13130.32,
+    "peakMW": 15787.93,
+    "minMW": 11252.1,
+    "readings": 96
+  },
+  {
+    "code": "NL",
+    "date": "2026-11-24",
+    "avgMW": 12830.93,
+    "peakMW": 15026.03,
+    "minMW": 10643.82,
+    "readings": 96
+  },
+  {
+    "code": "NL",
+    "date": "2026-11-25",
+    "avgMW": 12319.13,
+    "peakMW": 14668.63,
+    "minMW": 10700.18,
+    "readings": 96
+  },
+  {
+    "code": "NL",
+    "date": "2026-11-26",
+    "avgMW": 12804.85,
+    "peakMW": 15428.03,
+    "minMW": 10131.98,
+    "readings": 96
+  },
+  {
+    "code": "NL",
+    "date": "2026-11-27",
+    "avgMW": 13024.28,
+    "peakMW": 15721.53,
+    "minMW": 10575.31,
+    "readings": 96
+  },
+  {
+    "code": "NL",
+    "date": "2026-11-28",
+    "avgMW": 11628.0,
+    "peakMW": 13093.03,
+    "minMW": 10452.04,
+    "readings": 96
+  },
+  {
+    "code": "NL",
+    "date": "2026-11-29",
+    "avgMW": 12011.46,
+    "peakMW": 13660.23,
+    "minMW": 10435.1,
+    "readings": 96
+  },
+  {
+    "code": "NL",
+    "date": "2026-11-30",
+    "avgMW": 12658.38,
+    "peakMW": 14710.33,
+    "minMW": 10476.63,
+    "readings": 96
   }
 ]
