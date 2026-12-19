@@ -4188,6 +4188,12 @@
     "gwhPerDay": 603.548
   },
   {
+    "origin": "Algeria",
+    "label": "Mazara del Vallo (IT) - Transmed",
+    "date": "2026-12-18",
+    "gwhPerDay": 602.11
+  },
+  {
     "origin": "Azerbaijan",
     "label": "Kipoi (GR) - TAP/TANAP",
     "date": "2026-01-01",
@@ -6297,7 +6303,13 @@
     "origin": "Azerbaijan",
     "label": "Kipoi (GR) - TAP/TANAP",
     "date": "2026-12-18",
-    "gwhPerDay": 278.461
+    "gwhPerDay": 393.248
+  },
+  {
+    "origin": "Azerbaijan",
+    "label": "Kipoi (GR) - TAP/TANAP",
+    "date": "2026-12-19",
+    "gwhPerDay": 98.582
   },
   {
     "origin": "Norway",
@@ -12619,6 +12631,12 @@
   },
   {
     "origin": "Norway",
+    "label": "Emden EPT1 (DE)",
+    "date": "2026-12-18",
+    "gwhPerDay": 327.123
+  },
+  {
+    "origin": "Norway",
     "label": "St Fergus (UK)",
     "date": "2026-01-01",
     "gwhPerDay": 800.132
@@ -16828,5 +16846,11 @@
     "label": "Zeebrugge (BE)",
     "date": "2026-12-17",
     "gwhPerDay": 482.158
+  },
+  {
+    "origin": "Norway",
+    "label": "Zeebrugge (BE)",
+    "date": "2026-12-18",
+    "gwhPerDay": 472.217
   }
 ]

@@ -1755,6 +1755,11 @@
     "gwhPerDay": 603.548
   },
   {
+    "origin": "Algeria",
+    "date": "2026-12-18",
+    "gwhPerDay": 602.11
+  },
+  {
     "origin": "Azerbaijan",
     "date": "2026-01-01",
     "gwhPerDay": 345.834
@@ -3512,7 +3517,12 @@
   {
     "origin": "Azerbaijan",
     "date": "2026-12-18",
-    "gwhPerDay": 278.461
+    "gwhPerDay": 393.248
+  },
+  {
+    "origin": "Azerbaijan",
+    "date": "2026-12-19",
+    "gwhPerDay": 98.582
   },
   {
     "origin": "Norway",
@@ -5268,5 +5278,10 @@
     "origin": "Norway",
     "date": "2026-12-17",
     "gwhPerDay": 2552.457
+  },
+  {
+    "origin": "Norway",
+    "date": "2026-12-18",
+    "gwhPerDay": 799.34
   }
 ]
