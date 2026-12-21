@@ -2084,6 +2084,12 @@
   {
     "origin": "Algeria",
     "label": "Almeria (ES) - Medgaz",
+    "date": "2026-12-17",
+    "gwhPerDay": 250.127
+  },
+  {
+    "origin": "Algeria",
+    "label": "Almeria (ES) - Medgaz",
     "date": "2026-12-18",
     "gwhPerDay": 249.847
   },
@@ -4212,6 +4218,12 @@
     "gwhPerDay": 628.352
   },
   {
+    "origin": "Algeria",
+    "label": "Mazara del Vallo (IT) - Transmed",
+    "date": "2026-12-20",
+    "gwhPerDay": 591.892
+  },
+  {
     "origin": "Azerbaijan",
     "label": "Kipoi (GR) - TAP/TANAP",
     "date": "2026-01-01",
@@ -6333,7 +6345,13 @@
     "origin": "Azerbaijan",
     "label": "Kipoi (GR) - TAP/TANAP",
     "date": "2026-12-20",
-    "gwhPerDay": 279.212
+    "gwhPerDay": 393.32
+  },
+  {
+    "origin": "Azerbaijan",
+    "label": "Kipoi (GR) - TAP/TANAP",
+    "date": "2026-12-21",
+    "gwhPerDay": 147.5
   },
   {
     "origin": "Norway",
@@ -8452,6 +8470,12 @@
     "label": "Dunkerque (FR)",
     "date": "2026-12-19",
     "gwhPerDay": 444.169
+  },
+  {
+    "origin": "Norway",
+    "label": "Dunkerque (FR)",
+    "date": "2026-12-20",
+    "gwhPerDay": 382.613
   },
   {
     "origin": "Norway",
@@ -12399,181 +12423,181 @@
     "origin": "Norway",
     "label": "Emden EPT1 (DE)",
     "date": "2026-11-01",
-    "gwhPerDay": 292.003
+    "gwhPerDay": 292.045
   },
   {
     "origin": "Norway",
     "label": "Emden EPT1 (DE)",
     "date": "2026-11-02",
-    "gwhPerDay": 315.394
+    "gwhPerDay": 315.364
   },
   {
     "origin": "Norway",
     "label": "Emden EPT1 (DE)",
     "date": "2026-11-03",
-    "gwhPerDay": 325.294
+    "gwhPerDay": 325.339
   },
   {
     "origin": "Norway",
     "label": "Emden EPT1 (DE)",
     "date": "2026-11-04",
-    "gwhPerDay": 307.709
+    "gwhPerDay": 307.713
   },
   {
     "origin": "Norway",
     "label": "Emden EPT1 (DE)",
     "date": "2026-11-05",
-    "gwhPerDay": 320.808
+    "gwhPerDay": 320.876
   },
   {
     "origin": "Norway",
     "label": "Emden EPT1 (DE)",
     "date": "2026-11-06",
-    "gwhPerDay": 315.861
+    "gwhPerDay": 315.928
   },
   {
     "origin": "Norway",
     "label": "Emden EPT1 (DE)",
     "date": "2026-11-07",
-    "gwhPerDay": 329.265
+    "gwhPerDay": 329.304
   },
   {
     "origin": "Norway",
     "label": "Emden EPT1 (DE)",
     "date": "2026-11-08",
-    "gwhPerDay": 325.094
+    "gwhPerDay": 325.102
   },
   {
     "origin": "Norway",
     "label": "Emden EPT1 (DE)",
     "date": "2026-11-09",
-    "gwhPerDay": 320.813
+    "gwhPerDay": 320.857
   },
   {
     "origin": "Norway",
     "label": "Emden EPT1 (DE)",
     "date": "2026-11-10",
-    "gwhPerDay": 320.784
+    "gwhPerDay": 320.778
   },
   {
     "origin": "Norway",
     "label": "Emden EPT1 (DE)",
     "date": "2026-11-11",
-    "gwhPerDay": 322.427
+    "gwhPerDay": 322.468
   },
   {
     "origin": "Norway",
     "label": "Emden EPT1 (DE)",
     "date": "2026-11-12",
-    "gwhPerDay": 316.822
+    "gwhPerDay": 316.812
   },
   {
     "origin": "Norway",
     "label": "Emden EPT1 (DE)",
     "date": "2026-11-13",
-    "gwhPerDay": 322.449
+    "gwhPerDay": 322.507
   },
   {
     "origin": "Norway",
     "label": "Emden EPT1 (DE)",
     "date": "2026-11-14",
-    "gwhPerDay": 320.058
+    "gwhPerDay": 320.13
   },
   {
     "origin": "Norway",
     "label": "Emden EPT1 (DE)",
     "date": "2026-11-15",
-    "gwhPerDay": 303.704
+    "gwhPerDay": 303.724
   },
   {
     "origin": "Norway",
     "label": "Emden EPT1 (DE)",
     "date": "2026-11-16",
-    "gwhPerDay": 299.369
+    "gwhPerDay": 299.396
   },
   {
     "origin": "Norway",
     "label": "Emden EPT1 (DE)",
     "date": "2026-11-17",
-    "gwhPerDay": 313.997
+    "gwhPerDay": 313.974
   },
   {
     "origin": "Norway",
     "label": "Emden EPT1 (DE)",
     "date": "2026-11-18",
-    "gwhPerDay": 322.014
+    "gwhPerDay": 322.029
   },
   {
     "origin": "Norway",
     "label": "Emden EPT1 (DE)",
     "date": "2026-11-19",
-    "gwhPerDay": 311.318
+    "gwhPerDay": 311.387
   },
   {
     "origin": "Norway",
     "label": "Emden EPT1 (DE)",
     "date": "2026-11-20",
-    "gwhPerDay": 288.056
+    "gwhPerDay": 288.06
   },
   {
     "origin": "Norway",
     "label": "Emden EPT1 (DE)",
     "date": "2026-11-21",
-    "gwhPerDay": 270.818
+    "gwhPerDay": 270.838
   },
   {
     "origin": "Norway",
     "label": "Emden EPT1 (DE)",
     "date": "2026-11-22",
-    "gwhPerDay": 287.756
+    "gwhPerDay": 287.715
   },
   {
     "origin": "Norway",
     "label": "Emden EPT1 (DE)",
     "date": "2026-11-23",
-    "gwhPerDay": 299.574
+    "gwhPerDay": 299.616
   },
   {
     "origin": "Norway",
     "label": "Emden EPT1 (DE)",
     "date": "2026-11-24",
-    "gwhPerDay": 316.479
+    "gwhPerDay": 316.48
   },
   {
     "origin": "Norway",
     "label": "Emden EPT1 (DE)",
     "date": "2026-11-25",
-    "gwhPerDay": 324.465
+    "gwhPerDay": 324.528
   },
   {
     "origin": "Norway",
     "label": "Emden EPT1 (DE)",
     "date": "2026-11-26",
-    "gwhPerDay": 322.836
+    "gwhPerDay": 322.862
   },
   {
     "origin": "Norway",
     "label": "Emden EPT1 (DE)",
     "date": "2026-11-27",
-    "gwhPerDay": 307.057
+    "gwhPerDay": 307.103
   },
   {
     "origin": "Norway",
     "label": "Emden EPT1 (DE)",
     "date": "2026-11-28",
-    "gwhPerDay": 320.105
+    "gwhPerDay": 320.169
   },
   {
     "origin": "Norway",
     "label": "Emden EPT1 (DE)",
     "date": "2026-11-29",
-    "gwhPerDay": 318.914
+    "gwhPerDay": 318.98
   },
   {
     "origin": "Norway",
     "label": "Emden EPT1 (DE)",
     "date": "2026-11-30",
-    "gwhPerDay": 322.914
+    "gwhPerDay": 322.892
   },
   {
     "origin": "Norway",
@@ -12688,6 +12712,12 @@
     "label": "Emden EPT1 (DE)",
     "date": "2026-12-19",
     "gwhPerDay": 324.366
+  },
+  {
+    "origin": "Norway",
+    "label": "Emden EPT1 (DE)",
+    "date": "2026-12-20",
+    "gwhPerDay": 319.747
   },
   {
     "origin": "Norway",
@@ -16924,5 +16954,11 @@
     "label": "Zeebrugge (BE)",
     "date": "2026-12-19",
     "gwhPerDay": 472.912
+  },
+  {
+    "origin": "Norway",
+    "label": "Zeebrugge (BE)",
+    "date": "2026-12-20",
+    "gwhPerDay": 481.191
   }
 ]
