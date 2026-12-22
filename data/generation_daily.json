@@ -1,11 +1,2739 @@
 [
   {
     "code": "BE",
+    "date": "2026-01-01",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 242.51
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-01",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 1014.08
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-01",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 76.04
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-01",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 36.8
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-01",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2068.32
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-01",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 108.54
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-01",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 247.87
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-01",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 2139.34
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-01",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 1974.82
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-01",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 308.35
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-01",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 74.49
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-02",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 240.3
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-02",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 1910.28
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-02",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 83.38
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-02",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 35.63
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-02",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2070.1
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-02",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 530.34
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-02",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 244.76
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-02",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 1862.14
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-02",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 1570.65
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-02",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 307.99
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-02",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 111.09
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-03",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 267.59
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-03",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 2819.11
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-03",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 85.36
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-03",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 6.01
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-03",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2071.23
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-03",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 254.41
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-03",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 245.99
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-03",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 1825.37
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-03",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 921.77
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-03",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 311.5
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-03",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 77.05
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-04",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 264.84
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-04",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 3580.29
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-04",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 73.13
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-04",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 7.02
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-04",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2071.1
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-04",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 505.13
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-04",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 231.24
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-04",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 1348.97
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-04",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 774.7
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-04",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 317.03
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-04",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 78.59
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-05",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 263.12
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-05",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 5402.54
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-05",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 77.78
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-05",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 36.65
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-05",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2070.35
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-05",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 150.77
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-05",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 234.0
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-05",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 993.73
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-05",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 713.85
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-05",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 327.46
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-05",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 98.63
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-06",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 276.96
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-06",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 5646.34
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-06",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 88.63
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-06",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 6.98
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-06",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2069.8
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-06",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 360.47
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-06",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 229.53
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-06",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 816.56
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-06",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 443.51
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-06",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 309.42
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-06",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 95.39
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-07",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 281.17
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-07",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 5053.26
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-07",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 92.14
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-07",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 3.62
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-07",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2069.49
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-07",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 82.59
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-07",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 231.39
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-07",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 2045.72
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-07",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 1488.89
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-07",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 291.41
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-07",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 54.36
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-08",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 277.8
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-08",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 5258.37
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-08",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 98.11
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-08",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 0.59
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-08",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2067.02
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-08",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 128.53
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-08",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 217.64
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-08",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 580.82
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-08",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 798.71
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-08",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 313.24
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-08",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 89.81
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-09",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 273.26
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-09",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 1786.1
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-09",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 98.04
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-09",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 1.88
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-09",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2068.58
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-09",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 53.34
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-09",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 210.99
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-09",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 1255.72
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-09",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 2030.05
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-09",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 297.63
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-09",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 96.5
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-10",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 273.26
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-10",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 3095.68
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-10",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 87.0
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-10",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 2.21
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-10",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2071.81
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-10",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 11.65
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-10",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 241.43
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-10",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 1019.88
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-10",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 257.24
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-10",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 294.05
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-10",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 80.07
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-11",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 261.56
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-11",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 3505.63
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-11",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 79.1
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-11",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 2.38
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-11",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2071.1
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-11",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 226.82
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-11",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 243.14
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-11",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 1146.75
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-11",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 771.03
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-11",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 298.9
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-11",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 59.21
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-12",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 271.46
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-12",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 4176.6
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-12",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 95.35
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-12",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 2.01
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-12",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2065.47
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-12",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 91.18
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-12",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 229.25
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-12",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 1915.86
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-12",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 1513.03
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-12",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 273.88
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-12",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 86.28
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-13",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 260.12
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-13",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 4236.99
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-13",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 88.46
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-13",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 16.66
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-13",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2059.39
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-13",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 209.19
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-13",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 235.16
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-13",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 1323.39
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-13",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 1155.65
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-13",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 277.97
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-13",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 70.29
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-14",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 259.29
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-14",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 4285.85
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-14",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 87.47
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-14",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 16.71
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-14",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2060.52
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-14",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 142.91
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-14",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 249.1
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-14",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 309.04
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-14",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 625.67
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-14",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 312.86
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-14",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 73.21
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-15",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 256.65
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-15",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 3674.37
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-15",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 84.14
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-15",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 18.97
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-15",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2060.67
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-15",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 187.04
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-15",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 247.22
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-15",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 1776.98
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-15",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 1687.68
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-15",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 298.09
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-15",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 53.28
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-16",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 265.21
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-16",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 3739.73
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-16",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 81.78
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-16",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 37.31
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-16",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2058.85
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-16",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 398.8
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-16",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 244.31
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-16",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 836.45
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-16",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 959.09
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-16",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 298.42
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-16",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 72.24
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-17",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 265.52
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-17",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 4070.57
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-17",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 89.94
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-17",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 2.62
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-17",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2063.78
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-17",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 664.26
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-17",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 251.37
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-17",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 59.13
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-17",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 420.73
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-17",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 280.0
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-17",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 57.89
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-18",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 268.61
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-18",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 3419.78
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-18",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 83.06
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-18",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 2.93
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-18",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2066.92
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-18",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 783.18
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-18",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 241.74
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-18",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 161.68
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-18",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 394.54
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-18",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 325.52
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-18",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 53.15
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-19",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 265.11
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-19",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 4849.95
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-19",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 81.01
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-19",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 57.99
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-19",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2066.5
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-19",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 575.94
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-19",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 221.01
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-19",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 320.4
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-19",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 237.8
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-19",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 296.95
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-19",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 90.11
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-20",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 265.14
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-20",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 4675.65
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-20",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 82.97
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-20",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 59.89
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-20",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2062.57
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-20",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 657.7
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-20",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 221.94
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-20",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 1064.31
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-20",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 497.69
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-20",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 255.13
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-20",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 89.76
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-21",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 276.37
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-21",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 2737.48
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-21",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 86.29
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-21",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 58.36
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-21",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2067.27
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-21",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 480.56
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-21",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 225.02
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-21",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 1860.92
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-21",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 1520.67
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-21",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 303.33
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-21",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 91.36
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-22",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 271.84
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-22",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 2862.19
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-22",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 87.54
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-22",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 54.12
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-22",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2070.19
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-22",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 523.4
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-22",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 230.03
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-22",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 792.24
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-22",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 1004.39
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-22",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 306.64
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-22",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 82.98
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-23",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 277.67
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-23",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 2293.14
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-23",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 88.71
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-23",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 51.49
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-23",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2074.55
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-23",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 302.16
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-23",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 232.37
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-23",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 861.02
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-23",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 937.29
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-23",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 272.65
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-23",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 78.79
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-24",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 277.42
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-24",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 2460.65
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-24",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 93.12
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-24",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 1.61
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-24",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2074.83
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-24",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 940.18
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-24",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 245.98
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-24",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 732.18
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-24",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 571.78
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-24",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 312.25
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-24",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 87.62
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-25",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 273.34
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-25",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 2790.54
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-25",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 92.5
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-25",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 1.82
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-25",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2075.89
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-25",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 489.68
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-25",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 238.11
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-25",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 312.95
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-25",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 390.34
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-25",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 238.6
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-25",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 77.25
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-26",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 263.29
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-26",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 4931.57
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-26",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 86.39
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-26",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 49.74
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-26",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2074.41
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-26",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 137.59
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-26",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 230.18
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-26",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 130.98
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-26",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 92.17
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-26",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 241.01
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-26",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 81.36
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-27",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 331.64
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-27",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 4133.2
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-27",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 87.84
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-27",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 47.57
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-27",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2070.56
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-27",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 114.45
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-27",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 226.71
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-27",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 1174.02
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-27",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 924.37
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-27",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 185.38
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-27",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 66.39
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-28",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 355.02
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-28",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 4854.91
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-28",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 87.22
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-28",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 45.82
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-28",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2071.68
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-28",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 190.37
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-28",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 231.29
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-28",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 46.97
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-28",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 116.9
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-28",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 26.47
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-28",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 91.98
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-29",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 258.72
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-29",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 5050.44
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-29",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 86.35
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-29",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 44.58
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-29",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2076.52
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-29",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 98.27
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-29",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 225.51
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-29",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 83.37
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-29",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 91.94
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-29",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 197.19
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-29",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 89.41
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-30",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 244.44
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-30",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 3487.85
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-30",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 87.3
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-30",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 44.69
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-30",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2072.2
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-30",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 501.27
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-30",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 216.78
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-30",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 760.75
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-30",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 747.13
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-30",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 260.56
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-30",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 93.3
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-31",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 266.23
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-31",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 2198.27
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-31",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 91.19
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-31",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 51.42
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-31",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2067.86
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-31",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 753.39
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-31",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 240.61
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-31",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 320.97
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-31",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 462.13
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-31",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 291.01
+  },
+  {
+    "code": "BE",
+    "date": "2026-01-31",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 68.63
+  },
+  {
+    "code": "BE",
     "date": "2026-02-01",
     "psrType": "B01",
     "productionType": "Biomass",
     "isRenewable": true,
-    "avgMW": 264.02
+    "avgMW": 263.84
   },
   {
     "code": "BE",
@@ -13,7 +2741,7 @@
     "psrType": "B04",
     "productionType": "Natural gas",
     "isRenewable": false,
-    "avgMW": 1981.59
+    "avgMW": 1960.85
   },
   {
     "code": "BE",
@@ -21,7 +2749,7 @@
     "psrType": "B06",
     "productionType": "Fossil oil",
     "isRenewable": false,
-    "avgMW": 87.15
+    "avgMW": 87.1
   },
   {
     "code": "BE",
@@ -29,7 +2757,7 @@
     "psrType": "B11",
     "productionType": "Hydro run-of-river",
     "isRenewable": true,
-    "avgMW": 53.9
+    "avgMW": 53.97
   },
   {
     "code": "BE",
@@ -37,7 +2765,7 @@
     "psrType": "B14",
     "productionType": "Nuclear",
     "isRenewable": false,
-    "avgMW": 2072.2
+    "avgMW": 2072.22
   },
   {
     "code": "BE",
@@ -53,7 +2781,7 @@
     "psrType": "B17",
     "productionType": "Waste",
     "isRenewable": false,
-    "avgMW": 247.93
+    "avgMW": 248.06
   },
   {
     "code": "BE",
@@ -61,7 +2789,7 @@
     "psrType": "B18",
     "productionType": "Wind offshore",
     "isRenewable": true,
-    "avgMW": 406.96
+    "avgMW": 398.78
   },
   {
     "code": "BE",
@@ -69,7 +2797,7 @@
     "psrType": "B19",
     "productionType": "Wind onshore",
     "isRenewable": true,
-    "avgMW": 632.52
+    "avgMW": 631.58
   },
   {
     "code": "BE",
@@ -77,7 +2805,7 @@
     "psrType": "B20",
     "productionType": "Other",
     "isRenewable": false,
-    "avgMW": 302.16
+    "avgMW": 302.18
   },
   {
     "code": "BE",
@@ -85,7 +2813,7 @@
     "psrType": "B25",
     "productionType": "Energy storage",
     "isRenewable": false,
-    "avgMW": 57.42
+    "avgMW": 60.06
   },
   {
     "code": "BE",
@@ -20049,2739 +22777,11 @@
   },
   {
     "code": "BE",
-    "date": "2026-10-01",
-    "psrType": "B01",
-    "productionType": "Biomass",
-    "isRenewable": true,
-    "avgMW": 200.59
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-01",
-    "psrType": "B04",
-    "productionType": "Natural gas",
-    "isRenewable": false,
-    "avgMW": 4247.31
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-01",
-    "psrType": "B06",
-    "productionType": "Fossil oil",
-    "isRenewable": false,
-    "avgMW": 63.44
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-01",
-    "psrType": "B11",
-    "productionType": "Hydro run-of-river",
-    "isRenewable": true,
-    "avgMW": 0.59
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-01",
-    "psrType": "B14",
-    "productionType": "Nuclear",
-    "isRenewable": false,
-    "avgMW": 0.0
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-01",
-    "psrType": "B16",
-    "productionType": "Solar",
-    "isRenewable": true,
-    "avgMW": 1073.84
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-01",
-    "psrType": "B17",
-    "productionType": "Waste",
-    "isRenewable": false,
-    "avgMW": 240.9
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-01",
-    "psrType": "B18",
-    "productionType": "Wind offshore",
-    "isRenewable": true,
-    "avgMW": 375.27
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-01",
-    "psrType": "B19",
-    "productionType": "Wind onshore",
-    "isRenewable": true,
-    "avgMW": 407.57
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-01",
-    "psrType": "B20",
-    "productionType": "Other",
-    "isRenewable": false,
-    "avgMW": 315.07
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-01",
-    "psrType": "B25",
-    "productionType": "Energy storage",
-    "isRenewable": false,
-    "avgMW": 124.25
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-02",
-    "psrType": "B01",
-    "productionType": "Biomass",
-    "isRenewable": true,
-    "avgMW": 191.48
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-02",
-    "psrType": "B04",
-    "productionType": "Natural gas",
-    "isRenewable": false,
-    "avgMW": 4024.06
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-02",
-    "psrType": "B06",
-    "productionType": "Fossil oil",
-    "isRenewable": false,
-    "avgMW": 59.4
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-02",
-    "psrType": "B11",
-    "productionType": "Hydro run-of-river",
-    "isRenewable": true,
-    "avgMW": 0.73
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-02",
-    "psrType": "B14",
-    "productionType": "Nuclear",
-    "isRenewable": false,
-    "avgMW": 0.0
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-02",
-    "psrType": "B16",
-    "productionType": "Solar",
-    "isRenewable": true,
-    "avgMW": 1504.76
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-02",
-    "psrType": "B17",
-    "productionType": "Waste",
-    "isRenewable": false,
-    "avgMW": 236.13
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-02",
-    "psrType": "B18",
-    "productionType": "Wind offshore",
-    "isRenewable": true,
-    "avgMW": 87.56
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-02",
-    "psrType": "B19",
-    "productionType": "Wind onshore",
-    "isRenewable": true,
-    "avgMW": 99.77
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-02",
-    "psrType": "B20",
-    "productionType": "Other",
-    "isRenewable": false,
-    "avgMW": 319.52
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-02",
-    "psrType": "B25",
-    "productionType": "Energy storage",
-    "isRenewable": false,
-    "avgMW": 151.33
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-03",
-    "psrType": "B01",
-    "productionType": "Biomass",
-    "isRenewable": true,
-    "avgMW": 177.83
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-03",
-    "psrType": "B04",
-    "productionType": "Natural gas",
-    "isRenewable": false,
-    "avgMW": 2427.01
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-03",
-    "psrType": "B06",
-    "productionType": "Fossil oil",
-    "isRenewable": false,
-    "avgMW": 54.06
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-03",
-    "psrType": "B11",
-    "productionType": "Hydro run-of-river",
-    "isRenewable": true,
-    "avgMW": 3.25
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-03",
-    "psrType": "B14",
-    "productionType": "Nuclear",
-    "isRenewable": false,
-    "avgMW": 0.0
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-03",
-    "psrType": "B16",
-    "productionType": "Solar",
-    "isRenewable": true,
-    "avgMW": 1444.13
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-03",
-    "psrType": "B17",
-    "productionType": "Waste",
-    "isRenewable": false,
-    "avgMW": 236.98
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-03",
-    "psrType": "B18",
-    "productionType": "Wind offshore",
-    "isRenewable": true,
-    "avgMW": 15.19
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-03",
-    "psrType": "B19",
-    "productionType": "Wind onshore",
-    "isRenewable": true,
-    "avgMW": 96.46
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-03",
-    "psrType": "B20",
-    "productionType": "Other",
-    "isRenewable": false,
-    "avgMW": 329.23
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-03",
-    "psrType": "B25",
-    "productionType": "Energy storage",
-    "isRenewable": false,
-    "avgMW": 100.29
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-04",
-    "psrType": "B01",
-    "productionType": "Biomass",
-    "isRenewable": true,
-    "avgMW": 194.87
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-04",
-    "psrType": "B04",
-    "productionType": "Natural gas",
-    "isRenewable": false,
-    "avgMW": 1926.13
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-04",
-    "psrType": "B06",
-    "productionType": "Fossil oil",
-    "isRenewable": false,
-    "avgMW": 58.31
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-04",
-    "psrType": "B11",
-    "productionType": "Hydro run-of-river",
-    "isRenewable": true,
-    "avgMW": 1.31
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-04",
-    "psrType": "B14",
-    "productionType": "Nuclear",
-    "isRenewable": false,
-    "avgMW": 0.0
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-04",
-    "psrType": "B16",
-    "productionType": "Solar",
-    "isRenewable": true,
-    "avgMW": 1623.46
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-04",
-    "psrType": "B17",
-    "productionType": "Waste",
-    "isRenewable": false,
-    "avgMW": 210.24
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-04",
-    "psrType": "B18",
-    "productionType": "Wind offshore",
-    "isRenewable": true,
-    "avgMW": 23.06
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-04",
-    "psrType": "B19",
-    "productionType": "Wind onshore",
-    "isRenewable": true,
-    "avgMW": 134.37
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-04",
-    "psrType": "B20",
-    "productionType": "Other",
-    "isRenewable": false,
-    "avgMW": 323.05
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-04",
-    "psrType": "B25",
-    "productionType": "Energy storage",
-    "isRenewable": false,
-    "avgMW": 136.14
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-05",
-    "psrType": "B01",
-    "productionType": "Biomass",
-    "isRenewable": true,
-    "avgMW": 195.36
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-05",
-    "psrType": "B04",
-    "productionType": "Natural gas",
-    "isRenewable": false,
-    "avgMW": 2022.42
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-05",
-    "psrType": "B06",
-    "productionType": "Fossil oil",
-    "isRenewable": false,
-    "avgMW": 63.44
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-05",
-    "psrType": "B11",
-    "productionType": "Hydro run-of-river",
-    "isRenewable": true,
-    "avgMW": 3.06
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-05",
-    "psrType": "B14",
-    "productionType": "Nuclear",
-    "isRenewable": false,
-    "avgMW": 0.0
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-05",
-    "psrType": "B16",
-    "productionType": "Solar",
-    "isRenewable": true,
-    "avgMW": 1846.03
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-05",
-    "psrType": "B17",
-    "productionType": "Waste",
-    "isRenewable": false,
-    "avgMW": 208.35
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-05",
-    "psrType": "B18",
-    "productionType": "Wind offshore",
-    "isRenewable": true,
-    "avgMW": 325.79
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-05",
-    "psrType": "B19",
-    "productionType": "Wind onshore",
-    "isRenewable": true,
-    "avgMW": 61.97
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-05",
-    "psrType": "B20",
-    "productionType": "Other",
-    "isRenewable": false,
-    "avgMW": 325.61
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-05",
-    "psrType": "B25",
-    "productionType": "Energy storage",
-    "isRenewable": false,
-    "avgMW": 150.9
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-06",
-    "psrType": "B01",
-    "productionType": "Biomass",
-    "isRenewable": true,
-    "avgMW": 195.76
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-06",
-    "psrType": "B04",
-    "productionType": "Natural gas",
-    "isRenewable": false,
-    "avgMW": 2880.57
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-06",
-    "psrType": "B06",
-    "productionType": "Fossil oil",
-    "isRenewable": false,
-    "avgMW": 64.63
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-06",
-    "psrType": "B11",
-    "productionType": "Hydro run-of-river",
-    "isRenewable": true,
-    "avgMW": 6.64
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-06",
-    "psrType": "B14",
-    "productionType": "Nuclear",
-    "isRenewable": false,
-    "avgMW": 0.0
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-06",
-    "psrType": "B16",
-    "productionType": "Solar",
-    "isRenewable": true,
-    "avgMW": 1516.67
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-06",
-    "psrType": "B17",
-    "productionType": "Waste",
-    "isRenewable": false,
-    "avgMW": 222.69
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-06",
-    "psrType": "B18",
-    "productionType": "Wind offshore",
-    "isRenewable": true,
-    "avgMW": 38.76
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-06",
-    "psrType": "B19",
-    "productionType": "Wind onshore",
-    "isRenewable": true,
-    "avgMW": 102.06
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-06",
-    "psrType": "B20",
-    "productionType": "Other",
-    "isRenewable": false,
-    "avgMW": 331.3
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-06",
-    "psrType": "B25",
-    "productionType": "Energy storage",
-    "isRenewable": false,
-    "avgMW": 128.7
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-07",
-    "psrType": "B01",
-    "productionType": "Biomass",
-    "isRenewable": true,
-    "avgMW": 199.52
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-07",
-    "psrType": "B04",
-    "productionType": "Natural gas",
-    "isRenewable": false,
-    "avgMW": 2860.36
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-07",
-    "psrType": "B06",
-    "productionType": "Fossil oil",
-    "isRenewable": false,
-    "avgMW": 50.81
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-07",
-    "psrType": "B11",
-    "productionType": "Hydro run-of-river",
-    "isRenewable": true,
-    "avgMW": 9.22
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-07",
-    "psrType": "B14",
-    "productionType": "Nuclear",
-    "isRenewable": false,
-    "avgMW": 0.0
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-07",
-    "psrType": "B16",
-    "productionType": "Solar",
-    "isRenewable": true,
-    "avgMW": 1102.38
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-07",
-    "psrType": "B17",
-    "productionType": "Waste",
-    "isRenewable": false,
-    "avgMW": 230.74
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-07",
-    "psrType": "B18",
-    "productionType": "Wind offshore",
-    "isRenewable": true,
-    "avgMW": 632.04
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-07",
-    "psrType": "B19",
-    "productionType": "Wind onshore",
-    "isRenewable": true,
-    "avgMW": 307.84
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-07",
-    "psrType": "B20",
-    "productionType": "Other",
-    "isRenewable": false,
-    "avgMW": 324.64
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-07",
-    "psrType": "B25",
-    "productionType": "Energy storage",
-    "isRenewable": false,
-    "avgMW": 110.27
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-08",
-    "psrType": "B01",
-    "productionType": "Biomass",
-    "isRenewable": true,
-    "avgMW": 211.61
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-08",
-    "psrType": "B04",
-    "productionType": "Natural gas",
-    "isRenewable": false,
-    "avgMW": 1324.28
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-08",
-    "psrType": "B06",
-    "productionType": "Fossil oil",
-    "isRenewable": false,
-    "avgMW": 70.87
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-08",
-    "psrType": "B11",
-    "productionType": "Hydro run-of-river",
-    "isRenewable": true,
-    "avgMW": 8.82
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-08",
-    "psrType": "B14",
-    "productionType": "Nuclear",
-    "isRenewable": false,
-    "avgMW": 0.0
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-08",
-    "psrType": "B16",
-    "productionType": "Solar",
-    "isRenewable": true,
-    "avgMW": 1128.77
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-08",
-    "psrType": "B17",
-    "productionType": "Waste",
-    "isRenewable": false,
-    "avgMW": 228.04
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-08",
-    "psrType": "B18",
-    "productionType": "Wind offshore",
-    "isRenewable": true,
-    "avgMW": 1537.2
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-08",
-    "psrType": "B19",
-    "productionType": "Wind onshore",
-    "isRenewable": true,
-    "avgMW": 1162.67
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-08",
-    "psrType": "B20",
-    "productionType": "Other",
-    "isRenewable": false,
-    "avgMW": 312.52
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-08",
-    "psrType": "B25",
-    "productionType": "Energy storage",
-    "isRenewable": false,
-    "avgMW": 119.36
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-09",
-    "psrType": "B01",
-    "productionType": "Biomass",
-    "isRenewable": true,
-    "avgMW": 227.41
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-09",
-    "psrType": "B04",
-    "productionType": "Natural gas",
-    "isRenewable": false,
-    "avgMW": 752.21
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-09",
-    "psrType": "B06",
-    "productionType": "Fossil oil",
-    "isRenewable": false,
-    "avgMW": 71.6
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-09",
-    "psrType": "B11",
-    "productionType": "Hydro run-of-river",
-    "isRenewable": true,
-    "avgMW": 7.9
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-09",
-    "psrType": "B14",
-    "productionType": "Nuclear",
-    "isRenewable": false,
-    "avgMW": 0.0
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-09",
-    "psrType": "B16",
-    "productionType": "Solar",
-    "isRenewable": true,
-    "avgMW": 326.5
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-09",
-    "psrType": "B17",
-    "productionType": "Waste",
-    "isRenewable": false,
-    "avgMW": 238.25
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-09",
-    "psrType": "B18",
-    "productionType": "Wind offshore",
-    "isRenewable": true,
-    "avgMW": 1932.18
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-09",
-    "psrType": "B19",
-    "productionType": "Wind onshore",
-    "isRenewable": true,
-    "avgMW": 1984.11
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-09",
-    "psrType": "B20",
-    "productionType": "Other",
-    "isRenewable": false,
-    "avgMW": 321.64
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-09",
-    "psrType": "B25",
-    "productionType": "Energy storage",
-    "isRenewable": false,
-    "avgMW": 130.39
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-10",
-    "psrType": "B01",
-    "productionType": "Biomass",
-    "isRenewable": true,
-    "avgMW": 212.68
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-10",
-    "psrType": "B04",
-    "productionType": "Natural gas",
-    "isRenewable": false,
-    "avgMW": 538.13
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-10",
-    "psrType": "B06",
-    "productionType": "Fossil oil",
-    "isRenewable": false,
-    "avgMW": 41.94
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-10",
-    "psrType": "B11",
-    "productionType": "Hydro run-of-river",
-    "isRenewable": true,
-    "avgMW": 4.79
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-10",
-    "psrType": "B14",
-    "productionType": "Nuclear",
-    "isRenewable": false,
-    "avgMW": 0.0
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-10",
-    "psrType": "B16",
-    "productionType": "Solar",
-    "isRenewable": true,
-    "avgMW": 1189.63
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-10",
-    "psrType": "B17",
-    "productionType": "Waste",
-    "isRenewable": false,
-    "avgMW": 242.67
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-10",
-    "psrType": "B18",
-    "productionType": "Wind offshore",
-    "isRenewable": true,
-    "avgMW": 2004.08
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-10",
-    "psrType": "B19",
-    "productionType": "Wind onshore",
-    "isRenewable": true,
-    "avgMW": 1175.29
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-10",
-    "psrType": "B20",
-    "productionType": "Other",
-    "isRenewable": false,
-    "avgMW": 325.11
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-10",
-    "psrType": "B25",
-    "productionType": "Energy storage",
-    "isRenewable": false,
-    "avgMW": 146.3
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-11",
-    "psrType": "B01",
-    "productionType": "Biomass",
-    "isRenewable": true,
-    "avgMW": 225.46
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-11",
-    "psrType": "B04",
-    "productionType": "Natural gas",
-    "isRenewable": false,
-    "avgMW": 995.47
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-11",
-    "psrType": "B06",
-    "productionType": "Fossil oil",
-    "isRenewable": false,
-    "avgMW": 41.85
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-11",
-    "psrType": "B11",
-    "productionType": "Hydro run-of-river",
-    "isRenewable": true,
-    "avgMW": 3.79
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-11",
-    "psrType": "B14",
-    "productionType": "Nuclear",
-    "isRenewable": false,
-    "avgMW": 0.0
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-11",
-    "psrType": "B16",
-    "productionType": "Solar",
-    "isRenewable": true,
-    "avgMW": 1189.26
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-11",
-    "psrType": "B17",
-    "productionType": "Waste",
-    "isRenewable": false,
-    "avgMW": 239.06
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-11",
-    "psrType": "B18",
-    "productionType": "Wind offshore",
-    "isRenewable": true,
-    "avgMW": 1053.2
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-11",
-    "psrType": "B19",
-    "productionType": "Wind onshore",
-    "isRenewable": true,
-    "avgMW": 742.96
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-11",
-    "psrType": "B20",
-    "productionType": "Other",
-    "isRenewable": false,
-    "avgMW": 295.43
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-11",
-    "psrType": "B25",
-    "productionType": "Energy storage",
-    "isRenewable": false,
-    "avgMW": 122.9
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-12",
-    "psrType": "B01",
-    "productionType": "Biomass",
-    "isRenewable": true,
-    "avgMW": 223.44
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-12",
-    "psrType": "B04",
-    "productionType": "Natural gas",
-    "isRenewable": false,
-    "avgMW": 1687.28
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-12",
-    "psrType": "B06",
-    "productionType": "Fossil oil",
-    "isRenewable": false,
-    "avgMW": 65.07
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-12",
-    "psrType": "B11",
-    "productionType": "Hydro run-of-river",
-    "isRenewable": true,
-    "avgMW": 4.52
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-12",
-    "psrType": "B14",
-    "productionType": "Nuclear",
-    "isRenewable": false,
-    "avgMW": 0.0
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-12",
-    "psrType": "B16",
-    "productionType": "Solar",
-    "isRenewable": true,
-    "avgMW": 1733.7
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-12",
-    "psrType": "B17",
-    "productionType": "Waste",
-    "isRenewable": false,
-    "avgMW": 234.44
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-12",
-    "psrType": "B18",
-    "productionType": "Wind offshore",
-    "isRenewable": true,
-    "avgMW": 715.45
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-12",
-    "psrType": "B19",
-    "productionType": "Wind onshore",
-    "isRenewable": true,
-    "avgMW": 358.46
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-12",
-    "psrType": "B20",
-    "productionType": "Other",
-    "isRenewable": false,
-    "avgMW": 314.54
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-12",
-    "psrType": "B25",
-    "productionType": "Energy storage",
-    "isRenewable": false,
-    "avgMW": 127.03
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-13",
-    "psrType": "B01",
-    "productionType": "Biomass",
-    "isRenewable": true,
-    "avgMW": 222.21
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-13",
-    "psrType": "B04",
-    "productionType": "Natural gas",
-    "isRenewable": false,
-    "avgMW": 1089.0
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-13",
-    "psrType": "B06",
-    "productionType": "Fossil oil",
-    "isRenewable": false,
-    "avgMW": 67.83
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-13",
-    "psrType": "B11",
-    "productionType": "Hydro run-of-river",
-    "isRenewable": true,
-    "avgMW": 6.97
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-13",
-    "psrType": "B14",
-    "productionType": "Nuclear",
-    "isRenewable": false,
-    "avgMW": 0.0
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-13",
-    "psrType": "B16",
-    "productionType": "Solar",
-    "isRenewable": true,
-    "avgMW": 601.66
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-13",
-    "psrType": "B17",
-    "productionType": "Waste",
-    "isRenewable": false,
-    "avgMW": 228.68
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-13",
-    "psrType": "B18",
-    "productionType": "Wind offshore",
-    "isRenewable": true,
-    "avgMW": 1532.81
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-13",
-    "psrType": "B19",
-    "productionType": "Wind onshore",
-    "isRenewable": true,
-    "avgMW": 944.83
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-13",
-    "psrType": "B20",
-    "productionType": "Other",
-    "isRenewable": false,
-    "avgMW": 304.32
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-13",
-    "psrType": "B25",
-    "productionType": "Energy storage",
-    "isRenewable": false,
-    "avgMW": 98.04
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-14",
-    "psrType": "B01",
-    "productionType": "Biomass",
-    "isRenewable": true,
-    "avgMW": 221.09
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-14",
-    "psrType": "B04",
-    "productionType": "Natural gas",
-    "isRenewable": false,
-    "avgMW": 1836.41
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-14",
-    "psrType": "B06",
-    "productionType": "Fossil oil",
-    "isRenewable": false,
-    "avgMW": 72.4
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-14",
-    "psrType": "B11",
-    "productionType": "Hydro run-of-river",
-    "isRenewable": true,
-    "avgMW": 7.84
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-14",
-    "psrType": "B14",
-    "productionType": "Nuclear",
-    "isRenewable": false,
-    "avgMW": 29.96
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-14",
-    "psrType": "B16",
-    "productionType": "Solar",
-    "isRenewable": true,
-    "avgMW": 1540.85
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-14",
-    "psrType": "B17",
-    "productionType": "Waste",
-    "isRenewable": false,
-    "avgMW": 233.23
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-14",
-    "psrType": "B18",
-    "productionType": "Wind offshore",
-    "isRenewable": true,
-    "avgMW": 345.23
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-14",
-    "psrType": "B19",
-    "productionType": "Wind onshore",
-    "isRenewable": true,
-    "avgMW": 265.51
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-14",
-    "psrType": "B20",
-    "productionType": "Other",
-    "isRenewable": false,
-    "avgMW": 271.87
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-14",
-    "psrType": "B25",
-    "productionType": "Energy storage",
-    "isRenewable": false,
-    "avgMW": 126.39
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-15",
-    "psrType": "B01",
-    "productionType": "Biomass",
-    "isRenewable": true,
-    "avgMW": 223.19
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-15",
-    "psrType": "B04",
-    "productionType": "Natural gas",
-    "isRenewable": false,
-    "avgMW": 2254.28
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-15",
-    "psrType": "B06",
-    "productionType": "Fossil oil",
-    "isRenewable": false,
-    "avgMW": 78.65
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-15",
-    "psrType": "B11",
-    "productionType": "Hydro run-of-river",
-    "isRenewable": true,
-    "avgMW": 12.44
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-15",
-    "psrType": "B14",
-    "productionType": "Nuclear",
-    "isRenewable": false,
-    "avgMW": 229.6
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-15",
-    "psrType": "B16",
-    "productionType": "Solar",
-    "isRenewable": true,
-    "avgMW": 994.69
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-15",
-    "psrType": "B17",
-    "productionType": "Waste",
-    "isRenewable": false,
-    "avgMW": 225.63
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-15",
-    "psrType": "B18",
-    "productionType": "Wind offshore",
-    "isRenewable": true,
-    "avgMW": 712.93
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-15",
-    "psrType": "B19",
-    "productionType": "Wind onshore",
-    "isRenewable": true,
-    "avgMW": 643.22
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-15",
-    "psrType": "B20",
-    "productionType": "Other",
-    "isRenewable": false,
-    "avgMW": 300.62
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-15",
-    "psrType": "B25",
-    "productionType": "Energy storage",
-    "isRenewable": false,
-    "avgMW": 113.09
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-16",
-    "psrType": "B01",
-    "productionType": "Biomass",
-    "isRenewable": true,
-    "avgMW": 225.22
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-16",
-    "psrType": "B04",
-    "productionType": "Natural gas",
-    "isRenewable": false,
-    "avgMW": 2924.19
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-16",
-    "psrType": "B06",
-    "productionType": "Fossil oil",
-    "isRenewable": false,
-    "avgMW": 79.5
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-16",
-    "psrType": "B11",
-    "productionType": "Hydro run-of-river",
-    "isRenewable": true,
-    "avgMW": 11.98
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-16",
-    "psrType": "B14",
-    "productionType": "Nuclear",
-    "isRenewable": false,
-    "avgMW": 369.68
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-16",
-    "psrType": "B16",
-    "productionType": "Solar",
-    "isRenewable": true,
-    "avgMW": 695.28
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-16",
-    "psrType": "B17",
-    "productionType": "Waste",
-    "isRenewable": false,
-    "avgMW": 228.51
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-16",
-    "psrType": "B18",
-    "productionType": "Wind offshore",
-    "isRenewable": true,
-    "avgMW": 789.0
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-16",
-    "psrType": "B19",
-    "productionType": "Wind onshore",
-    "isRenewable": true,
-    "avgMW": 762.49
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-16",
-    "psrType": "B20",
-    "productionType": "Other",
-    "isRenewable": false,
-    "avgMW": 327.3
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-16",
-    "psrType": "B25",
-    "productionType": "Energy storage",
-    "isRenewable": false,
-    "avgMW": 144.14
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-17",
-    "psrType": "B01",
-    "productionType": "Biomass",
-    "isRenewable": true,
-    "avgMW": 211.41
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-17",
-    "psrType": "B04",
-    "productionType": "Natural gas",
-    "isRenewable": false,
-    "avgMW": 689.17
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-17",
-    "psrType": "B06",
-    "productionType": "Fossil oil",
-    "isRenewable": false,
-    "avgMW": 64.31
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-17",
-    "psrType": "B11",
-    "productionType": "Hydro run-of-river",
-    "isRenewable": true,
-    "avgMW": 7.48
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-17",
-    "psrType": "B14",
-    "productionType": "Nuclear",
-    "isRenewable": false,
-    "avgMW": 794.07
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-17",
-    "psrType": "B16",
-    "productionType": "Solar",
-    "isRenewable": true,
-    "avgMW": 1279.05
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-17",
-    "psrType": "B17",
-    "productionType": "Waste",
-    "isRenewable": false,
-    "avgMW": 235.94
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-17",
-    "psrType": "B18",
-    "productionType": "Wind offshore",
-    "isRenewable": true,
-    "avgMW": 1672.46
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-17",
-    "psrType": "B19",
-    "productionType": "Wind onshore",
-    "isRenewable": true,
-    "avgMW": 748.63
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-17",
-    "psrType": "B20",
-    "productionType": "Other",
-    "isRenewable": false,
-    "avgMW": 336.04
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-17",
-    "psrType": "B25",
-    "productionType": "Energy storage",
-    "isRenewable": false,
-    "avgMW": 126.01
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-18",
-    "psrType": "B01",
-    "productionType": "Biomass",
-    "isRenewable": true,
-    "avgMW": 195.81
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-18",
-    "psrType": "B04",
-    "productionType": "Natural gas",
-    "isRenewable": false,
-    "avgMW": 944.57
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-18",
-    "psrType": "B06",
-    "productionType": "Fossil oil",
-    "isRenewable": false,
-    "avgMW": 63.92
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-18",
-    "psrType": "B11",
-    "productionType": "Hydro run-of-river",
-    "isRenewable": true,
-    "avgMW": 7.56
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-18",
-    "psrType": "B14",
-    "productionType": "Nuclear",
-    "isRenewable": false,
-    "avgMW": 952.84
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-18",
-    "psrType": "B16",
-    "productionType": "Solar",
-    "isRenewable": true,
-    "avgMW": 513.68
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-18",
-    "psrType": "B17",
-    "productionType": "Waste",
-    "isRenewable": false,
-    "avgMW": 234.77
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-18",
-    "psrType": "B18",
-    "productionType": "Wind offshore",
-    "isRenewable": true,
-    "avgMW": 888.0
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-18",
-    "psrType": "B19",
-    "productionType": "Wind onshore",
-    "isRenewable": true,
-    "avgMW": 267.35
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-18",
-    "psrType": "B20",
-    "productionType": "Other",
-    "isRenewable": false,
-    "avgMW": 328.62
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-18",
-    "psrType": "B25",
-    "productionType": "Energy storage",
-    "isRenewable": false,
-    "avgMW": 129.93
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-19",
-    "psrType": "B01",
-    "productionType": "Biomass",
-    "isRenewable": true,
-    "avgMW": 219.81
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-19",
-    "psrType": "B04",
-    "productionType": "Natural gas",
-    "isRenewable": false,
-    "avgMW": 2941.35
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-19",
-    "psrType": "B06",
-    "productionType": "Fossil oil",
-    "isRenewable": false,
-    "avgMW": 79.73
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-19",
-    "psrType": "B11",
-    "productionType": "Hydro run-of-river",
-    "isRenewable": true,
-    "avgMW": 10.61
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-19",
-    "psrType": "B14",
-    "productionType": "Nuclear",
-    "isRenewable": false,
-    "avgMW": 967.27
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-19",
-    "psrType": "B16",
-    "productionType": "Solar",
-    "isRenewable": true,
-    "avgMW": 587.7
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-19",
-    "psrType": "B17",
-    "productionType": "Waste",
-    "isRenewable": false,
-    "avgMW": 223.54
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-19",
-    "psrType": "B18",
-    "productionType": "Wind offshore",
-    "isRenewable": true,
-    "avgMW": 329.24
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-19",
-    "psrType": "B19",
-    "productionType": "Wind onshore",
-    "isRenewable": true,
-    "avgMW": 320.98
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-19",
-    "psrType": "B20",
-    "productionType": "Other",
-    "isRenewable": false,
-    "avgMW": 333.66
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-19",
-    "psrType": "B25",
-    "productionType": "Energy storage",
-    "isRenewable": false,
-    "avgMW": 127.7
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-20",
-    "psrType": "B01",
-    "productionType": "Biomass",
-    "isRenewable": true,
-    "avgMW": 224.97
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-20",
-    "psrType": "B04",
-    "productionType": "Natural gas",
-    "isRenewable": false,
-    "avgMW": 3078.39
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-20",
-    "psrType": "B06",
-    "productionType": "Fossil oil",
-    "isRenewable": false,
-    "avgMW": 83.1
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-20",
-    "psrType": "B11",
-    "productionType": "Hydro run-of-river",
-    "isRenewable": true,
-    "avgMW": 5.66
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-20",
-    "psrType": "B14",
-    "productionType": "Nuclear",
-    "isRenewable": false,
-    "avgMW": 1069.45
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-20",
-    "psrType": "B16",
-    "productionType": "Solar",
-    "isRenewable": true,
-    "avgMW": 376.05
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-20",
-    "psrType": "B17",
-    "productionType": "Waste",
-    "isRenewable": false,
-    "avgMW": 225.8
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-20",
-    "psrType": "B18",
-    "productionType": "Wind offshore",
-    "isRenewable": true,
-    "avgMW": 1152.58
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-20",
-    "psrType": "B19",
-    "productionType": "Wind onshore",
-    "isRenewable": true,
-    "avgMW": 769.53
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-20",
-    "psrType": "B20",
-    "productionType": "Other",
-    "isRenewable": false,
-    "avgMW": 321.76
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-20",
-    "psrType": "B25",
-    "productionType": "Energy storage",
-    "isRenewable": false,
-    "avgMW": 118.83
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-21",
-    "psrType": "B01",
-    "productionType": "Biomass",
-    "isRenewable": true,
-    "avgMW": 226.63
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-21",
-    "psrType": "B04",
-    "productionType": "Natural gas",
-    "isRenewable": false,
-    "avgMW": 1690.56
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-21",
-    "psrType": "B06",
-    "productionType": "Fossil oil",
-    "isRenewable": false,
-    "avgMW": 81.22
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-21",
-    "psrType": "B11",
-    "productionType": "Hydro run-of-river",
-    "isRenewable": true,
-    "avgMW": 4.69
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-21",
-    "psrType": "B14",
-    "productionType": "Nuclear",
-    "isRenewable": false,
-    "avgMW": 1296.34
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-21",
-    "psrType": "B16",
-    "productionType": "Solar",
-    "isRenewable": true,
-    "avgMW": 411.12
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-21",
-    "psrType": "B17",
-    "productionType": "Waste",
-    "isRenewable": false,
-    "avgMW": 206.56
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-21",
-    "psrType": "B18",
-    "productionType": "Wind offshore",
-    "isRenewable": true,
-    "avgMW": 1960.38
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-21",
-    "psrType": "B19",
-    "productionType": "Wind onshore",
-    "isRenewable": true,
-    "avgMW": 1546.83
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-21",
-    "psrType": "B20",
-    "productionType": "Other",
-    "isRenewable": false,
-    "avgMW": 316.31
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-21",
-    "psrType": "B25",
-    "productionType": "Energy storage",
-    "isRenewable": false,
-    "avgMW": 124.86
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-22",
-    "psrType": "B01",
-    "productionType": "Biomass",
-    "isRenewable": true,
-    "avgMW": 215.67
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-22",
-    "psrType": "B04",
-    "productionType": "Natural gas",
-    "isRenewable": false,
-    "avgMW": 1467.16
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-22",
-    "psrType": "B06",
-    "productionType": "Fossil oil",
-    "isRenewable": false,
-    "avgMW": 81.77
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-22",
-    "psrType": "B11",
-    "productionType": "Hydro run-of-river",
-    "isRenewable": true,
-    "avgMW": 2.43
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-22",
-    "psrType": "B14",
-    "productionType": "Nuclear",
-    "isRenewable": false,
-    "avgMW": 1759.48
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-22",
-    "psrType": "B16",
-    "productionType": "Solar",
-    "isRenewable": true,
-    "avgMW": 760.88
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-22",
-    "psrType": "B17",
-    "productionType": "Waste",
-    "isRenewable": false,
-    "avgMW": 208.18
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-22",
-    "psrType": "B18",
-    "productionType": "Wind offshore",
-    "isRenewable": true,
-    "avgMW": 1808.62
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-22",
-    "psrType": "B19",
-    "productionType": "Wind onshore",
-    "isRenewable": true,
-    "avgMW": 1724.19
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-22",
-    "psrType": "B20",
-    "productionType": "Other",
-    "isRenewable": false,
-    "avgMW": 314.03
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-22",
-    "psrType": "B25",
-    "productionType": "Energy storage",
-    "isRenewable": false,
-    "avgMW": 145.6
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-23",
-    "psrType": "B01",
-    "productionType": "Biomass",
-    "isRenewable": true,
-    "avgMW": 217.91
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-23",
-    "psrType": "B04",
-    "productionType": "Natural gas",
-    "isRenewable": false,
-    "avgMW": 1115.56
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-23",
-    "psrType": "B06",
-    "productionType": "Fossil oil",
-    "isRenewable": false,
-    "avgMW": 76.19
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-23",
-    "psrType": "B11",
-    "productionType": "Hydro run-of-river",
-    "isRenewable": true,
-    "avgMW": 4.77
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-23",
-    "psrType": "B14",
-    "productionType": "Nuclear",
-    "isRenewable": false,
-    "avgMW": 2000.29
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-23",
-    "psrType": "B16",
-    "productionType": "Solar",
-    "isRenewable": true,
-    "avgMW": 274.28
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-23",
-    "psrType": "B17",
-    "productionType": "Waste",
-    "isRenewable": false,
-    "avgMW": 222.81
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-23",
-    "psrType": "B18",
-    "productionType": "Wind offshore",
-    "isRenewable": true,
-    "avgMW": 1982.93
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-23",
-    "psrType": "B19",
-    "productionType": "Wind onshore",
-    "isRenewable": true,
-    "avgMW": 2262.08
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-23",
-    "psrType": "B20",
-    "productionType": "Other",
-    "isRenewable": false,
-    "avgMW": 316.7
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-23",
-    "psrType": "B25",
-    "productionType": "Energy storage",
-    "isRenewable": false,
-    "avgMW": 153.8
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-24",
-    "psrType": "B01",
-    "productionType": "Biomass",
-    "isRenewable": true,
-    "avgMW": 228.33
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-24",
-    "psrType": "B04",
-    "productionType": "Natural gas",
-    "isRenewable": false,
-    "avgMW": 657.4
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-24",
-    "psrType": "B06",
-    "productionType": "Fossil oil",
-    "isRenewable": false,
-    "avgMW": 65.86
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-24",
-    "psrType": "B11",
-    "productionType": "Hydro run-of-river",
-    "isRenewable": true,
-    "avgMW": 8.87
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-24",
-    "psrType": "B14",
-    "productionType": "Nuclear",
-    "isRenewable": false,
-    "avgMW": 1689.83
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-24",
-    "psrType": "B16",
-    "productionType": "Solar",
-    "isRenewable": true,
-    "avgMW": 916.91
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-24",
-    "psrType": "B17",
-    "productionType": "Waste",
-    "isRenewable": false,
-    "avgMW": 233.66
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-24",
-    "psrType": "B18",
-    "productionType": "Wind offshore",
-    "isRenewable": true,
-    "avgMW": 2044.69
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-24",
-    "psrType": "B19",
-    "productionType": "Wind onshore",
-    "isRenewable": true,
-    "avgMW": 2002.93
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-24",
-    "psrType": "B20",
-    "productionType": "Other",
-    "isRenewable": false,
-    "avgMW": 325.63
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-24",
-    "psrType": "B25",
-    "productionType": "Energy storage",
-    "isRenewable": false,
-    "avgMW": 156.39
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-25",
-    "psrType": "B01",
-    "productionType": "Biomass",
-    "isRenewable": true,
-    "avgMW": 227.4
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-25",
-    "psrType": "B04",
-    "productionType": "Natural gas",
-    "isRenewable": false,
-    "avgMW": 756.87
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-25",
-    "psrType": "B06",
-    "productionType": "Fossil oil",
-    "isRenewable": false,
-    "avgMW": 70.81
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-25",
-    "psrType": "B11",
-    "productionType": "Hydro run-of-river",
-    "isRenewable": true,
-    "avgMW": 14.44
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-25",
-    "psrType": "B14",
-    "productionType": "Nuclear",
-    "isRenewable": false,
-    "avgMW": 998.1
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-25",
-    "psrType": "B16",
-    "productionType": "Solar",
-    "isRenewable": true,
-    "avgMW": 1025.11
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-25",
-    "psrType": "B17",
-    "productionType": "Waste",
-    "isRenewable": false,
-    "avgMW": 228.97
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-25",
-    "psrType": "B18",
-    "productionType": "Wind offshore",
-    "isRenewable": true,
-    "avgMW": 2131.24
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-25",
-    "psrType": "B19",
-    "productionType": "Wind onshore",
-    "isRenewable": true,
-    "avgMW": 2029.68
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-25",
-    "psrType": "B20",
-    "productionType": "Other",
-    "isRenewable": false,
-    "avgMW": 321.65
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-25",
-    "psrType": "B25",
-    "productionType": "Energy storage",
-    "isRenewable": false,
-    "avgMW": 130.24
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-26",
-    "psrType": "B01",
-    "productionType": "Biomass",
-    "isRenewable": true,
-    "avgMW": 216.52
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-26",
-    "psrType": "B04",
-    "productionType": "Natural gas",
-    "isRenewable": false,
-    "avgMW": 1397.23
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-26",
-    "psrType": "B06",
-    "productionType": "Fossil oil",
-    "isRenewable": false,
-    "avgMW": 72.25
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-26",
-    "psrType": "B11",
-    "productionType": "Hydro run-of-river",
-    "isRenewable": true,
-    "avgMW": 11.61
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-26",
-    "psrType": "B14",
-    "productionType": "Nuclear",
-    "isRenewable": false,
-    "avgMW": 1009.87
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-26",
-    "psrType": "B16",
-    "productionType": "Solar",
-    "isRenewable": true,
-    "avgMW": 572.52
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-26",
-    "psrType": "B17",
-    "productionType": "Waste",
-    "isRenewable": false,
-    "avgMW": 243.13
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-26",
-    "psrType": "B18",
-    "productionType": "Wind offshore",
-    "isRenewable": true,
-    "avgMW": 1864.62
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-26",
-    "psrType": "B19",
-    "productionType": "Wind onshore",
-    "isRenewable": true,
-    "avgMW": 1407.26
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-26",
-    "psrType": "B20",
-    "productionType": "Other",
-    "isRenewable": false,
-    "avgMW": 316.63
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-26",
-    "psrType": "B25",
-    "productionType": "Energy storage",
-    "isRenewable": false,
-    "avgMW": 173.62
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-27",
-    "psrType": "B01",
-    "productionType": "Biomass",
-    "isRenewable": true,
-    "avgMW": 222.93
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-27",
-    "psrType": "B04",
-    "productionType": "Natural gas",
-    "isRenewable": false,
-    "avgMW": 1706.43
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-27",
-    "psrType": "B06",
-    "productionType": "Fossil oil",
-    "isRenewable": false,
-    "avgMW": 69.82
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-27",
-    "psrType": "B11",
-    "productionType": "Hydro run-of-river",
-    "isRenewable": true,
-    "avgMW": 10.61
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-27",
-    "psrType": "B14",
-    "productionType": "Nuclear",
-    "isRenewable": false,
-    "avgMW": 1005.89
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-27",
-    "psrType": "B16",
-    "productionType": "Solar",
-    "isRenewable": true,
-    "avgMW": 579.8
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-27",
-    "psrType": "B17",
-    "productionType": "Waste",
-    "isRenewable": false,
-    "avgMW": 258.23
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-27",
-    "psrType": "B18",
-    "productionType": "Wind offshore",
-    "isRenewable": true,
-    "avgMW": 1706.76
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-27",
-    "psrType": "B19",
-    "productionType": "Wind onshore",
-    "isRenewable": true,
-    "avgMW": 1285.54
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-27",
-    "psrType": "B20",
-    "productionType": "Other",
-    "isRenewable": false,
-    "avgMW": 323.1
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-27",
-    "psrType": "B25",
-    "productionType": "Energy storage",
-    "isRenewable": false,
-    "avgMW": 176.03
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-28",
-    "psrType": "B01",
-    "productionType": "Biomass",
-    "isRenewable": true,
-    "avgMW": 225.48
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-28",
-    "psrType": "B04",
-    "productionType": "Natural gas",
-    "isRenewable": false,
-    "avgMW": 3909.77
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-28",
-    "psrType": "B06",
-    "productionType": "Fossil oil",
-    "isRenewable": false,
-    "avgMW": 71.36
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-28",
-    "psrType": "B11",
-    "productionType": "Hydro run-of-river",
-    "isRenewable": true,
-    "avgMW": 9.33
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-28",
-    "psrType": "B14",
-    "productionType": "Nuclear",
-    "isRenewable": false,
-    "avgMW": 1006.61
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-28",
-    "psrType": "B16",
-    "productionType": "Solar",
-    "isRenewable": true,
-    "avgMW": 1225.8
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-28",
-    "psrType": "B17",
-    "productionType": "Waste",
-    "isRenewable": false,
-    "avgMW": 256.07
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-28",
-    "psrType": "B18",
-    "productionType": "Wind offshore",
-    "isRenewable": true,
-    "avgMW": 705.49
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-28",
-    "psrType": "B19",
-    "productionType": "Wind onshore",
-    "isRenewable": true,
-    "avgMW": 435.51
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-28",
-    "psrType": "B20",
-    "productionType": "Other",
-    "isRenewable": false,
-    "avgMW": 307.78
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-28",
-    "psrType": "B25",
-    "productionType": "Energy storage",
-    "isRenewable": false,
-    "avgMW": 150.99
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-29",
-    "psrType": "B01",
-    "productionType": "Biomass",
-    "isRenewable": true,
-    "avgMW": 200.1
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-29",
-    "psrType": "B04",
-    "productionType": "Natural gas",
-    "isRenewable": false,
-    "avgMW": 5114.18
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-29",
-    "psrType": "B06",
-    "productionType": "Fossil oil",
-    "isRenewable": false,
-    "avgMW": 76.08
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-29",
-    "psrType": "B11",
-    "productionType": "Hydro run-of-river",
-    "isRenewable": true,
-    "avgMW": 8.22
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-29",
-    "psrType": "B14",
-    "productionType": "Nuclear",
-    "isRenewable": false,
-    "avgMW": 1008.72
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-29",
-    "psrType": "B16",
-    "productionType": "Solar",
-    "isRenewable": true,
-    "avgMW": 1205.77
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-29",
-    "psrType": "B17",
-    "productionType": "Waste",
-    "isRenewable": false,
-    "avgMW": 247.15
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-29",
-    "psrType": "B18",
-    "productionType": "Wind offshore",
-    "isRenewable": true,
-    "avgMW": 47.39
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-29",
-    "psrType": "B19",
-    "productionType": "Wind onshore",
-    "isRenewable": true,
-    "avgMW": 163.83
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-29",
-    "psrType": "B20",
-    "productionType": "Other",
-    "isRenewable": false,
-    "avgMW": 288.75
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-29",
-    "psrType": "B25",
-    "productionType": "Energy storage",
-    "isRenewable": false,
-    "avgMW": 157.16
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-30",
-    "psrType": "B01",
-    "productionType": "Biomass",
-    "isRenewable": true,
-    "avgMW": 66.94
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-30",
-    "psrType": "B04",
-    "productionType": "Natural gas",
-    "isRenewable": false,
-    "avgMW": 4553.19
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-30",
-    "psrType": "B06",
-    "productionType": "Fossil oil",
-    "isRenewable": false,
-    "avgMW": 0.05
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-30",
-    "psrType": "B11",
-    "productionType": "Hydro run-of-river",
-    "isRenewable": true,
-    "avgMW": 0.49
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-30",
-    "psrType": "B14",
-    "productionType": "Nuclear",
-    "isRenewable": false,
-    "avgMW": 1011.63
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-30",
-    "psrType": "B16",
-    "productionType": "Solar",
-    "isRenewable": true,
-    "avgMW": 1272.0
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-30",
-    "psrType": "B17",
-    "productionType": "Waste",
-    "isRenewable": false,
-    "avgMW": 255.45
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-30",
-    "psrType": "B18",
-    "productionType": "Wind offshore",
-    "isRenewable": true,
-    "avgMW": 251.81
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-30",
-    "psrType": "B19",
-    "productionType": "Wind onshore",
-    "isRenewable": true,
-    "avgMW": 509.85
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-30",
-    "psrType": "B20",
-    "productionType": "Other",
-    "isRenewable": false,
-    "avgMW": 309.17
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-30",
-    "psrType": "B25",
-    "productionType": "Energy storage",
-    "isRenewable": false,
-    "avgMW": 136.65
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-31",
-    "psrType": "B01",
-    "productionType": "Biomass",
-    "isRenewable": true,
-    "avgMW": 70.52
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-31",
-    "psrType": "B04",
-    "productionType": "Natural gas",
-    "isRenewable": false,
-    "avgMW": 3792.78
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-31",
-    "psrType": "B06",
-    "productionType": "Fossil oil",
-    "isRenewable": false,
-    "avgMW": 0.0
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-31",
-    "psrType": "B11",
-    "productionType": "Hydro run-of-river",
-    "isRenewable": true,
-    "avgMW": 0.12
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-31",
-    "psrType": "B14",
-    "productionType": "Nuclear",
-    "isRenewable": false,
-    "avgMW": 1287.68
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-31",
-    "psrType": "B16",
-    "productionType": "Solar",
-    "isRenewable": true,
-    "avgMW": 1314.37
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-31",
-    "psrType": "B17",
-    "productionType": "Waste",
-    "isRenewable": false,
-    "avgMW": 260.28
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-31",
-    "psrType": "B18",
-    "productionType": "Wind offshore",
-    "isRenewable": true,
-    "avgMW": 197.6
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-31",
-    "psrType": "B19",
-    "productionType": "Wind onshore",
-    "isRenewable": true,
-    "avgMW": 350.94
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-31",
-    "psrType": "B20",
-    "productionType": "Other",
-    "isRenewable": false,
-    "avgMW": 305.85
-  },
-  {
-    "code": "BE",
-    "date": "2026-10-31",
-    "psrType": "B25",
-    "productionType": "Energy storage",
-    "isRenewable": false,
-    "avgMW": 98.99
-  },
-  {
-    "code": "BE",
     "date": "2026-11-01",
     "psrType": "B01",
     "productionType": "Biomass",
     "isRenewable": true,
-    "avgMW": 225.96
+    "avgMW": 226.2
   },
   {
     "code": "BE",
@@ -22789,7 +22789,7 @@
     "psrType": "B04",
     "productionType": "Natural gas",
     "isRenewable": false,
-    "avgMW": 4327.95
+    "avgMW": 4329.84
   },
   {
     "code": "BE",
@@ -22797,7 +22797,7 @@
     "psrType": "B06",
     "productionType": "Fossil oil",
     "isRenewable": false,
-    "avgMW": 71.77
+    "avgMW": 72.19
   },
   {
     "code": "BE",
@@ -22805,7 +22805,7 @@
     "psrType": "B11",
     "productionType": "Hydro run-of-river",
     "isRenewable": true,
-    "avgMW": 14.38
+    "avgMW": 14.62
   },
   {
     "code": "BE",
@@ -22813,7 +22813,7 @@
     "psrType": "B14",
     "productionType": "Nuclear",
     "isRenewable": false,
-    "avgMW": 1932.92
+    "avgMW": 1944.13
   },
   {
     "code": "BE",
@@ -22829,7 +22829,7 @@
     "psrType": "B17",
     "productionType": "Waste",
     "isRenewable": false,
-    "avgMW": 248.09
+    "avgMW": 247.65
   },
   {
     "code": "BE",
@@ -22837,7 +22837,7 @@
     "psrType": "B18",
     "productionType": "Wind offshore",
     "isRenewable": true,
-    "avgMW": 23.67
+    "avgMW": 21.6
   },
   {
     "code": "BE",
@@ -22845,7 +22845,7 @@
     "psrType": "B19",
     "productionType": "Wind onshore",
     "isRenewable": true,
-    "avgMW": 147.52
+    "avgMW": 138.7
   },
   {
     "code": "BE",
@@ -22853,7 +22853,7 @@
     "psrType": "B20",
     "productionType": "Other",
     "isRenewable": false,
-    "avgMW": 332.81
+    "avgMW": 333.46
   },
   {
     "code": "BE",
@@ -22861,7 +22861,7 @@
     "psrType": "B25",
     "productionType": "Energy storage",
     "isRenewable": false,
-    "avgMW": 91.71
+    "avgMW": 95.02
   },
   {
     "code": "BE",
@@ -26565,7 +26565,7 @@
     "psrType": "B01",
     "productionType": "Biomass",
     "isRenewable": true,
-    "avgMW": 234.9
+    "avgMW": 234.8
   },
   {
     "code": "BE",
@@ -26573,7 +26573,7 @@
     "psrType": "B04",
     "productionType": "Natural gas",
     "isRenewable": false,
-    "avgMW": 4355.26
+    "avgMW": 4353.66
   },
   {
     "code": "BE",
@@ -26581,7 +26581,7 @@
     "psrType": "B06",
     "productionType": "Fossil oil",
     "isRenewable": false,
-    "avgMW": 75.07
+    "avgMW": 74.27
   },
   {
     "code": "BE",
@@ -27005,7 +27005,7 @@
     "psrType": "B01",
     "productionType": "Biomass",
     "isRenewable": true,
-    "avgMW": 79.43
+    "avgMW": 230.72
   },
   {
     "code": "BE",
@@ -27013,7 +27013,15 @@
     "psrType": "B04",
     "productionType": "Natural gas",
     "isRenewable": false,
-    "avgMW": 407.57
+    "avgMW": 1018.76
+  },
+  {
+    "code": "BE",
+    "date": "2026-12-19",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 82.43
   },
   {
     "code": "BE",
@@ -27021,7 +27029,7 @@
     "psrType": "B11",
     "productionType": "Hydro run-of-river",
     "isRenewable": true,
-    "avgMW": 21.25
+    "avgMW": 22.95
   },
   {
     "code": "BE",
@@ -27029,7 +27037,7 @@
     "psrType": "B14",
     "productionType": "Nuclear",
     "isRenewable": false,
-    "avgMW": 2078.57
+    "avgMW": 2073.08
   },
   {
     "code": "BE",
@@ -27037,7 +27045,7 @@
     "psrType": "B16",
     "productionType": "Solar",
     "isRenewable": true,
-    "avgMW": 236.17
+    "avgMW": 236.3
   },
   {
     "code": "BE",
@@ -27045,7 +27053,7 @@
     "psrType": "B17",
     "productionType": "Waste",
     "isRenewable": false,
-    "avgMW": 183.29
+    "avgMW": 265.31
   },
   {
     "code": "BE",
@@ -27053,7 +27061,7 @@
     "psrType": "B18",
     "productionType": "Wind offshore",
     "isRenewable": true,
-    "avgMW": 1866.67
+    "avgMW": 1867.3
   },
   {
     "code": "BE",
@@ -27069,7 +27077,7 @@
     "psrType": "B20",
     "productionType": "Other",
     "isRenewable": false,
-    "avgMW": 361.81
+    "avgMW": 336.94
   },
   {
     "code": "BE",
@@ -27077,7 +27085,7 @@
     "psrType": "B25",
     "productionType": "Energy storage",
     "isRenewable": false,
-    "avgMW": 106.34
+    "avgMW": 105.99
   },
   {
     "code": "BE",
@@ -27141,7 +27149,7 @@
     "psrType": "B19",
     "productionType": "Wind onshore",
     "isRenewable": true,
-    "avgMW": 870.66
+    "avgMW": 878.37
   },
   {
     "code": "BE",
@@ -27181,7 +27189,7 @@
     "psrType": "B11",
     "productionType": "Hydro run-of-river",
     "isRenewable": true,
-    "avgMW": 21.03
+    "avgMW": 20.95
   },
   {
     "code": "BE",
@@ -27197,7 +27205,7 @@
     "psrType": "B16",
     "productionType": "Solar",
     "isRenewable": true,
-    "avgMW": 200.38
+    "avgMW": 150.29
   },
   {
     "code": "BE",
@@ -27238,6 +27246,86 @@
     "productionType": "Energy storage",
     "isRenewable": false,
     "avgMW": 92.18
+  },
+  {
+    "code": "BE",
+    "date": "2026-12-22",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 75.57
+  },
+  {
+    "code": "BE",
+    "date": "2026-12-22",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 3397.32
+  },
+  {
+    "code": "BE",
+    "date": "2026-12-22",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 18.68
+  },
+  {
+    "code": "BE",
+    "date": "2026-12-22",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 2070.65
+  },
+  {
+    "code": "BE",
+    "date": "2026-12-22",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 159.91
+  },
+  {
+    "code": "BE",
+    "date": "2026-12-22",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 162.71
+  },
+  {
+    "code": "BE",
+    "date": "2026-12-22",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 1516.6
+  },
+  {
+    "code": "BE",
+    "date": "2026-12-22",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 841.14
+  },
+  {
+    "code": "BE",
+    "date": "2026-12-22",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 381.61
+  },
+  {
+    "code": "BE",
+    "date": "2026-12-22",
+    "psrType": "B25",
+    "productionType": "Energy storage",
+    "isRenewable": false,
+    "avgMW": 17.77
   },
   {
     "code": "DE",
@@ -69005,7 +69093,7 @@
     "psrType": "B16",
     "productionType": "Solar",
     "isRenewable": true,
-    "avgMW": 1390.7
+    "avgMW": 1397.29
   },
   {
     "code": "DE",
@@ -69029,7 +69117,7 @@
     "psrType": "B19",
     "productionType": "Wind onshore",
     "isRenewable": true,
-    "avgMW": 8213.67
+    "avgMW": 8213.69
   },
   {
     "code": "DE",
@@ -69045,7 +69133,7 @@
     "psrType": "B01",
     "productionType": "Biomass",
     "isRenewable": true,
-    "avgMW": 4392.48
+    "avgMW": 4371.91
   },
   {
     "code": "DE",
@@ -69069,7 +69157,7 @@
     "psrType": "B04",
     "productionType": "Natural gas",
     "isRenewable": false,
-    "avgMW": 14948.56
+    "avgMW": 14906.84
   },
   {
     "code": "DE",
@@ -69093,7 +69181,7 @@
     "psrType": "B11",
     "productionType": "Hydro run-of-river",
     "isRenewable": true,
-    "avgMW": 1155.71
+    "avgMW": 1152.64
   },
   {
     "code": "DE",
@@ -69101,7 +69189,7 @@
     "psrType": "B12",
     "productionType": "Hydro water reservoir",
     "isRenewable": true,
-    "avgMW": 26.88
+    "avgMW": 26.7
   },
   {
     "code": "DE",
@@ -69117,7 +69205,7 @@
     "psrType": "B16",
     "productionType": "Solar",
     "isRenewable": true,
-    "avgMW": 1772.03
+    "avgMW": 1699.1
   },
   {
     "code": "DE",
@@ -69125,7 +69213,7 @@
     "psrType": "B17",
     "productionType": "Waste",
     "isRenewable": false,
-    "avgMW": 931.46
+    "avgMW": 931.3
   },
   {
     "code": "DE",
@@ -69141,7 +69229,7 @@
     "psrType": "B19",
     "productionType": "Wind onshore",
     "isRenewable": true,
-    "avgMW": 4982.37
+    "avgMW": 5014.89
   },
   {
     "code": "DE",
@@ -69150,6 +69238,110 @@
     "productionType": "Other",
     "isRenewable": false,
     "avgMW": 222.89
+  },
+  {
+    "code": "DE",
+    "date": "2026-12-22",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 4303.37
+  },
+  {
+    "code": "DE",
+    "date": "2026-12-22",
+    "psrType": "B02",
+    "productionType": "Lignite",
+    "isRenewable": false,
+    "avgMW": 9343.93
+  },
+  {
+    "code": "DE",
+    "date": "2026-12-22",
+    "psrType": "B03",
+    "productionType": "Fossil coal-derived gas",
+    "isRenewable": false,
+    "avgMW": 406.85
+  },
+  {
+    "code": "DE",
+    "date": "2026-12-22",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 12171.98
+  },
+  {
+    "code": "DE",
+    "date": "2026-12-22",
+    "psrType": "B05",
+    "productionType": "Hard coal",
+    "isRenewable": false,
+    "avgMW": 5597.65
+  },
+  {
+    "code": "DE",
+    "date": "2026-12-22",
+    "psrType": "B06",
+    "productionType": "Fossil oil",
+    "isRenewable": false,
+    "avgMW": 105.8
+  },
+  {
+    "code": "DE",
+    "date": "2026-12-22",
+    "psrType": "B11",
+    "productionType": "Hydro run-of-river",
+    "isRenewable": true,
+    "avgMW": 1079.25
+  },
+  {
+    "code": "DE",
+    "date": "2026-12-22",
+    "psrType": "B12",
+    "productionType": "Hydro water reservoir",
+    "isRenewable": true,
+    "avgMW": 12.57
+  },
+  {
+    "code": "DE",
+    "date": "2026-12-22",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 2611.12
+  },
+  {
+    "code": "DE",
+    "date": "2026-12-22",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 910.51
+  },
+  {
+    "code": "DE",
+    "date": "2026-12-22",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 2455.75
+  },
+  {
+    "code": "DE",
+    "date": "2026-12-22",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 6867.52
+  },
+  {
+    "code": "DE",
+    "date": "2026-12-22",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 223.83
   },
   {
     "code": "NL",
@@ -92701,7 +92893,7 @@
     "psrType": "B01",
     "productionType": "Biomass",
     "isRenewable": true,
-    "avgMW": 331.13
+    "avgMW": 344.5
   },
   {
     "code": "NL",
@@ -92709,7 +92901,7 @@
     "psrType": "B04",
     "productionType": "Natural gas",
     "isRenewable": false,
-    "avgMW": 4065.67
+    "avgMW": 4183.77
   },
   {
     "code": "NL",
@@ -92717,7 +92909,7 @@
     "psrType": "B05",
     "productionType": "Hard coal",
     "isRenewable": false,
-    "avgMW": 3019.89
+    "avgMW": 3019.0
   },
   {
     "code": "NL",
@@ -92725,7 +92917,7 @@
     "psrType": "B14",
     "productionType": "Nuclear",
     "isRenewable": false,
-    "avgMW": 478.23
+    "avgMW": 311.61
   },
   {
     "code": "NL",
@@ -92733,7 +92925,7 @@
     "psrType": "B16",
     "productionType": "Solar",
     "isRenewable": true,
-    "avgMW": 8.21
+    "avgMW": 10.99
   },
   {
     "code": "NL",
@@ -92741,7 +92933,7 @@
     "psrType": "B17",
     "productionType": "Waste",
     "isRenewable": false,
-    "avgMW": 71.11
+    "avgMW": 128.73
   },
   {
     "code": "NL",
@@ -92749,7 +92941,7 @@
     "psrType": "B18",
     "productionType": "Wind offshore",
     "isRenewable": true,
-    "avgMW": 1002.51
+    "avgMW": 1002.49
   },
   {
     "code": "NL",
@@ -92757,7 +92949,7 @@
     "psrType": "B19",
     "productionType": "Wind onshore",
     "isRenewable": true,
-    "avgMW": 130.16
+    "avgMW": 195.47
   },
   {
     "code": "NL",
@@ -92765,7 +92957,7 @@
     "psrType": "B20",
     "productionType": "Other",
     "isRenewable": false,
-    "avgMW": 199.27
+    "avgMW": 1114.73
   },
   {
     "code": "NL",
@@ -94677,7 +94869,7 @@
     "psrType": "B16",
     "productionType": "Solar",
     "isRenewable": true,
-    "avgMW": 2.82
+    "avgMW": 2.36
   },
   {
     "code": "NL",
@@ -94710,5 +94902,77 @@
     "productionType": "Other",
     "isRenewable": false,
     "avgMW": 319.87
+  },
+  {
+    "code": "NL",
+    "date": "2026-12-22",
+    "psrType": "B01",
+    "productionType": "Biomass",
+    "isRenewable": true,
+    "avgMW": 348.3
+  },
+  {
+    "code": "NL",
+    "date": "2026-12-22",
+    "psrType": "B04",
+    "productionType": "Natural gas",
+    "isRenewable": false,
+    "avgMW": 3263.56
+  },
+  {
+    "code": "NL",
+    "date": "2026-12-22",
+    "psrType": "B05",
+    "productionType": "Hard coal",
+    "isRenewable": false,
+    "avgMW": 3262.84
+  },
+  {
+    "code": "NL",
+    "date": "2026-12-22",
+    "psrType": "B14",
+    "productionType": "Nuclear",
+    "isRenewable": false,
+    "avgMW": 485.14
+  },
+  {
+    "code": "NL",
+    "date": "2026-12-22",
+    "psrType": "B16",
+    "productionType": "Solar",
+    "isRenewable": true,
+    "avgMW": 5.53
+  },
+  {
+    "code": "NL",
+    "date": "2026-12-22",
+    "psrType": "B17",
+    "productionType": "Waste",
+    "isRenewable": false,
+    "avgMW": 72.41
+  },
+  {
+    "code": "NL",
+    "date": "2026-12-22",
+    "psrType": "B18",
+    "productionType": "Wind offshore",
+    "isRenewable": true,
+    "avgMW": 1147.75
+  },
+  {
+    "code": "NL",
+    "date": "2026-12-22",
+    "psrType": "B19",
+    "productionType": "Wind onshore",
+    "isRenewable": true,
+    "avgMW": 269.1
+  },
+  {
+    "code": "NL",
+    "date": "2026-12-22",
+    "psrType": "B20",
+    "productionType": "Other",
+    "isRenewable": false,
+    "avgMW": 319.61
   }
 ]
