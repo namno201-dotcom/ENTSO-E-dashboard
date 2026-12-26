@@ -2850,26 +2850,26 @@
   {
     "code": "BE",
     "date": "2026-12-23",
-    "avgMW": 9795.16,
-    "peakMW": 11169.02,
-    "minMW": 7732.2,
+    "avgMW": 9974.89,
+    "peakMW": 11346.55,
+    "minMW": 7868.08,
     "readings": 96
   },
   {
     "code": "BE",
     "date": "2026-12-24",
-    "avgMW": 9247.66,
-    "peakMW": 10985.4,
-    "minMW": 7870.81,
+    "avgMW": 9252.77,
+    "peakMW": 10982.48,
+    "minMW": 7877.81,
     "readings": 96
   },
   {
     "code": "BE",
     "date": "2026-12-25",
-    "avgMW": 8357.17,
+    "avgMW": 8350.2,
     "peakMW": 9311.84,
     "minMW": 7247.57,
-    "readings": 90
+    "readings": 96
   },
   {
     "code": "DE",
@@ -5730,18 +5730,18 @@
   {
     "code": "DE",
     "date": "2026-12-24",
-    "avgMW": 48261.88,
-    "peakMW": 55640.82,
-    "minMW": 41426.52,
+    "avgMW": 48262.55,
+    "peakMW": 55651.82,
+    "minMW": 41421.66,
     "readings": 96
   },
   {
     "code": "DE",
     "date": "2026-12-25",
-    "avgMW": 45723.89,
-    "peakMW": 53051.04,
-    "minMW": 37349.98,
-    "readings": 85
+    "avgMW": 45625.91,
+    "peakMW": 53060.04,
+    "minMW": 37354.42,
+    "readings": 96
   },
   {
     "code": "LU",
@@ -8610,10 +8610,10 @@
   {
     "code": "LU",
     "date": "2026-12-25",
-    "avgMW": 473.75,
+    "avgMW": 473.87,
     "peakMW": 566.23,
     "minMW": 385.83,
-    "readings": 85
+    "readings": 96
   },
   {
     "code": "NL",
@@ -11258,16 +11258,16 @@
   {
     "code": "NL",
     "date": "2026-11-27",
-    "avgMW": 17234.28,
+    "avgMW": 17493.98,
     "peakMW": 20894.22,
-    "minMW": 12332.84,
+    "minMW": 14815.81,
     "readings": 96
   },
   {
     "code": "NL",
     "date": "2026-11-28",
-    "avgMW": 11628.0,
-    "peakMW": 13093.03,
+    "avgMW": 13527.66,
+    "peakMW": 17078.56,
     "minMW": 10452.04,
     "readings": 96
   },
@@ -11482,9 +11482,9 @@
   {
     "code": "NL",
     "date": "2026-12-25",
-    "avgMW": 10553.49,
+    "avgMW": 10536.78,
     "peakMW": 11573.3,
     "minMW": 9261.92,
-    "readings": 89
+    "readings": 96
   }
 ]
