@@ -1827,55 +1827,55 @@
     "from": "BE",
     "to": "FR",
     "date": "2026-11-01",
-    "netMW": -1011.7
+    "netMW": -1187.9
   },
   {
     "from": "BE",
     "to": "FR",
     "date": "2026-11-02",
-    "netMW": -522.91
+    "netMW": -479.42
   },
   {
     "from": "BE",
     "to": "FR",
     "date": "2026-11-03",
-    "netMW": -391.66
+    "netMW": -51.72
   },
   {
     "from": "BE",
     "to": "FR",
     "date": "2026-11-04",
-    "netMW": 0.0
+    "netMW": 1402.61
   },
   {
     "from": "BE",
     "to": "FR",
     "date": "2026-11-05",
-    "netMW": 0.0
+    "netMW": 2415.77
   },
   {
     "from": "BE",
     "to": "FR",
     "date": "2026-11-06",
-    "netMW": -80.46
+    "netMW": 1109.32
   },
   {
     "from": "BE",
     "to": "FR",
     "date": "2026-11-07",
-    "netMW": -152.3
+    "netMW": 1045.45
   },
   {
     "from": "BE",
     "to": "FR",
     "date": "2026-11-08",
-    "netMW": -120.38
+    "netMW": 704.63
   },
   {
     "from": "BE",
     "to": "FR",
     "date": "2026-11-09",
-    "netMW": -930.91
+    "netMW": -633.91
   },
   {
     "from": "BE",
@@ -1887,7 +1887,7 @@
     "from": "BE",
     "to": "FR",
     "date": "2026-11-11",
-    "netMW": -1706.19
+    "netMW": -1695.06
   },
   {
     "from": "BE",
@@ -1899,13 +1899,13 @@
     "from": "BE",
     "to": "FR",
     "date": "2026-11-13",
-    "netMW": -778.01
+    "netMW": -695.73
   },
   {
     "from": "BE",
     "to": "FR",
     "date": "2026-11-14",
-    "netMW": -1014.31
+    "netMW": -1013.7
   },
   {
     "from": "BE",
@@ -1917,7 +1917,7 @@
     "from": "BE",
     "to": "FR",
     "date": "2026-11-16",
-    "netMW": -1279.46
+    "netMW": -1133.73
   },
   {
     "from": "BE",
@@ -1959,55 +1959,55 @@
     "from": "BE",
     "to": "FR",
     "date": "2026-11-23",
-    "netMW": -978.99
+    "netMW": -873.72
   },
   {
     "from": "BE",
     "to": "FR",
     "date": "2026-11-24",
-    "netMW": -705.99
+    "netMW": -269.38
   },
   {
     "from": "BE",
     "to": "FR",
     "date": "2026-11-25",
-    "netMW": -0.29
+    "netMW": 1118.89
   },
   {
     "from": "BE",
     "to": "FR",
     "date": "2026-11-26",
-    "netMW": -146.7
+    "netMW": 630.0
   },
   {
     "from": "BE",
     "to": "FR",
     "date": "2026-11-27",
-    "netMW": -420.88
+    "netMW": -51.23
   },
   {
     "from": "BE",
     "to": "FR",
     "date": "2026-11-28",
-    "netMW": -28.21
+    "netMW": 1068.55
   },
   {
     "from": "BE",
     "to": "FR",
     "date": "2026-11-29",
-    "netMW": -213.14
+    "netMW": 529.15
   },
   {
     "from": "BE",
     "to": "FR",
     "date": "2026-11-30",
-    "netMW": -157.11
+    "netMW": 631.66
   },
   {
     "from": "BE",
     "to": "FR",
     "date": "2026-12-01",
-    "netMW": 1376.29
+    "netMW": 1383.23
   },
   {
     "from": "BE",
@@ -2169,7 +2169,13 @@
     "from": "BE",
     "to": "FR",
     "date": "2026-12-28",
-    "netMW": -154.96
+    "netMW": -379.67
+  },
+  {
+    "from": "BE",
+    "to": "FR",
+    "date": "2026-12-29",
+    "netMW": 908.99
   },
   {
     "from": "BE",
@@ -2367,115 +2373,115 @@
     "from": "BE",
     "to": "GB",
     "date": "2026-02-02",
-    "netMW": 187.6
+    "netMW": 251.17
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-02-03",
-    "netMW": -113.89
+    "netMW": 111.42
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-02-04",
-    "netMW": -135.75
+    "netMW": 142.12
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-02-05",
-    "netMW": -368.45
+    "netMW": 68.71
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-02-06",
-    "netMW": -408.02
+    "netMW": 17.44
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-02-07",
-    "netMW": 366.46
+    "netMW": 428.12
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-02-08",
-    "netMW": 190.07
+    "netMW": 310.78
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-02-09",
-    "netMW": -684.34
+    "netMW": 2.67
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-02-10",
-    "netMW": -268.43
+    "netMW": 120.85
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-02-11",
-    "netMW": 217.32
+    "netMW": 457.35
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-02-12",
-    "netMW": 725.49
+    "netMW": 766.19
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-02-13",
-    "netMW": -21.54
+    "netMW": 302.21
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-02-14",
-    "netMW": 380.83
+    "netMW": 616.82
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-02-15",
-    "netMW": 166.66
+    "netMW": 455.65
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-02-16",
-    "netMW": 233.42
+    "netMW": 294.35
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-02-17",
-    "netMW": 214.74
+    "netMW": 295.94
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-02-18",
-    "netMW": 179.89
+    "netMW": 365.53
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-02-19",
-    "netMW": 767.72
+    "netMW": 780.15
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-02-20",
-    "netMW": 584.12
+    "netMW": 701.88
   },
   {
     "from": "BE",
@@ -2493,25 +2499,25 @@
     "from": "BE",
     "to": "GB",
     "date": "2026-02-23",
-    "netMW": 461.07
+    "netMW": 598.12
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-02-24",
-    "netMW": -367.16
+    "netMW": 204.98
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-02-25",
-    "netMW": 326.7
+    "netMW": 476.45
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-02-26",
-    "netMW": 864.15
+    "netMW": 897.52
   },
   {
     "from": "BE",
@@ -3813,61 +3819,61 @@
     "from": "BE",
     "to": "GB",
     "date": "2026-10-01",
-    "netMW": -644.04
+    "netMW": -432.91
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-10-02",
-    "netMW": 0.0
+    "netMW": -438.56
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-10-03",
-    "netMW": 342.32
+    "netMW": 162.35
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-10-04",
-    "netMW": 197.78
+    "netMW": 21.84
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-10-05",
-    "netMW": 139.26
+    "netMW": -119.99
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-10-06",
-    "netMW": 273.2
+    "netMW": 65.66
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-10-07",
-    "netMW": 34.23
+    "netMW": -271.92
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-10-08",
-    "netMW": 365.79
+    "netMW": 155.67
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-10-09",
-    "netMW": 195.62
+    "netMW": -70.78
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-10-10",
-    "netMW": 7.21
+    "netMW": -534.02
   },
   {
     "from": "BE",
@@ -3879,31 +3885,31 @@
     "from": "BE",
     "to": "GB",
     "date": "2026-10-12",
-    "netMW": 169.62
+    "netMW": -91.93
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-10-13",
-    "netMW": 0.0
+    "netMW": -616.66
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-10-14",
-    "netMW": 1.05
+    "netMW": -507.82
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-10-15",
-    "netMW": 178.87
+    "netMW": -124.9
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-10-16",
-    "netMW": 280.74
+    "netMW": 179.79
   },
   {
     "from": "BE",
@@ -3915,25 +3921,25 @@
     "from": "BE",
     "to": "GB",
     "date": "2026-10-18",
-    "netMW": 538.81
+    "netMW": 520.5
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-10-19",
-    "netMW": 54.31
+    "netMW": -254.49
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-10-20",
-    "netMW": 30.06
+    "netMW": -280.09
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-10-21",
-    "netMW": 237.4
+    "netMW": 98.68
   },
   {
     "from": "BE",
@@ -3945,37 +3951,37 @@
     "from": "BE",
     "to": "GB",
     "date": "2026-10-23",
-    "netMW": 911.55
+    "netMW": 904.39
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-10-24",
-    "netMW": 720.76
+    "netMW": 711.83
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-10-25",
-    "netMW": 308.76
+    "netMW": 260.53
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-10-26",
-    "netMW": 109.18
+    "netMW": -191.04
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-10-27",
-    "netMW": 0.0
+    "netMW": -444.75
   },
   {
     "from": "BE",
     "to": "GB",
     "date": "2026-10-28",
-    "netMW": 0.0
+    "netMW": -247.95
   },
   {
     "from": "BE",
@@ -3993,7 +3999,7 @@
     "from": "BE",
     "to": "GB",
     "date": "2026-10-31",
-    "netMW": 172.82
+    "netMW": 172.4
   },
   {
     "from": "BE",
@@ -4341,7 +4347,13 @@
     "from": "BE",
     "to": "GB",
     "date": "2026-12-28",
-    "netMW": -246.28
+    "netMW": -24.03
+  },
+  {
+    "from": "BE",
+    "to": "GB",
+    "date": "2026-12-29",
+    "netMW": 283.15
   },
   {
     "from": "DE",
@@ -5253,373 +5265,373 @@
     "from": "DE",
     "to": "AT",
     "date": "2026-06-01",
-    "netMW": -635.89
+    "netMW": -599.75
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-06-02",
-    "netMW": 603.81
+    "netMW": -540.89
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-06-03",
-    "netMW": 982.9
+    "netMW": 303.82
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-06-04",
-    "netMW": 1800.77
+    "netMW": 1407.62
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-06-05",
-    "netMW": 1324.34
+    "netMW": 712.48
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-06-06",
-    "netMW": 899.79
+    "netMW": 81.61
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-06-07",
-    "netMW": 1548.0
+    "netMW": 863.15
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-06-08",
-    "netMW": 826.7
+    "netMW": -168.48
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-06-09",
-    "netMW": 919.21
+    "netMW": 275.33
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-06-10",
-    "netMW": 758.56
+    "netMW": -27.47
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-06-11",
-    "netMW": 544.43
+    "netMW": -898.06
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-06-12",
-    "netMW": 821.29
+    "netMW": -465.01
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-06-13",
-    "netMW": 1831.39
+    "netMW": 1533.3
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-06-14",
-    "netMW": 1200.7
+    "netMW": 734.94
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-06-15",
-    "netMW": 1163.31
+    "netMW": 436.57
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-06-16",
-    "netMW": 512.89
+    "netMW": -811.83
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-06-17",
-    "netMW": 664.87
+    "netMW": -310.75
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-06-18",
-    "netMW": 824.1
+    "netMW": -439.87
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-06-19",
-    "netMW": 848.88
+    "netMW": -215.94
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-06-20",
-    "netMW": 1244.26
+    "netMW": 447.48
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-06-21",
-    "netMW": 990.23
+    "netMW": 151.15
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-06-22",
-    "netMW": 1068.7
+    "netMW": 285.49
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-06-23",
-    "netMW": 1027.79
+    "netMW": -439.14
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-06-24",
-    "netMW": 1097.79
+    "netMW": -475.32
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-06-25",
-    "netMW": 1084.41
+    "netMW": -207.36
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-06-26",
-    "netMW": 1217.17
+    "netMW": 378.58
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-06-27",
-    "netMW": 1156.06
+    "netMW": 520.13
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-06-28",
-    "netMW": 1455.39
+    "netMW": 984.42
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-06-29",
-    "netMW": 1143.29
+    "netMW": 277.06
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-06-30",
-    "netMW": 897.1
+    "netMW": -63.47
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-07-01",
-    "netMW": 858.37
+    "netMW": -157.66
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-07-02",
-    "netMW": 1403.63
+    "netMW": 782.13
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-07-03",
-    "netMW": 1604.72
+    "netMW": 1216.82
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-07-04",
-    "netMW": 1093.89
+    "netMW": 468.92
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-07-05",
-    "netMW": 1474.87
+    "netMW": 857.96
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-07-06",
-    "netMW": 1228.15
+    "netMW": 808.09
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-07-07",
-    "netMW": 1882.35
+    "netMW": 1664.36
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-07-08",
-    "netMW": 1145.79
+    "netMW": 822.83
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-07-09",
-    "netMW": 1074.21
+    "netMW": 474.51
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-07-10",
-    "netMW": 1408.8
+    "netMW": 817.18
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-07-11",
-    "netMW": 1672.15
+    "netMW": 1334.45
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-07-12",
-    "netMW": 1579.19
+    "netMW": 1319.16
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-07-13",
-    "netMW": 1348.8
+    "netMW": 889.82
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-07-14",
-    "netMW": 1453.29
+    "netMW": 1042.7
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-07-15",
-    "netMW": 1566.61
+    "netMW": 1100.76
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-07-16",
-    "netMW": 1583.05
+    "netMW": 1086.34
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-07-17",
-    "netMW": 1379.64
+    "netMW": 939.86
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-07-18",
-    "netMW": 1793.41
+    "netMW": 1525.75
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-07-19",
-    "netMW": 1738.39
+    "netMW": 1305.06
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-07-20",
-    "netMW": 1662.23
+    "netMW": 1504.87
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-07-21",
-    "netMW": 1495.63
+    "netMW": 1187.19
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-07-22",
-    "netMW": 1573.76
+    "netMW": 1424.33
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-07-23",
-    "netMW": 1375.52
+    "netMW": 1032.07
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-07-24",
-    "netMW": 1196.01
+    "netMW": 582.29
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-07-25",
-    "netMW": 1469.52
+    "netMW": 1038.89
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-07-26",
-    "netMW": 1314.45
+    "netMW": 763.94
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-07-27",
-    "netMW": 1676.23
+    "netMW": 1472.71
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-07-28",
-    "netMW": 1488.69
+    "netMW": 1190.44
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-07-29",
-    "netMW": 1607.92
+    "netMW": 1198.19
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-07-30",
-    "netMW": 1250.66
+    "netMW": 893.9
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-07-31",
-    "netMW": 1277.12
+    "netMW": 800.58
   },
   {
     "from": "DE",
     "to": "AT",
     "date": "2026-08-01",
-    "netMW": 1203.24
+    "netMW": 1200.05
   },
   {
     "from": "DE",
@@ -6465,7 +6477,7 @@
     "from": "DE",
     "to": "AT",
     "date": "2026-12-20",
-    "netMW": 33.47
+    "netMW": 54.37
   },
   {
     "from": "DE",
@@ -6867,193 +6879,193 @@
     "from": "DE",
     "to": "BE",
     "date": "2026-03-01",
-    "netMW": -151.96
+    "netMW": -696.26
   },
   {
     "from": "DE",
     "to": "BE",
     "date": "2026-03-02",
-    "netMW": 0.0
+    "netMW": -1028.04
   },
   {
     "from": "DE",
     "to": "BE",
     "date": "2026-03-03",
-    "netMW": 52.89
+    "netMW": -914.21
   },
   {
     "from": "DE",
     "to": "BE",
     "date": "2026-03-04",
-    "netMW": 33.85
+    "netMW": -753.08
   },
   {
     "from": "DE",
     "to": "BE",
     "date": "2026-03-05",
-    "netMW": 140.51
+    "netMW": -595.85
   },
   {
     "from": "DE",
     "to": "BE",
     "date": "2026-03-06",
-    "netMW": 147.9
+    "netMW": -584.36
   },
   {
     "from": "DE",
     "to": "BE",
     "date": "2026-03-07",
-    "netMW": 101.09
+    "netMW": -575.42
   },
   {
     "from": "DE",
     "to": "BE",
     "date": "2026-03-08",
-    "netMW": 348.81
+    "netMW": -119.75
   },
   {
     "from": "DE",
     "to": "BE",
     "date": "2026-03-09",
-    "netMW": 279.69
+    "netMW": -251.51
   },
   {
     "from": "DE",
     "to": "BE",
     "date": "2026-03-10",
-    "netMW": 228.1
+    "netMW": -373.39
   },
   {
     "from": "DE",
     "to": "BE",
     "date": "2026-03-11",
-    "netMW": 215.76
+    "netMW": -581.29
   },
   {
     "from": "DE",
     "to": "BE",
     "date": "2026-03-12",
-    "netMW": 110.03
+    "netMW": -797.41
   },
   {
     "from": "DE",
     "to": "BE",
     "date": "2026-03-13",
-    "netMW": 385.84
+    "netMW": -11.31
   },
   {
     "from": "DE",
     "to": "BE",
     "date": "2026-03-14",
-    "netMW": 280.46
+    "netMW": -354.12
   },
   {
     "from": "DE",
     "to": "BE",
     "date": "2026-03-15",
-    "netMW": 0.0
+    "netMW": -1102.84
   },
   {
     "from": "DE",
     "to": "BE",
     "date": "2026-03-16",
-    "netMW": 231.53
+    "netMW": -411.91
   },
   {
     "from": "DE",
     "to": "BE",
     "date": "2026-03-17",
-    "netMW": 1.68
+    "netMW": -991.87
   },
   {
     "from": "DE",
     "to": "BE",
     "date": "2026-03-18",
-    "netMW": 92.27
+    "netMW": -698.43
   },
   {
     "from": "DE",
     "to": "BE",
     "date": "2026-03-19",
-    "netMW": 96.19
+    "netMW": -559.66
   },
   {
     "from": "DE",
     "to": "BE",
     "date": "2026-03-20",
-    "netMW": 0.0
+    "netMW": -1015.66
   },
   {
     "from": "DE",
     "to": "BE",
     "date": "2026-03-21",
-    "netMW": 0.0
+    "netMW": -787.51
   },
   {
     "from": "DE",
     "to": "BE",
     "date": "2026-03-22",
-    "netMW": 238.3
+    "netMW": -537.24
   },
   {
     "from": "DE",
     "to": "BE",
     "date": "2026-03-23",
-    "netMW": 33.89
+    "netMW": -866.31
   },
   {
     "from": "DE",
     "to": "BE",
     "date": "2026-03-24",
-    "netMW": 123.97
+    "netMW": -617.69
   },
   {
     "from": "DE",
     "to": "BE",
     "date": "2026-03-25",
-    "netMW": 349.85
+    "netMW": -168.23
   },
   {
     "from": "DE",
     "to": "BE",
     "date": "2026-03-26",
-    "netMW": 199.72
+    "netMW": -585.17
   },
   {
     "from": "DE",
     "to": "BE",
     "date": "2026-03-27",
-    "netMW": 360.49
+    "netMW": -173.87
   },
   {
     "from": "DE",
     "to": "BE",
     "date": "2026-03-28",
-    "netMW": 73.61
+    "netMW": -806.69
   },
   {
     "from": "DE",
     "to": "BE",
     "date": "2026-03-29",
-    "netMW": 100.27
+    "netMW": -615.18
   },
   {
     "from": "DE",
     "to": "BE",
     "date": "2026-03-30",
-    "netMW": 347.09
+    "netMW": -74.98
   },
   {
     "from": "DE",
     "to": "BE",
     "date": "2026-03-31",
-    "netMW": 290.43
+    "netMW": -90.05
   },
   {
     "from": "DE",
     "to": "BE",
     "date": "2026-04-01",
-    "netMW": -581.47
+    "netMW": -581.32
   },
   {
     "from": "DE",
@@ -8679,7 +8691,13 @@
     "from": "DE",
     "to": "BE",
     "date": "2026-12-28",
-    "netMW": 802.28
+    "netMW": 889.25
+  },
+  {
+    "from": "DE",
+    "to": "BE",
+    "date": "2026-12-29",
+    "netMW": 998.79
   },
   {
     "from": "DE",
@@ -10851,7 +10869,13 @@
     "from": "DE",
     "to": "CH",
     "date": "2026-12-28",
-    "netMW": 2098.92
+    "netMW": 2369.41
+  },
+  {
+    "from": "DE",
+    "to": "CH",
+    "date": "2026-12-29",
+    "netMW": 3231.3
   },
   {
     "from": "DE",
@@ -12975,7 +12999,7 @@
     "from": "DE",
     "to": "CZ",
     "date": "2026-12-20",
-    "netMW": -866.26
+    "netMW": -866.1
   },
   {
     "from": "DE",
@@ -13011,7 +13035,7 @@
     "from": "DE",
     "to": "CZ",
     "date": "2026-12-26",
-    "netMW": 634.8
+    "netMW": 738.21
   },
   {
     "from": "DE",
@@ -13023,199 +13047,373 @@
     "from": "DE",
     "to": "CZ",
     "date": "2026-12-28",
-    "netMW": 2427.13
+    "netMW": 2166.9
+  },
+  {
+    "from": "DE",
+    "to": "CZ",
+    "date": "2026-12-29",
+    "netMW": 1572.01
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-01-01",
-    "netMW": 1583.25
+    "netMW": 1583.06
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-01-02",
-    "netMW": 870.77
+    "netMW": 836.26
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-01-03",
-    "netMW": 271.98
+    "netMW": -41.46
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-01-04",
-    "netMW": 545.42
+    "netMW": 102.44
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-01-05",
-    "netMW": 379.14
+    "netMW": 47.85
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-01-06",
-    "netMW": 171.46
+    "netMW": -208.46
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-01-07",
-    "netMW": 288.46
+    "netMW": 221.63
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-01-08",
-    "netMW": 1.52
+    "netMW": -984.35
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-01-09",
-    "netMW": 475.14
+    "netMW": 419.09
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-01-10",
-    "netMW": 183.26
+    "netMW": -650.24
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-01-11",
-    "netMW": 3.26
+    "netMW": -954.24
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-01-12",
-    "netMW": 22.48
+    "netMW": -968.61
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-01-13",
-    "netMW": 19.53
+    "netMW": -1252.45
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-01-14",
-    "netMW": 24.26
+    "netMW": -1733.56
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-01-15",
-    "netMW": 104.23
+    "netMW": -681.52
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-01-16",
-    "netMW": 55.63
+    "netMW": -1122.65
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-01-17",
-    "netMW": 0.0
+    "netMW": -1706.31
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-01-18",
-    "netMW": 2.3
+    "netMW": -1077.25
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-01-19",
-    "netMW": 2.82
+    "netMW": -1133.05
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-01-20",
-    "netMW": 0.09
+    "netMW": -1448.57
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-01-21",
-    "netMW": 61.78
+    "netMW": -859.79
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-01-22",
-    "netMW": 303.99
+    "netMW": 218.67
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-01-23",
-    "netMW": 245.07
+    "netMW": 118.82
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-01-24",
-    "netMW": 51.43
+    "netMW": -616.05
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-01-25",
-    "netMW": 6.0
+    "netMW": -1254.74
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-01-26",
-    "netMW": 67.65
+    "netMW": -648.35
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-01-27",
-    "netMW": 41.6
+    "netMW": -956.74
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-01-28",
-    "netMW": 95.11
+    "netMW": -96.75
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-01-29",
-    "netMW": 99.16
+    "netMW": -85.8
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-01-30",
-    "netMW": 88.73
+    "netMW": -161.1
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-01-31",
-    "netMW": 162.12
+    "netMW": -12.58
+  },
+  {
+    "from": "DE",
+    "to": "DK1",
+    "date": "2026-02-01",
+    "netMW": -388.93
+  },
+  {
+    "from": "DE",
+    "to": "DK1",
+    "date": "2026-02-02",
+    "netMW": -2.62
+  },
+  {
+    "from": "DE",
+    "to": "DK1",
+    "date": "2026-02-03",
+    "netMW": 63.81
+  },
+  {
+    "from": "DE",
+    "to": "DK1",
+    "date": "2026-02-04",
+    "netMW": 74.07
+  },
+  {
+    "from": "DE",
+    "to": "DK1",
+    "date": "2026-02-05",
+    "netMW": -514.35
+  },
+  {
+    "from": "DE",
+    "to": "DK1",
+    "date": "2026-02-06",
+    "netMW": -1958.47
+  },
+  {
+    "from": "DE",
+    "to": "DK1",
+    "date": "2026-02-07",
+    "netMW": -1501.33
+  },
+  {
+    "from": "DE",
+    "to": "DK1",
+    "date": "2026-02-08",
+    "netMW": -809.78
+  },
+  {
+    "from": "DE",
+    "to": "DK1",
+    "date": "2026-02-09",
+    "netMW": -740.79
+  },
+  {
+    "from": "DE",
+    "to": "DK1",
+    "date": "2026-02-10",
+    "netMW": -218.27
+  },
+  {
+    "from": "DE",
+    "to": "DK1",
+    "date": "2026-02-11",
+    "netMW": -389.56
+  },
+  {
+    "from": "DE",
+    "to": "DK1",
+    "date": "2026-02-12",
+    "netMW": -57.4
+  },
+  {
+    "from": "DE",
+    "to": "DK1",
+    "date": "2026-02-13",
+    "netMW": -236.25
+  },
+  {
+    "from": "DE",
+    "to": "DK1",
+    "date": "2026-02-14",
+    "netMW": -98.8
+  },
+  {
+    "from": "DE",
+    "to": "DK1",
+    "date": "2026-02-15",
+    "netMW": 520.23
+  },
+  {
+    "from": "DE",
+    "to": "DK1",
+    "date": "2026-02-16",
+    "netMW": -579.75
+  },
+  {
+    "from": "DE",
+    "to": "DK1",
+    "date": "2026-02-17",
+    "netMW": -684.33
+  },
+  {
+    "from": "DE",
+    "to": "DK1",
+    "date": "2026-02-18",
+    "netMW": 537.7
+  },
+  {
+    "from": "DE",
+    "to": "DK1",
+    "date": "2026-02-19",
+    "netMW": 1377.9
+  },
+  {
+    "from": "DE",
+    "to": "DK1",
+    "date": "2026-02-20",
+    "netMW": 481.84
+  },
+  {
+    "from": "DE",
+    "to": "DK1",
+    "date": "2026-02-21",
+    "netMW": 1333.71
+  },
+  {
+    "from": "DE",
+    "to": "DK1",
+    "date": "2026-02-22",
+    "netMW": 2111.28
+  },
+  {
+    "from": "DE",
+    "to": "DK1",
+    "date": "2026-02-23",
+    "netMW": 1427.57
+  },
+  {
+    "from": "DE",
+    "to": "DK1",
+    "date": "2026-02-24",
+    "netMW": -87.04
+  },
+  {
+    "from": "DE",
+    "to": "DK1",
+    "date": "2026-02-25",
+    "netMW": -564.64
+  },
+  {
+    "from": "DE",
+    "to": "DK1",
+    "date": "2026-02-26",
+    "netMW": 279.15
+  },
+  {
+    "from": "DE",
+    "to": "DK1",
+    "date": "2026-02-27",
+    "netMW": 833.78
+  },
+  {
+    "from": "DE",
+    "to": "DK1",
+    "date": "2026-02-28",
+    "netMW": 2126.96
   },
   {
     "from": "DE",
     "to": "DK1",
     "date": "2026-03-01",
-    "netMW": 297.47
+    "netMW": 364.07
   },
   {
     "from": "DE",
@@ -14979,7 +15177,7 @@
     "from": "DE",
     "to": "DK1",
     "date": "2026-12-20",
-    "netMW": -135.22
+    "netMW": -135.37
   },
   {
     "from": "DE",
@@ -15027,7 +15225,13 @@
     "from": "DE",
     "to": "DK1",
     "date": "2026-12-28",
-    "netMW": 1147.19
+    "netMW": 761.7
+  },
+  {
+    "from": "DE",
+    "to": "DK1",
+    "date": "2026-12-29",
+    "netMW": 623.85
   },
   {
     "from": "DE",
@@ -15387,7 +15591,7 @@
     "from": "DE",
     "to": "FR",
     "date": "2026-03-01",
-    "netMW": -2275.04
+    "netMW": -2235.37
   },
   {
     "from": "DE",
@@ -15417,19 +15621,19 @@
     "from": "DE",
     "to": "FR",
     "date": "2026-03-06",
-    "netMW": -2198.52
+    "netMW": -2190.79
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-03-07",
-    "netMW": -2435.27
+    "netMW": -2403.41
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-03-08",
-    "netMW": -1902.9
+    "netMW": -1813.04
   },
   {
     "from": "DE",
@@ -15489,7 +15693,7 @@
     "from": "DE",
     "to": "FR",
     "date": "2026-03-18",
-    "netMW": -2333.71
+    "netMW": -2333.7
   },
   {
     "from": "DE",
@@ -15513,7 +15717,7 @@
     "from": "DE",
     "to": "FR",
     "date": "2026-03-22",
-    "netMW": -1708.55
+    "netMW": -1200.67
   },
   {
     "from": "DE",
@@ -16491,91 +16695,91 @@
     "from": "DE",
     "to": "FR",
     "date": "2026-09-01",
-    "netMW": -184.07
+    "netMW": -596.59
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-09-02",
-    "netMW": -1847.86
+    "netMW": -1847.34
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-09-03",
-    "netMW": -1456.03
+    "netMW": -1429.65
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-09-04",
-    "netMW": -851.76
+    "netMW": -790.05
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-09-05",
-    "netMW": -153.36
+    "netMW": 584.4
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-09-06",
-    "netMW": -811.42
+    "netMW": -81.17
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-09-07",
-    "netMW": -1216.38
+    "netMW": -1156.09
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-09-08",
-    "netMW": -1431.27
+    "netMW": -1345.74
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-09-09",
-    "netMW": -828.42
+    "netMW": -750.91
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-09-10",
-    "netMW": -1256.95
+    "netMW": -990.53
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-09-11",
-    "netMW": -1359.42
+    "netMW": -1358.26
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-09-12",
-    "netMW": -2042.99
+    "netMW": -2033.4
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-09-13",
-    "netMW": -1106.36
+    "netMW": -821.38
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-09-14",
-    "netMW": -1775.8
+    "netMW": -1745.3
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-09-15",
-    "netMW": -1091.38
+    "netMW": -1076.48
   },
   {
     "from": "DE",
@@ -16599,37 +16803,37 @@
     "from": "DE",
     "to": "FR",
     "date": "2026-09-19",
-    "netMW": -991.9
+    "netMW": -923.97
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-09-20",
-    "netMW": -405.65
+    "netMW": -228.03
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-09-21",
-    "netMW": -676.19
+    "netMW": -645.05
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-09-22",
-    "netMW": -1751.54
+    "netMW": -1745.65
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-09-23",
-    "netMW": -1901.27
+    "netMW": -1901.05
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-09-24",
-    "netMW": -1255.76
+    "netMW": -1254.73
   },
   {
     "from": "DE",
@@ -16641,205 +16845,223 @@
     "from": "DE",
     "to": "FR",
     "date": "2026-09-26",
-    "netMW": -1365.75
+    "netMW": -1248.06
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-09-27",
-    "netMW": -356.48
+    "netMW": 421.07
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-09-28",
-    "netMW": -621.77
+    "netMW": -67.13
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-09-29",
-    "netMW": -1030.05
+    "netMW": -959.46
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-09-30",
-    "netMW": -626.02
+    "netMW": 158.88
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-10-01",
-    "netMW": 273.6
+    "netMW": -30.11
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-10-02",
-    "netMW": 35.1
+    "netMW": -870.95
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-10-03",
-    "netMW": 595.57
+    "netMW": -51.72
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-10-04",
-    "netMW": 125.69
+    "netMW": -852.35
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-10-05",
-    "netMW": 305.93
+    "netMW": -324.85
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-10-06",
-    "netMW": 265.26
+    "netMW": -755.32
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-10-07",
-    "netMW": 511.98
+    "netMW": -852.73
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-10-08",
-    "netMW": 216.74
+    "netMW": -642.55
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-10-09",
-    "netMW": 16.09
+    "netMW": -992.19
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-10-10",
-    "netMW": 20.25
+    "netMW": -1040.11
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-10-11",
-    "netMW": 277.44
+    "netMW": 51.09
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-10-12",
-    "netMW": 47.96
+    "netMW": -1056.36
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-10-13",
-    "netMW": 171.72
+    "netMW": -337.72
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-10-14",
-    "netMW": 723.35
+    "netMW": 666.59
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-10-15",
-    "netMW": 20.28
+    "netMW": -1040.61
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-10-16",
-    "netMW": 143.99
+    "netMW": -1270.32
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-10-17",
-    "netMW": 0.0
+    "netMW": -1571.86
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-10-18",
-    "netMW": 102.44
+    "netMW": -653.08
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-10-19",
-    "netMW": 554.04
+    "netMW": 232.89
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-10-20",
-    "netMW": 108.58
+    "netMW": -589.53
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-10-21",
-    "netMW": 9.58
+    "netMW": -1378.46
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-10-22",
-    "netMW": 283.52
+    "netMW": -210.17
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-10-23",
-    "netMW": 32.36
+    "netMW": -1518.48
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-10-24",
-    "netMW": 342.58
+    "netMW": -238.28
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-10-25",
-    "netMW": 357.2
+    "netMW": -1051.62
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-10-26",
-    "netMW": 194.59
+    "netMW": -279.37
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-10-27",
-    "netMW": 1.38
+    "netMW": -1372.56
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-10-28",
-    "netMW": 0.34
+    "netMW": -1694.17
+  },
+  {
+    "from": "DE",
+    "to": "FR",
+    "date": "2026-10-29",
+    "netMW": -2087.9
+  },
+  {
+    "from": "DE",
+    "to": "FR",
+    "date": "2026-10-30",
+    "netMW": -2088.74
+  },
+  {
+    "from": "DE",
+    "to": "FR",
+    "date": "2026-10-31",
+    "netMW": -1878.59
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-11-01",
-    "netMW": -1936.69
+    "netMW": -1892.51
   },
   {
     "from": "DE",
@@ -17019,169 +17241,175 @@
     "from": "DE",
     "to": "FR",
     "date": "2026-12-01",
-    "netMW": 8.95
+    "netMW": -759.57
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-12-02",
-    "netMW": 125.85
+    "netMW": -438.75
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-12-03",
-    "netMW": 0.02
+    "netMW": -2538.0
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-12-04",
-    "netMW": 0.0
+    "netMW": -3237.3
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-12-05",
-    "netMW": 0.0
+    "netMW": -3294.95
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-12-06",
-    "netMW": 0.0
+    "netMW": -3404.64
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-12-07",
-    "netMW": 210.95
+    "netMW": -2330.87
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-12-08",
-    "netMW": 385.7
+    "netMW": -409.48
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-12-09",
-    "netMW": 14.18
+    "netMW": -1215.27
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-12-10",
-    "netMW": 28.36
+    "netMW": -2012.12
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-12-11",
-    "netMW": 35.69
+    "netMW": -606.32
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-12-12",
-    "netMW": 145.5
+    "netMW": -802.68
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-12-13",
-    "netMW": 0.0
+    "netMW": -1713.63
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-12-14",
-    "netMW": 0.0
+    "netMW": -3217.88
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-12-15",
-    "netMW": 0.0
+    "netMW": -2230.03
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-12-16",
-    "netMW": 0.0
+    "netMW": -2129.71
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-12-17",
-    "netMW": 0.36
+    "netMW": -2388.69
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-12-18",
-    "netMW": 0.0
+    "netMW": -3173.63
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-12-19",
-    "netMW": 0.0
+    "netMW": -3501.25
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-12-20",
-    "netMW": 0.0
+    "netMW": -3124.33
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-12-21",
-    "netMW": 0.0
+    "netMW": -3400.97
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-12-22",
-    "netMW": 0.0
+    "netMW": -3492.44
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-12-23",
-    "netMW": 141.08
+    "netMW": -1836.07
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-12-24",
-    "netMW": 153.96
+    "netMW": -1353.96
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-12-25",
-    "netMW": 0.0
+    "netMW": -2836.09
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-12-26",
-    "netMW": 14.05
+    "netMW": -3217.53
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-12-27",
-    "netMW": 100.93
+    "netMW": -1308.76
   },
   {
     "from": "DE",
     "to": "FR",
     "date": "2026-12-28",
-    "netMW": 0.0
+    "netMW": -1487.11
+  },
+  {
+    "from": "DE",
+    "to": "FR",
+    "date": "2026-12-29",
+    "netMW": 1045.88
   },
   {
     "from": "DE",
@@ -17727,31 +17955,31 @@
     "from": "DE",
     "to": "NL",
     "date": "2026-04-01",
-    "netMW": -1483.3
+    "netMW": -986.44
   },
   {
     "from": "DE",
     "to": "NL",
     "date": "2026-04-02",
-    "netMW": 1337.4
+    "netMW": 1022.57
   },
   {
     "from": "DE",
     "to": "NL",
     "date": "2026-04-03",
-    "netMW": 1227.9
+    "netMW": 478.79
   },
   {
     "from": "DE",
     "to": "NL",
     "date": "2026-04-04",
-    "netMW": 1969.26
+    "netMW": 1521.62
   },
   {
     "from": "DE",
     "to": "NL",
     "date": "2026-04-05",
-    "netMW": 1361.78
+    "netMW": 715.68
   },
   {
     "from": "DE",
@@ -17763,79 +17991,79 @@
     "from": "DE",
     "to": "NL",
     "date": "2026-04-07",
-    "netMW": 2329.82
+    "netMW": 2050.94
   },
   {
     "from": "DE",
     "to": "NL",
     "date": "2026-04-08",
-    "netMW": 1704.76
+    "netMW": 1562.58
   },
   {
     "from": "DE",
     "to": "NL",
     "date": "2026-04-09",
-    "netMW": 2637.04
+    "netMW": 2477.42
   },
   {
     "from": "DE",
     "to": "NL",
     "date": "2026-04-10",
-    "netMW": 1209.38
+    "netMW": 1161.57
   },
   {
     "from": "DE",
     "to": "NL",
     "date": "2026-04-11",
-    "netMW": 1823.67
+    "netMW": 1640.39
   },
   {
     "from": "DE",
     "to": "NL",
     "date": "2026-04-12",
-    "netMW": 816.31
+    "netMW": -857.78
   },
   {
     "from": "DE",
     "to": "NL",
     "date": "2026-04-13",
-    "netMW": 1571.78
+    "netMW": 1489.91
   },
   {
     "from": "DE",
     "to": "NL",
     "date": "2026-04-14",
-    "netMW": 451.0
+    "netMW": -478.48
   },
   {
     "from": "DE",
     "to": "NL",
     "date": "2026-04-15",
-    "netMW": 11.37
+    "netMW": -2835.53
   },
   {
     "from": "DE",
     "to": "NL",
     "date": "2026-04-16",
-    "netMW": 29.82
+    "netMW": -2406.07
   },
   {
     "from": "DE",
     "to": "NL",
     "date": "2026-04-17",
-    "netMW": 213.74
+    "netMW": -729.73
   },
   {
     "from": "DE",
     "to": "NL",
     "date": "2026-04-18",
-    "netMW": 1588.76
+    "netMW": 1421.14
   },
   {
     "from": "DE",
     "to": "NL",
     "date": "2026-04-19",
-    "netMW": 1693.33
+    "netMW": 1381.94
   },
   {
     "from": "DE",
@@ -17847,61 +18075,61 @@
     "from": "DE",
     "to": "NL",
     "date": "2026-04-21",
-    "netMW": 1440.26
+    "netMW": 640.8
   },
   {
     "from": "DE",
     "to": "NL",
     "date": "2026-04-22",
-    "netMW": 1077.38
+    "netMW": 385.83
   },
   {
     "from": "DE",
     "to": "NL",
     "date": "2026-04-23",
-    "netMW": 2124.26
+    "netMW": 2012.96
   },
   {
     "from": "DE",
     "to": "NL",
     "date": "2026-04-24",
-    "netMW": 2163.56
+    "netMW": 2004.06
   },
   {
     "from": "DE",
     "to": "NL",
     "date": "2026-04-25",
-    "netMW": 2715.73
+    "netMW": 2706.12
   },
   {
     "from": "DE",
     "to": "NL",
     "date": "2026-04-26",
-    "netMW": 722.37
+    "netMW": 135.78
   },
   {
     "from": "DE",
     "to": "NL",
     "date": "2026-04-27",
-    "netMW": 326.13
+    "netMW": -1294.78
   },
   {
     "from": "DE",
     "to": "NL",
     "date": "2026-04-28",
-    "netMW": 1486.96
+    "netMW": 481.5
   },
   {
     "from": "DE",
     "to": "NL",
     "date": "2026-04-29",
-    "netMW": 523.31
+    "netMW": -917.74
   },
   {
     "from": "DE",
     "to": "NL",
     "date": "2026-04-30",
-    "netMW": 382.28
+    "netMW": -1577.71
   },
   {
     "from": "DE",
@@ -19305,7 +19533,7 @@
     "from": "DE",
     "to": "NL",
     "date": "2026-12-20",
-    "netMW": 1922.45
+    "netMW": 1920.85
   },
   {
     "from": "DE",
@@ -19353,7 +19581,13 @@
     "from": "DE",
     "to": "NL",
     "date": "2026-12-28",
-    "netMW": -741.37
+    "netMW": -28.05
+  },
+  {
+    "from": "DE",
+    "to": "NL",
+    "date": "2026-12-29",
+    "netMW": 1851.08
   },
   {
     "from": "DE",
@@ -19545,175 +19779,175 @@
     "from": "DE",
     "to": "PL",
     "date": "2026-02-01",
-    "netMW": 1599.05
+    "netMW": 1563.73
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-02-02",
-    "netMW": 0.0
+    "netMW": 1666.94
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-02-03",
-    "netMW": 0.0
+    "netMW": 1718.84
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-02-04",
-    "netMW": 0.0
+    "netMW": 1916.34
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-02-05",
-    "netMW": -0.11
+    "netMW": 1554.72
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-02-06",
-    "netMW": -0.22
+    "netMW": 1565.78
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-02-07",
-    "netMW": 0.0
+    "netMW": 1687.04
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-02-08",
-    "netMW": 0.0
+    "netMW": 1471.43
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-02-09",
-    "netMW": 0.0
+    "netMW": 1730.58
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-02-10",
-    "netMW": 0.0
+    "netMW": 2093.8
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-02-11",
-    "netMW": 0.0
+    "netMW": 1598.16
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-02-12",
-    "netMW": 0.0
+    "netMW": 1638.84
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-02-13",
-    "netMW": -6.5
+    "netMW": 1368.47
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-02-14",
-    "netMW": -3.38
+    "netMW": 1343.49
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-02-15",
-    "netMW": -71.49
+    "netMW": 1135.25
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-02-16",
-    "netMW": 0.0
+    "netMW": 1552.1
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-02-17",
-    "netMW": 0.0
+    "netMW": 1751.69
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-02-18",
-    "netMW": -0.03
+    "netMW": 1659.21
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-02-19",
-    "netMW": 0.0
+    "netMW": 1873.07
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-02-20",
-    "netMW": 0.0
+    "netMW": 1782.56
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-02-21",
-    "netMW": 0.0
+    "netMW": 1846.85
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-02-22",
-    "netMW": 0.0
+    "netMW": 1703.41
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-02-23",
-    "netMW": 0.0
+    "netMW": 1845.37
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-02-24",
-    "netMW": -41.88
+    "netMW": 821.25
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-02-25",
-    "netMW": -19.02
+    "netMW": 1279.01
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-02-26",
-    "netMW": -228.61
+    "netMW": 1070.94
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-02-27",
-    "netMW": 0.0
+    "netMW": 1390.1
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-02-28",
-    "netMW": -406.06
+    "netMW": 685.66
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-03-01",
-    "netMW": 774.79
+    "netMW": 809.35
   },
   {
     "from": "DE",
@@ -20079,85 +20313,85 @@
     "from": "DE",
     "to": "PL",
     "date": "2026-05-01",
-    "netMW": 1218.33
+    "netMW": 1168.29
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-05-02",
-    "netMW": 1142.22
+    "netMW": 986.95
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-05-03",
-    "netMW": 403.42
+    "netMW": -39.59
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-05-04",
-    "netMW": 532.1
+    "netMW": 126.56
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-05-05",
-    "netMW": 409.13
+    "netMW": -2.32
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-05-06",
-    "netMW": 343.99
+    "netMW": -135.02
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-05-07",
-    "netMW": 801.11
+    "netMW": 776.86
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-05-08",
-    "netMW": 844.04
+    "netMW": 758.54
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-05-09",
-    "netMW": 1021.02
+    "netMW": 991.73
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-05-10",
-    "netMW": 578.6
+    "netMW": 200.69
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-05-11",
-    "netMW": 566.62
+    "netMW": -102.53
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-05-12",
-    "netMW": 1275.3
+    "netMW": 1274.78
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-05-13",
-    "netMW": 479.44
+    "netMW": 170.47
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-05-14",
-    "netMW": 928.08
+    "netMW": 771.03
   },
   {
     "from": "DE",
@@ -20169,103 +20403,103 @@
     "from": "DE",
     "to": "PL",
     "date": "2026-05-16",
-    "netMW": 1424.73
+    "netMW": 1424.63
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-05-17",
-    "netMW": 536.59
+    "netMW": 293.59
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-05-18",
-    "netMW": 859.32
+    "netMW": 667.72
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-05-19",
-    "netMW": 855.03
+    "netMW": 722.44
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-05-20",
-    "netMW": 954.26
+    "netMW": 680.41
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-05-21",
-    "netMW": 550.46
+    "netMW": 362.46
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-05-22",
-    "netMW": 434.89
+    "netMW": -45.2
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-05-23",
-    "netMW": 888.2
+    "netMW": 859.15
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-05-24",
-    "netMW": 633.94
+    "netMW": 282.75
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-05-25",
-    "netMW": 685.73
+    "netMW": 501.06
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-05-26",
-    "netMW": 117.81
+    "netMW": -546.61
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-05-27",
-    "netMW": 703.73
+    "netMW": 450.28
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-05-28",
-    "netMW": 291.79
+    "netMW": -139.41
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-05-29",
-    "netMW": 549.18
+    "netMW": 44.28
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-05-30",
-    "netMW": 977.2
+    "netMW": 959.04
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-05-31",
-    "netMW": 588.81
+    "netMW": 178.2
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-06-01",
-    "netMW": 578.81
+    "netMW": 580.27
   },
   {
     "from": "DE",
@@ -20997,193 +21231,175 @@
     "from": "DE",
     "to": "PL",
     "date": "2026-10-01",
-    "netMW": -450.85
+    "netMW": -394.42
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-10-02",
-    "netMW": -613.94
+    "netMW": -1033.96
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-10-03",
-    "netMW": 418.37
+    "netMW": -407.09
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-10-04",
-    "netMW": -13.12
+    "netMW": -555.56
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-10-05",
-    "netMW": 858.37
+    "netMW": -89.22
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-10-06",
-    "netMW": -234.77
+    "netMW": -590.58
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-10-07",
-    "netMW": 917.79
+    "netMW": -123.8
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-10-08",
-    "netMW": 926.72
+    "netMW": -56.12
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-10-09",
-    "netMW": 1065.5
+    "netMW": -59.89
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-10-10",
-    "netMW": 1595.6
+    "netMW": 0.0
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-10-11",
-    "netMW": 771.09
+    "netMW": -32.71
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-10-12",
-    "netMW": 1245.22
+    "netMW": -102.13
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-10-13",
-    "netMW": 1724.12
+    "netMW": -0.28
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-10-14",
-    "netMW": 955.42
+    "netMW": -13.03
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-10-15",
-    "netMW": 1442.86
+    "netMW": -45.65
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-10-16",
-    "netMW": 1313.21
+    "netMW": -2.91
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-10-17",
-    "netMW": 1848.28
+    "netMW": -0.03
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-10-18",
-    "netMW": 931.11
+    "netMW": -239.57
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-10-19",
-    "netMW": 1368.21
+    "netMW": -6.67
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-10-20",
-    "netMW": 1649.28
+    "netMW": -20.49
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-10-21",
-    "netMW": 0.67
+    "netMW": -602.48
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-10-22",
-    "netMW": 1875.41
+    "netMW": 0.0
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-10-23",
-    "netMW": 1358.2
+    "netMW": -21.22
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-10-24",
-    "netMW": 1858.12
+    "netMW": 0.0
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-10-25",
-    "netMW": 1650.22
+    "netMW": -0.02
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-10-26",
-    "netMW": 1955.22
+    "netMW": 0.0
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-10-27",
-    "netMW": 1791.29
+    "netMW": -0.07
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-10-28",
-    "netMW": 1421.47
-  },
-  {
-    "from": "DE",
-    "to": "PL",
-    "date": "2026-10-29",
-    "netMW": 1716.77
-  },
-  {
-    "from": "DE",
-    "to": "PL",
-    "date": "2026-10-30",
-    "netMW": 1667.32
-  },
-  {
-    "from": "DE",
-    "to": "PL",
-    "date": "2026-10-31",
-    "netMW": 1343.72
+    "netMW": -157.27
   },
   {
     "from": "DE",
     "to": "PL",
     "date": "2026-11-01",
-    "netMW": 1154.1
+    "netMW": 1149.84
   },
   {
     "from": "DE",
@@ -21525,7 +21741,13 @@
     "from": "DE",
     "to": "PL",
     "date": "2026-12-28",
-    "netMW": 2131.77
+    "netMW": 1995.32
+  },
+  {
+    "from": "DE",
+    "to": "PL",
+    "date": "2026-12-29",
+    "netMW": 1671.02
   },
   {
     "from": "NL",
@@ -23697,7 +23919,13 @@
     "from": "NL",
     "to": "BE",
     "date": "2026-12-28",
-    "netMW": -9.22
+    "netMW": 567.96
+  },
+  {
+    "from": "NL",
+    "to": "BE",
+    "date": "2026-12-29",
+    "netMW": 2789.78
   },
   {
     "from": "NL",
@@ -25869,7 +26097,13 @@
     "from": "NL",
     "to": "GB",
     "date": "2026-12-28",
-    "netMW": -529.9
+    "netMW": -558.84
+  },
+  {
+    "from": "NL",
+    "to": "GB",
+    "date": "2026-12-29",
+    "netMW": -434.67
   },
   {
     "from": "NL",
@@ -27633,6 +27867,12 @@
     "from": "NL",
     "to": "NO2",
     "date": "2026-12-28",
-    "netMW": 446.5
+    "netMW": 374.93
+  },
+  {
+    "from": "NL",
+    "to": "NO2",
+    "date": "2026-12-29",
+    "netMW": -345.75
   }
 ]
