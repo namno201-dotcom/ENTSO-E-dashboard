@@ -2890,34 +2890,34 @@
   {
     "code": "BE",
     "date": "2026-12-28",
-    "avgMW": 9346.81,
-    "peakMW": 10975.67,
-    "minMW": 7393.39,
+    "avgMW": 9347.82,
+    "peakMW": 10976.68,
+    "minMW": 7394.65,
     "readings": 96
   },
   {
     "code": "BE",
     "date": "2026-12-29",
-    "avgMW": 9517.11,
-    "peakMW": 10829.52,
-    "minMW": 7839.92,
+    "avgMW": 9337.39,
+    "peakMW": 10679.4,
+    "minMW": 7719.44,
     "readings": 96
   },
   {
     "code": "BE",
     "date": "2026-12-30",
-    "avgMW": 9221.05,
-    "peakMW": 10513.04,
-    "minMW": 7616.5,
+    "avgMW": 9234.18,
+    "peakMW": 10530.87,
+    "minMW": 7636.28,
     "readings": 96
   },
   {
     "code": "BE",
     "date": "2026-12-31",
-    "avgMW": 9300.43,
+    "avgMW": 9270.43,
     "peakMW": 10906.81,
     "minMW": 7556.46,
-    "readings": 93
+    "readings": 96
   },
   {
     "code": "DE",
@@ -5829,6 +5829,14 @@
     "avgMW": 49839.31,
     "peakMW": 57697.03,
     "minMW": 41093.06,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2026-12-31",
+    "avgMW": 45379.24,
+    "peakMW": 53297.17,
+    "minMW": 35998.36,
     "readings": 96
   },
   {
@@ -8746,10 +8754,10 @@
   {
     "code": "LU",
     "date": "2026-12-31",
-    "avgMW": 571.74,
+    "avgMW": 568.35,
     "peakMW": 681.05,
     "minMW": 431.8,
-    "readings": 88
+    "readings": 96
   },
   {
     "code": "NL",
@@ -11442,17 +11450,17 @@
   {
     "code": "NL",
     "date": "2026-12-03",
-    "avgMW": 15947.11,
+    "avgMW": 16037.97,
     "peakMW": 18918.16,
-    "minMW": 12103.81,
+    "minMW": 12834.08,
     "readings": 96
   },
   {
     "code": "NL",
     "date": "2026-12-04",
-    "avgMW": 12730.06,
-    "peakMW": 14405.43,
-    "minMW": 11517.6,
+    "avgMW": 14367.88,
+    "peakMW": 17816.12,
+    "minMW": 12053.56,
     "readings": 96
   },
   {
@@ -11666,9 +11674,9 @@
   {
     "code": "NL",
     "date": "2026-12-31",
-    "avgMW": 11000.17,
+    "avgMW": 10966.58,
     "peakMW": 12303.34,
     "minMW": 9736.93,
-    "readings": 92
+    "readings": 96
   }
 ]
