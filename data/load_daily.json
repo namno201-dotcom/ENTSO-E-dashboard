@@ -2898,34 +2898,34 @@
   {
     "code": "BE",
     "date": "2026-12-29",
-    "avgMW": 9337.39,
-    "peakMW": 10679.4,
-    "minMW": 7719.44,
+    "avgMW": 9338.01,
+    "peakMW": 10680.48,
+    "minMW": 7720.79,
     "readings": 96
   },
   {
     "code": "BE",
     "date": "2026-12-30",
-    "avgMW": 9234.18,
-    "peakMW": 10530.87,
-    "minMW": 7636.28,
+    "avgMW": 9081.22,
+    "peakMW": 10386.89,
+    "minMW": 7526.09,
     "readings": 96
   },
   {
     "code": "BE",
     "date": "2026-12-31",
-    "avgMW": 9270.43,
-    "peakMW": 10906.81,
-    "minMW": 7556.46,
+    "avgMW": 9287.02,
+    "peakMW": 10927.38,
+    "minMW": 7565.96,
     "readings": 96
   },
   {
     "code": "BE",
     "date": "2027-01-01",
-    "avgMW": 8874.05,
+    "avgMW": 8873.96,
     "peakMW": 10025.4,
     "minMW": 7581.9,
-    "readings": 93
+    "readings": 96
   },
   {
     "code": "DE",
@@ -5842,9 +5842,17 @@
   {
     "code": "DE",
     "date": "2026-12-31",
-    "avgMW": 45366.73,
+    "avgMW": 45366.62,
     "peakMW": 53285.17,
     "minMW": 35987.0,
+    "readings": 96
+  },
+  {
+    "code": "DE",
+    "date": "2027-01-01",
+    "avgMW": 41757.79,
+    "peakMW": 50837.83,
+    "minMW": 37356.52,
     "readings": 96
   },
   {
@@ -8768,14 +8776,6 @@
     "readings": 96
   },
   {
-    "code": "LU",
-    "date": "2027-01-01",
-    "avgMW": 271.84,
-    "peakMW": 528.0,
-    "minMW": 219.98,
-    "readings": 88
-  },
-  {
     "code": "NL",
     "date": "2026-01-01",
     "avgMW": 14047.54,
@@ -11474,17 +11474,17 @@
   {
     "code": "NL",
     "date": "2026-12-04",
-    "avgMW": 15812.89,
+    "avgMW": 15897.28,
     "peakMW": 18668.12,
-    "minMW": 12053.56,
+    "minMW": 12973.41,
     "readings": 96
   },
   {
     "code": "NL",
     "date": "2026-12-05",
-    "avgMW": 12236.6,
-    "peakMW": 13342.75,
-    "minMW": 11295.43,
+    "avgMW": 13299.06,
+    "peakMW": 16293.86,
+    "minMW": 11695.88,
     "readings": 96
   },
   {
@@ -11698,9 +11698,9 @@
   {
     "code": "NL",
     "date": "2027-01-01",
-    "avgMW": 11202.21,
+    "avgMW": 11173.29,
     "peakMW": 12910.66,
     "minMW": 9955.92,
-    "readings": 92
+    "readings": 96
   }
 ]
